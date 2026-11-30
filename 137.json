@@ -12691,7 +12691,7 @@
       "currencyId": "VNX Swiss Franc::VCHF",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 3,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -12769,11 +12769,7 @@
       "assetGroup": "Neutrino Index Token::USDN",
       "currencyId": "Neutrino Index Token::USDN",
       "props": {
-        "risk": {
-          "score": 5,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "stablecoin": { "base": "USD" }
       }
     },
@@ -19008,7 +19004,7 @@
       "currencyId": "Stable Coin::SBC",
       "props": {
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -29333,7 +29329,15 @@
       "address": "0x0000006238e3c7797ae71827da303560bae1b125",
       "symbol": "BRS",
       "assetGroup": "Nora Brazil Real::BRS",
-      "currencyId": "Nora Brazil Real::BRS"
+      "currencyId": "Nora Brazil Real::BRS",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "REAL" }
+      }
     },
     "0x7e13b43065380acdec1c2d138c579cbbbafa0731": {
       "chainId": "137",
@@ -29425,6 +29429,25 @@
       "symbol": "wUYU",
       "assetGroup": "Uruguayan Peso::wUYU",
       "currencyId": "Uruguayan Peso::wUYU"
+    },
+    "0xe979926c0bf5af833a98a0c2e9818e8b637f6d0a": {
+      "chainId": "137",
+      "decimals": 6,
+      "name": "SPARK Token",
+      "address": "0xe979926c0bf5af833a98a0c2e9818e8b637f6d0a",
+      "symbol": "SPUSD",
+      "logoURI": "https://tokens.debridge.finance/Logo/137/0xe979926c0bf5af833a98a0c2e9818e8b637f6d0a/small/token-logo.png",
+      "assetGroup": "SPARK Token::SPUSD",
+      "currencyId": "SPARK Token::SPUSD"
+    },
+    "0xbb9b67a2b5e5858b476db55358e4824dbe61f6da": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "EDIENPOL",
+      "address": "0xbb9b67a2b5e5858b476db55358e4824dbe61f6da",
+      "symbol": "EPOL",
+      "assetGroup": "EDIENPOL::EPOL",
+      "currencyId": "EDIENPOL::EPOL"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "137",

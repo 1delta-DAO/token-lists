@@ -226,7 +226,15 @@
           "ytAddress": "0xa5dddeeea9cd667166f91777c97bc80e58fdc5a5",
           "syAddress": "0x4fef2c8370dff2c8dd6cf451254e946c330d7073"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "risk": {
+          "score": 2,
+          "category": "PRINCIPAL_TOKEN",
+          "source": "pendle_inherit"
+        },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "re", "name": "Re", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0x2e570a44909df47c4cad13c626626f59d056e9da": {
@@ -419,6 +427,11 @@
           "underlyingAsset": "0xd25f563e12ff616262f8c947fec108db934f8059",
           "ptAddress": "0x217ef6d9b7c9d99e9086e8394245e87325404cf0",
           "ytAddress": "0xa5dddeeea9cd667166f91777c97bc80e58fdc5a5"
+        },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -758,7 +771,11 @@
           "ptAddress": "0x217ef6d9b7c9d99e9086e8394245e87325404cf0",
           "syAddress": "0x4fef2c8370dff2c8dd6cf451254e946c330d7073"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "re", "name": "Re", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0xa7deac306a4520f4f2f94d150ca2fbd13080b607": {
@@ -1161,7 +1178,10 @@
           "ptAddress": "0xeb733cff5325c384f1a1a6ceadea0c1c36055198",
           "syAddress": "0x4df8a87f747e475123b0de30814d43b5680cecf5"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "apyx", "name": "Apyx", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0xe99f124109752f8e62b4fd5c7e3c01c1bbf58b24": {
@@ -1210,7 +1230,10 @@
           "ytAddress": "0xe7775970357541ee6ee7e884dc760c2a5b904618",
           "syAddress": "0x4df8a87f747e475123b0de30814d43b5680cecf5"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "apyx", "name": "Apyx", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0xeb9bfd1c1acfef4f9b4c4630dc1f373631073ef0": {
@@ -1843,6 +1866,29 @@
           "underlying": "SKHY"
         },
         "issuer": { "id": "backed", "name": "Backed", "kind": "institution" }
+      }
+    },
+    "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5": {
+      "chainId": "143",
+      "decimals": 18,
+      "name": "Anthropic PBC (Anchored Tokenized Stock)",
+      "address": "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5",
+      "symbol": "AANT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180351/thumb/aANT-logo.png?1795167069",
+      "assetGroup": "Anthropic PBC (Anchored Tokenized Stock)::AANT",
+      "currencyId": "Anthropic PBC (Anchored Tokenized Stock)::AANT",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "anchored",
+          "underlying": "ANT"
+        },
+        "issuer": {
+          "id": "anchored",
+          "name": "Anchored",
+          "kind": "institution"
+        }
       }
     },
     "0xecac9c5f704e954931349da37f60e39f515c11c1": {
@@ -3443,11 +3489,7 @@
       "assetGroup": "Mento British Pound::GBPm",
       "currencyId": "Mento British Pound::GBPm",
       "props": {
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "stablecoin": { "base": "GBP" },
         "issuer": { "id": "mento", "name": "Mento", "kind": "protocol" }
       }
@@ -4208,7 +4250,7 @@
       "currencyId": "Mento Euro::EURm",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 3,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -6093,6 +6135,13 @@
       "assetGroup": "StraitsX XUSD::XUSD",
       "currencyId": "StraitsX XUSD::XUSD",
       "props": {
+        "ccip": {
+          "pool": "0x3bcd717632d8e309d0208d9f0d8e4373a53fe79b",
+          "poolType": "burnMint",
+          "poolVersion": "1.6.1",
+          "home": "1",
+          "destinations": ["1"]
+        },
         "stablecoin": { "base": "USD" },
         "issuer": {
           "id": "straitsx",
@@ -6111,6 +6160,13 @@
       "assetGroup": "XSGD::XSGD",
       "currencyId": "XSGD::XSGD",
       "props": {
+        "ccip": {
+          "pool": "0x8af51d46d4ce8dd69c82bc06a56339f2e521eccc",
+          "poolType": "burnMint",
+          "poolVersion": "1.6.1",
+          "home": "1",
+          "destinations": ["1"]
+        },
         "stablecoin": { "base": "SGD" },
         "issuer": {
           "id": "straitsx",
@@ -6118,16 +6174,6 @@
           "kind": "institution"
         }
       }
-    },
-    "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5": {
-      "chainId": "143",
-      "decimals": 18,
-      "name": "Anthropic PBC (Anchored Tokenized Stock)",
-      "address": "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5",
-      "symbol": "AANT",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180351/thumb/aANT-logo.png?1795167069",
-      "assetGroup": "Anthropic PBC (Anchored Tokenized Stock)::AANT",
-      "currencyId": "Anthropic PBC (Anchored Tokenized Stock)::AANT"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "143",

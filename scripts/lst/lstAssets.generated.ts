@@ -319,6 +319,7 @@ export const LST_GENERATED: LstRegistry = {
     '0xe48d935e6c9e735463cccf29a7f11e32bc09136e': { type: 'staking', asset: 'ETH', provider: 'lido' },
     '0xe561fe05c39075312aa9bc6af79ddae981461359': { type: 'restaking', asset: 'ETH', provider: 'kelp' },
   },
+  '33139': { '0x6be14e674f741faa78da2fecf00870c8b753a0bb': { type: 'staking', asset: 'ETH', provider: 'lido' } },
   '34443': {
     '0x028227c4dd1e5419d11bb6fa6e661920c519d4f5': { type: 'restaking', asset: 'ETH', provider: 'etherfi' },
     '0x04c0599ae5a44757c0af6f9ec3b93da8976c150a': { type: 'restaking', asset: 'ETH', provider: 'etherfi' },

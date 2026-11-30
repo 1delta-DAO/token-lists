@@ -2740,6 +2740,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'backed',
       underlying: 'HUT',
     },
+    '0x5614deffc4ed6e40f795fc79cdb415e52a6227e5': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'anchored',
+      underlying: 'ANT',
+    },
     '0x5621737f42dae558b81269fcb9e9e70c19aa6b35': {
       type: 'equity',
       subType: 'stock',
@@ -13753,6 +13759,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'backed',
       underlying: 'SHAZ',
     },
+    '0x24824404bb9577697d11a07a5d88341191de6578': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'EWT',
+    },
     '0x2488583fd85de034571f84609b978018dc72d3c2': {
       type: 'equity',
       subType: 'stock',
@@ -13837,6 +13849,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'backed',
       underlying: 'IOT',
+    },
+    '0x26e32dab9f844d7256db4195b3a43750272a51e9': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'EWJ',
     },
     '0x26e58f0d3c6e211d6e30d9f5a016c4883670acb7': {
       type: 'equity',
@@ -14442,6 +14460,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'ondo',
       underlying: 'IRDM',
+    },
+    '0x3cf7b2b634bac8c5e977e1576d79ea667e62f31c': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'bstocks',
+      underlying: 'NU',
     },
     '0x3de956d959726c448649354c6fbca92b82dc5ed7': {
       type: 'equity',
@@ -15452,6 +15476,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'etf',
       issuer: 'blackrock',
       underlying: 'TLT',
+    },
+    '0x5e0ec7c48f2da6d8db1a2c95d71c535bf8a77c41': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'IWM',
     },
     '0x5e24db6de4c21e2c8f9e81bacfcedfbac2dee4aa': { type: 'fund', subType: 'etf', issuer: 'ondo', underlying: 'INCE' },
     '0x5e3ca19c533c8c0381eac5319624596557c279ed': {
@@ -17834,6 +17864,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'backed',
       underlying: 'BEN',
     },
+    '0xb17d6ec90fd85315cd1bbcd330c3ebb07dcc822d': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'EWZ',
+    },
     '0xb18c6a83490dddbc9a83b011173b5b2fb5dc1272': {
       type: 'equity',
       subType: 'stock',
@@ -18247,6 +18283,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'backed',
       underlying: 'MDLZ',
+    },
+    '0xc5a784b9bc0d9c526a1ef582c107ab2ff1c8fe14': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'EWZS',
     },
     '0xc5aea4a8ce7c9f679bb32033c35ebeb9cc2623c5': {
       type: 'equity',
@@ -19240,6 +19282,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'backed',
       underlying: 'TTMI',
+    },
+    '0xe1fc8b12eeda0b7f8ed1330477ba330d3b5afbc9': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'bstocks',
+      underlying: 'MELI',
     },
     '0xe23f03d2907cdc38a10f6ccdc1a157bf1afe51de': { type: 'fund', subType: 'etf', issuer: 'ondo', underlying: 'NIKL' },
     '0xe256bc2a4f5297f8ba6f043f180a46300ecbcbb1': {
@@ -20411,6 +20459,12 @@ export const RWA_GENERATED: RwaRegistry = {
     },
     '0x23c4bddea5e7e284fb4027c6050bc5e6f7fae23f': { type: 'fund', subType: 'etf', issuer: 'backed', underlying: 'SMH' },
     '0x2fabf1c784b8583d63c00c5c9c0377d8cf1a3245': { type: 'fund', subType: 'private-credit', issuer: 'securitize' },
+    '0x5614deffc4ed6e40f795fc79cdb415e52a6227e5': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'anchored',
+      underlying: 'ANT',
+    },
     '0x5a0f93d040de44e78f251b03c43be9cf317dcf64': { type: 'fund', subType: 'treasury', issuer: 'anemoy' },
     '0x5da938ad48c46bd22ca362a91517ce2c16367d09': {
       type: 'fund',
@@ -22807,6 +22861,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'backed',
       underlying: 'ANT',
+    },
+    '0x910cabde3eba7fc1ce64fd14bd680b9f60fa0f90': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'backed',
+      underlying: 'AMZN',
     },
     '0x91ea54a8a5426c0a0bea55968dd71abce7b92751': {
       type: 'fund',
@@ -29370,6 +29430,12 @@ export const RWA_GENERATED: RwaRegistry = {
       underlying: 'BIL',
     },
     '0x533c5571ae586985e1fddfaa24304284d970c62a': { type: 'fund', subType: 'etf', issuer: 'ondo', underlying: 'SPY' },
+    '0x5614deffc4ed6e40f795fc79cdb415e52a6227e5': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'anchored',
+      underlying: 'ANT',
+    },
     '0x5da938ad48c46bd22ca362a91517ce2c16367d09': {
       type: 'fund',
       subType: 'etf',
@@ -34773,6 +34839,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'dinari',
       underlying: 'SNAP',
     },
+    '0x5614deffc4ed6e40f795fc79cdb415e52a6227e5': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'anchored',
+      underlying: 'ANT',
+    },
     '0x58085c054d7155ad72e0e29e39c7c06d3951db4d': {
       type: 'equity',
       subType: 'stock',
@@ -35909,6 +35981,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'BIRD',
     },
+    '0xb20000000000000000000053d000bac95662d1e4': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'ULTA',
+    },
     '0xb20000000000000000000054b11fd279a4f7d4ef': {
       type: 'equity',
       subType: 'stock',
@@ -35944,6 +36022,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'NOK',
+    },
+    '0xb2000000000000000000005b1e5ad3c6aeabeddd': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'NDSN',
     },
     '0xb2000000000000000000005bcde0a6926919fef9': {
       type: 'equity',
@@ -36071,6 +36155,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'HUT',
     },
+    '0xb2000000000000000000006f944897540579d3f2': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'HOOD',
+    },
     '0xb20000000000000000000072b5c2b2d18ee8a2a5': {
       type: 'equity',
       subType: 'stock',
@@ -36089,6 +36179,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'GME',
     },
+    '0xb20000000000000000000077bbd6469ecfe8c0b4': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'BIIB',
+    },
     '0xb20000000000000000000077d13d6c79b6c11c5a': {
       type: 'equity',
       subType: 'stock',
@@ -36100,6 +36196,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'NVDA',
+    },
+    '0xb20000000000000000000079dc24fe2fbd09110f': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'VST',
     },
     '0xb2000000000000000000007a90b2d9ed101035a8': {
       type: 'equity',
@@ -36149,6 +36251,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'NOW',
     },
+    '0xb20000000000000000000085367ee92c15b5f613': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'ON',
+    },
     '0xb200000000000000000000879a74c76c73a27d71': {
       type: 'equity',
       subType: 'stock',
@@ -36166,6 +36274,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'WW',
+    },
+    '0xb200000000000000000000896d4cf2f1866d9bce': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'AFRM',
     },
     '0xb20000000000000000000089bc72c3e637a02adb': {
       type: 'equity',
@@ -36221,6 +36335,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'U',
     },
+    '0xb20000000000000000000090658e3f9b29e2f5c2': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'JNJ',
+    },
     '0xb2000000000000000000009188edfd2fcc8cc81e': {
       type: 'equity',
       subType: 'stock',
@@ -36251,6 +36371,18 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'VKTX',
     },
+    '0xb200000000000000000000989432cd85947ee845': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'INTU',
+    },
+    '0xb200000000000000000000989dc22d3656717734': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'LULU',
+    },
     '0xb2000000000000000000009a3602cf5d020afa98': {
       type: 'equity',
       subType: 'stock',
@@ -36262,6 +36394,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'GEMI',
+    },
+    '0xb200000000000000000000a0390525880c1ac72b': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'PR',
     },
     '0xb200000000000000000000a26326a922ffa87f6c': {
       type: 'equity',
@@ -36305,11 +36443,29 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'MSFT',
     },
+    '0xb200000000000000000000acccfe56da68b19a0d': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'GILD',
+    },
+    '0xb200000000000000000000b096f2f6021ac39617': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'FSLR',
+    },
     '0xb200000000000000000000b1a29cf17a1819288a': {
       type: 'equity',
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'ASTS',
+    },
+    '0xb200000000000000000000b2e8dba585b1ffb158': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'VRT',
     },
     '0xb200000000000000000000b57f99acec3a7490d0': {
       type: 'equity',
@@ -36323,11 +36479,29 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'TKO',
     },
+    '0xb200000000000000000000b92922f6d0c592a456': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'VRTX',
+    },
+    '0xb200000000000000000000bba79a25edfd4b66c0': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'GAP',
+    },
     '0xb200000000000000000000bd0c7627b663c581a6': {
       type: 'equity',
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'RIOT',
+    },
+    '0xb200000000000000000000bf391678bf2e38cedb': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'DASH',
     },
     '0xb200000000000000000000c22fff2785bb27b39a': {
       type: 'equity',
@@ -36340,6 +36514,18 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'AAPL',
+    },
+    '0xb200000000000000000000c33e458d1f892a7917': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'ADI',
+    },
+    '0xb200000000000000000000c367d37d07150182a2': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'UNH',
     },
     '0xb200000000000000000000c36ce081dd09e86ca2': {
       type: 'equity',
@@ -36395,6 +36581,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'BIDU',
     },
+    '0xb200000000000000000000d2f4cf2f7debb244bb': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'MCD',
+    },
     '0xb200000000000000000000d5c0393796e92fcab0': {
       type: 'equity',
       subType: 'stock',
@@ -36419,11 +36611,35 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'SAP',
     },
+    '0xb200000000000000000000df14b76c292a32982d': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'GTLB',
+    },
     '0xb200000000000000000000e215e9b76ecba02468': {
       type: 'equity',
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'MRNA',
+    },
+    '0xb200000000000000000000e3e784cdf88df2959d': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'BAC',
+    },
+    '0xb200000000000000000000e4a60215e10d6d8c2b': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'CMG',
+    },
+    '0xb200000000000000000000e71d4e45d1421251cb': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'ANET',
     },
     '0xb200000000000000000000e88efe88d8ade3f0da': {
       type: 'equity',
@@ -36526,6 +36742,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'CVNA',
+    },
+    '0xb200000000000000000000ffef181db6dc5ed6a3': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'KO',
     },
     '0xb213153e6e96071cd990ba2462a30ba3f2387ae0': {
       type: 'equity',
@@ -38900,6 +39122,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'etf',
       issuer: 'dinari',
       underlying: 'ULTY',
+    },
+    '0x5614deffc4ed6e40f795fc79cdb415e52a6227e5': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'anchored',
+      underlying: 'ANT',
     },
     '0x5621737f42dae558b81269fcb9e9e70c19aa6b35': {
       type: 'equity',
