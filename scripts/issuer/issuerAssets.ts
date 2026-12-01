@@ -238,6 +238,12 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   'Staked INV::SINV': { id: 'inverse', name: 'Inverse Finance', kind: 'protocol' },
   // Inverse sinvUSD (0x3ff3…427d) — the Monolith savings vault over invUSD.
   'Staked invUSD Stablecoin::sinvUSD': { id: 'inverse', name: 'Inverse Finance', kind: 'protocol' },
+  // SwanDAO swanUSD (0x9bf2…e05e) — a Monolith dollar (Inverse DAO's stablecoin infrastructure),
+  // but SwanDAO's own deployment and governance: the desk is SwanDAO, not Inverse. Its Lender
+  // (0x4ed5…6a15) mints against wstETH and through a USDS PSM parked in sUSDS — 8.00M USDS +
+  // 386 wstETH behind 8.47M supply on 2026-12-02. sSwanUSD (0xfa80…9435) is its savings 4626.
+  'swanUSD::SWANUSD': { id: 'swandao', name: 'SwanDAO', kind: 'protocol' },
+  'Staked SwanUSD::SSWANUSD': { id: 'swandao', name: 'SwanDAO', kind: 'protocol' },
   // Yearn's own instruments: yBOLD / ysyBOLD (BOLD in Liquity's stability pools — Liquity is the
   // exposure, found by the wrapper walk) and yCRV / st-yCRV (CRV locked as veCRV for good).
   'Yearn BOLD::yBOLD': { id: 'yearn', name: 'Yearn', kind: 'protocol' },
@@ -1225,4 +1231,17 @@ export const ISSUER_EXPOSURE_CURATED: IssuerExposureGroupMap = {
   'evaUSDC::EVAUSDC': [{ id: 'wintermute', name: 'Wintermute', kind: 'institution', hops: 1 }],
   'evaUSDT::EVAUSDT': [{ id: 'wintermute', name: 'Wintermute', kind: 'institution', hops: 1 }],
   'evaETH::EVAETH': [{ id: 'wintermute', name: 'Wintermute', kind: 'institution', hops: 1 }],
+  // Curve stableswap LPs of two dollars, Inverse FiRM collateral: the holder carries both legs'
+  // credit, the larger leg first (2026-12-02). Curve is the pool, not a desk. Their money is in
+  // savingsAssets.ts.
+  // SaveDola (0x76a9…6637): sDOLA 3.86M + scrvUSD 1.59M.
+  'SaveDola::savedola': [
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 1 },
+    { id: 'curve', name: 'Curve', kind: 'protocol', hops: 1 },
+  ],
+  // DOLA/SwanUSD (0x123b…294b): DOLA 1.89M + swanUSD 0.89M.
+  'DOLA/SwanUSD::DOLAswan': [
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 1 },
+    { id: 'swandao', name: 'SwanDAO', kind: 'protocol', hops: 1 },
+  ],
 }

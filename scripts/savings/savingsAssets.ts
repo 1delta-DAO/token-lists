@@ -420,6 +420,14 @@ export const SAVINGS_CURATED: SavingsGroupMap = {
   // Inverse sinvUSD (0x3ff3…427d) — the Monolith savings vault: a plain 4626 over invUSD that
   // accrues the interest invUSD borrowers pay (~8 % APR realized, 2026-10-20). FiRM collateral.
   'Staked invUSD Stablecoin::sinvUSD': { underlying: 'invUSD', base: 'USD' },
+  // SwanDAO sSwanUSD (0xfa80…9435) — a 4626 over swanUSD (`asset()` = 0x9bf2…), the Monolith
+  // savings vault that takes swanUSD's borrower and PSM (sUSDS) yield. FiRM collateral.
+  'Staked SwanUSD::SSWANUSD': { underlying: 'swanUSD', base: 'USD' },
+  // Inverse FiRM's two Curve stableswap LPs of dollars (credit: ISSUER_EXPOSURE_CURATED). Both
+  // legs are dollars, so the LP is one; without `base` a DOLA loop on them read as a price bet,
+  // the Exponent tranche LPs' case above. `underlying` is the larger leg.
+  'SaveDola::savedola': { underlying: 'sDOLA', base: 'USD' }, // 0x76a9…6637: sDOLA + scrvUSD
+  'DOLA/SwanUSD::DOLAswan': { underlying: 'DOLA', base: 'USD' }, // 0x123b…294b: DOLA + swanUSD
   // Yearn ysyBOLD (0x2334…91cd) — "Staked yBOLD", a Yearn V3 vault over yBOLD, which is itself
   // a par 4626 over BOLD deposited in Liquity V2's stability pools; the yield accrues HERE
   // (yBOLD's own price stays 1). The money is BOLD's. FiRM and Morpho collateral.

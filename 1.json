@@ -23245,7 +23245,10 @@
           "ptAddress": "0xd59836101ff3b1dfb1da95ba541a68ae3d5fd76e",
           "syAddress": "0xea3bc608f32847b97965c5e1648bdfcd4c2c40d0"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "3jane", "name": "3Jane", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0x8f9d4ebe233fc63a3aff867d32025d172e6b4a90": {
@@ -32336,7 +32339,10 @@
           "ytAddress": "0xe603db6357cfd973923561d63ad533f45c0b48bd",
           "syAddress": "0x77d2bc95ab51b75960ec3a01e112460ea7bafb20"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "3jane", "name": "3Jane", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0xc4ed348c56223c5953939e932e315f9d72cd83ff": {
@@ -35008,7 +35014,10 @@
           "ytAddress": "0x8eb6cecae614de268d623564397210f007c81850",
           "syAddress": "0xea3bc608f32847b97965c5e1648bdfcd4c2c40d0"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "3jane", "name": "3Jane", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0xd5cf704dc17403343965b4f9cd4d7b5e9b20cc52": {
@@ -37713,7 +37722,10 @@
           "ptAddress": "0xc4ed1e8f94219e5c9dab89fc77317dfc11ebad85",
           "syAddress": "0x77d2bc95ab51b75960ec3a01e112460ea7bafb20"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "3jane", "name": "3Jane", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0xe6278b96c18591b05daf854a330519bf26227128": {
@@ -195894,7 +195906,11 @@
       "symbol": "SWANUSD",
       "logoURI": "https://assets.coingecko.com/coins/images/102179867/thumb/swanUSD-128.png?1793260456",
       "assetGroup": "swanUSD::SWANUSD",
-      "currencyId": "swanUSD::SWANUSD"
+      "currencyId": "swanUSD::SWANUSD",
+      "props": {
+        "stablecoin": { "base": "USD" },
+        "issuer": { "id": "swandao", "name": "SwanDAO", "kind": "protocol" }
+      }
     },
     "0xccc53048502f788eba33b6488fee40041cc5ada9": {
       "chainId": "1",
@@ -196400,7 +196416,11 @@
       "symbol": "SSWANUSD",
       "logoURI": "https://assets.coingecko.com/coins/images/102180279/thumb/sSwanUSD-1024.png?1794663151",
       "assetGroup": "Staked SwanUSD::SSWANUSD",
-      "currencyId": "Staked SwanUSD::SSWANUSD"
+      "currencyId": "Staked SwanUSD::SSWANUSD",
+      "props": {
+        "savings": { "underlying": "swanUSD", "base": "USD" },
+        "issuer": { "id": "swandao", "name": "SwanDAO", "kind": "protocol" }
+      }
     },
     "0xd0a32f6d4850f9d6df7d4f8f84af1fcd3cf993cc": {
       "chainId": "1",
@@ -196673,7 +196693,17 @@
           "score": 3,
           "category": "YIELD_STABLE",
           "source": "whitelist"
-        }
+        },
+        "savings": { "underlying": "sDOLA", "base": "USD" },
+        "issuerExposures": [
+          {
+            "id": "inverse",
+            "name": "Inverse Finance",
+            "kind": "protocol",
+            "hops": 1
+          },
+          { "id": "curve", "name": "Curve", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0x08c0833af1331831759b8e0bfef1bc5738436325": {
@@ -196788,7 +196818,19 @@
       "symbol": "DOLAswan",
       "logoURI": "data:image/webp;base64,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",
       "assetGroup": "DOLA/SwanUSD::DOLAswan",
-      "currencyId": "DOLA/SwanUSD::DOLAswan"
+      "currencyId": "DOLA/SwanUSD::DOLAswan",
+      "props": {
+        "savings": { "underlying": "DOLA", "base": "USD" },
+        "issuerExposures": [
+          {
+            "id": "inverse",
+            "name": "Inverse Finance",
+            "kind": "protocol",
+            "hops": 1
+          },
+          { "id": "swandao", "name": "SwanDAO", "kind": "protocol", "hops": 1 }
+        ]
+      }
     },
     "0x231b1e6d55f163a55629c4ada2dfe714349ae237": {
       "chainId": "1",

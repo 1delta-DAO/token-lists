@@ -54,6 +54,9 @@ export const STABLECOIN_MANUAL: StablecoinGroupMap = {
   // tag, which Jupiter dropped by 2026-10-23 (tags now `yb`/`yield`), so the mint lost its money
   // and fell out of every dollar desk. The EVM deployments carry it through the symbol snapshot.
   USDY: { base: 'USD' },
+  // SwanDAO swanUSD (1: 0x9bf2…e05e) — a Monolith dollar (wstETH CDP + USDS PSM), not in the
+  // DeFiLlama feed. Without it sSwanUSD / DOLAswan loops on Inverse FiRM read as price bets.
+  'swanUSD::SWANUSD': { base: 'USD' },
 }
 
 export const STABLECOIN_MAP: StablecoinGroupMap = { ...loadSnapshot(), ...STABLECOIN_MANUAL }
