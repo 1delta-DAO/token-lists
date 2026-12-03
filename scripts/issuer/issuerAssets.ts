@@ -217,6 +217,8 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   'Strata Junior PRIME::JRPRIME': { id: 'strata', name: 'Strata', kind: 'protocol' },
   'Strata Senior nOPAL::SRNOPAL': { id: 'strata', name: 'Strata', kind: 'protocol' },
   'Strata Junior nOPAL::JRNOPAL': { id: 'strata', name: 'Strata', kind: 'protocol' },
+  'Strata Senior USDe+::srUSDe+': { id: 'strata', name: 'Strata', kind: 'protocol' },
+  'Strata Junior USDe+::jrUSDe+': { id: 'strata', name: 'Strata', kind: 'protocol' },
   'Strata Pre-deposit Receipt Token::pUSDe': { id: 'strata', name: 'Strata', kind: 'protocol' },
   // Tori — the only STRUSD in the lists is "Tori Staked trUSD" (0x2808…),
   // whose `asset()` is 0xd058…, listed as `Tori trUSD::TRUSD`.

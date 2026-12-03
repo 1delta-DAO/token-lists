@@ -217,6 +217,8 @@ export const SAVINGS_CURATED: SavingsGroupMap = {
   'Strata Junior mHYPER::JRMHYPER': { underlying: 'USDC', base: 'USD' },
   'Strata Senior nOPAL::SRNOPAL': { underlying: 'USDC', base: 'USD' },
   'Strata Junior nOPAL::JRNOPAL': { underlying: 'USDC', base: 'USD' },
+  'Strata Senior USDe+::srUSDe+': { underlying: 'USDe', base: 'USD' },
+  'Strata Junior USDe+::jrUSDe+': { underlying: 'USDe', base: 'USD' },
   'Strata Senior mM1-USD::SRMM1-USD': { underlying: 'USDC', base: 'USD' },
   'Strata Junior mM1-USD::JRMM1-USD': { underlying: 'USDC', base: 'USD' },
   'Strata Senior USDat::SRUSDAT': { underlying: 'USDat', base: 'USD' },
