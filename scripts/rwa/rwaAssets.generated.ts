@@ -12917,6 +12917,12 @@ export const RWA_GENERATED: RwaRegistry = {
       underlying: 'NVO',
     },
     '0x08ce97f3d5cf11e577d091ab048bc5e2eae3fabb': { type: 'fund', subType: 'etf', issuer: 'ondo', underlying: 'AGG' },
+    '0x091d185e0702131a3047beb6460454f43d667e80': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'bstocks',
+      underlying: 'FRHC',
+    },
     '0x091fc7778e6932d4009b087b191d1ee3bac5729a': {
       type: 'equity',
       subType: 'stock',
@@ -13759,6 +13765,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'backed',
       underlying: 'SHAZ',
     },
+    '0x2480a1b8e5f68752fe880fba96e5517369a5f6a1': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'IBIT',
+    },
     '0x24824404bb9577697d11a07a5d88341191de6578': {
       type: 'fund',
       subType: 'etf',
@@ -14510,6 +14522,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'bstocks',
       underlying: 'GOOGL',
     },
+    '0x3f9550a5355e11c4c4e24a82e47b53a4a5d1e17d': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'IGV',
+    },
     '0x3f95aa88ddbb7d9d484aa3d482bf0a80009c52c9': { type: 'credit', subType: 'treasury', issuer: 'backed' },
     '0x3fcd741646a9790635b938cdb69af5df356cbaab': { type: 'fund', subType: 'etf', issuer: 'ondo', underlying: 'PALL' },
     '0x400f1e257f86d25578a0928c94dc95115f09d5c9': {
@@ -14549,6 +14567,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'ondo',
       underlying: 'IONQ',
+    },
+    '0x41333df9e7639188bbfca5522dc4844398af9f9e': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'backed',
+      underlying: 'TCENT',
     },
     '0x41622a9125a22767df8c1dc79fc17299bac4bd0b': {
       type: 'equity',
@@ -14922,6 +14946,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'backed',
       underlying: 'NWG',
+    },
+    '0x4c7ae9c293641cd1530ba3ab1b14ef004193e928': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'ARTY',
     },
     '0x4cbf89ed7bb30b8a860fa86d3c96e9c72931299b': {
       type: 'equity',
@@ -18500,6 +18530,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'backed',
       underlying: 'QUBT',
+    },
+    '0xcd1e9a6d7416674347c44e7a95b1f5954540fffd': {
+      type: 'fund',
+      subType: 'etf',
+      issuer: 'bstocks',
+      underlying: 'SOXX',
     },
     '0xcd1f04e13a903fc20840b6166610954baa8bd533': {
       type: 'equity',

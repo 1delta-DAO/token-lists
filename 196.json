@@ -35,6 +35,7 @@
       "props": {
         "pendle": {
           "tokenType": "YT",
+          "marketAddress": "0x56d13f02c0b6610c84f0306a074eb00a79de567a",
           "expiry": 1813795200,
           "underlyingAsset": "0x9cd57d3685e6868cacaa8bdcaaf52cbdebf4fa25",
           "ptAddress": "0xc62145026ae1f39c836f60aac217384c2487649f",
@@ -115,6 +116,7 @@
       "props": {
         "pendle": {
           "tokenType": "YT",
+          "marketAddress": "0x31724d0ab2be85b521fecbfad657541c79908f5c",
           "expiry": 1813795200,
           "underlyingAsset": "0x0bb150dfa86ea5d7742f07fefcd8e8eda81d64ef",
           "ptAddress": "0xd060cc9834cf655cde650dd0c78ac59d98f690a1",
@@ -216,7 +218,14 @@
       "assetGroup": "sUSDat X::SY-sUSDat",
       "currencyId": "sUSDat X::SY-sUSDat",
       "props": {
-        "pendle": { "tokenType": "SY" },
+        "pendle": {
+          "tokenType": "SY",
+          "marketAddress": "0x56d13f02c0b6610c84f0306a074eb00a79de567a",
+          "expiry": 1813795200,
+          "underlyingAsset": "0x9cd57d3685e6868cacaa8bdcaaf52cbdebf4fa25",
+          "ptAddress": "0xc62145026ae1f39c836f60aac217384c2487649f",
+          "ytAddress": "0x19edea7ae4272a6762e04f5b623cd0c2a49af290"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -314,7 +323,14 @@
       "assetGroup": "USDat X::SY-USDat",
       "currencyId": "USDat X::SY-USDat",
       "props": {
-        "pendle": { "tokenType": "SY" },
+        "pendle": {
+          "tokenType": "SY",
+          "marketAddress": "0x31724d0ab2be85b521fecbfad657541c79908f5c",
+          "expiry": 1813795200,
+          "underlyingAsset": "0x0bb150dfa86ea5d7742f07fefcd8e8eda81d64ef",
+          "ptAddress": "0xd060cc9834cf655cde650dd0c78ac59d98f690a1",
+          "ytAddress": "0x306fe41b42e3f2c502bb97103b7acc724a523b58"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -354,6 +370,7 @@
       "props": {
         "pendle": {
           "tokenType": "PT",
+          "marketAddress": "0x56d13f02c0b6610c84f0306a074eb00a79de567a",
           "expiry": 1813795200,
           "underlyingAsset": "0x9cd57d3685e6868cacaa8bdcaaf52cbdebf4fa25",
           "ytAddress": "0x19edea7ae4272a6762e04f5b623cd0c2a49af290",
@@ -377,6 +394,7 @@
       "props": {
         "pendle": {
           "tokenType": "PT",
+          "marketAddress": "0x31724d0ab2be85b521fecbfad657541c79908f5c",
           "expiry": 1813795200,
           "underlyingAsset": "0x0bb150dfa86ea5d7742f07fefcd8e8eda81d64ef",
           "ytAddress": "0x306fe41b42e3f2c502bb97103b7acc724a523b58",
@@ -15890,7 +15908,11 @@
             }
           ]
         },
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "river", "name": "River", "kind": "protocol" }
       }

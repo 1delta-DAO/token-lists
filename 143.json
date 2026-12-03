@@ -403,7 +403,14 @@
       "assetGroup": "apyUSD Monad::SY-apyUSD::143::0",
       "currencyId": "apyUSD Monad::SY-apyUSD",
       "props": {
-        "pendle": { "tokenType": "SY" },
+        "pendle": {
+          "tokenType": "SY",
+          "marketAddress": "0x5d9c00d6463ee255a36fc14c2ac54c4db25ea22a",
+          "expiry": 1802304000,
+          "underlyingAsset": "0xfd957d7e27d239da5455b82303b2f618f73a9c49",
+          "ptAddress": "0xeb733cff5325c384f1a1a6ceadea0c1c36055198",
+          "ytAddress": "0xe7775970357541ee6ee7e884dc760c2a5b904618"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
           { "id": "apyx", "name": "Apyx", "kind": "protocol", "hops": 1 }
@@ -1173,6 +1180,7 @@
       "props": {
         "pendle": {
           "tokenType": "YT",
+          "marketAddress": "0x5d9c00d6463ee255a36fc14c2ac54c4db25ea22a",
           "expiry": 1802304000,
           "underlyingAsset": "0xfd957d7e27d239da5455b82303b2f618f73a9c49",
           "ptAddress": "0xeb733cff5325c384f1a1a6ceadea0c1c36055198",
@@ -1225,6 +1233,7 @@
       "props": {
         "pendle": {
           "tokenType": "PT",
+          "marketAddress": "0x5d9c00d6463ee255a36fc14c2ac54c4db25ea22a",
           "expiry": 1802304000,
           "underlyingAsset": "0xfd957d7e27d239da5455b82303b2f618f73a9c49",
           "ytAddress": "0xe7775970357541ee6ee7e884dc760c2a5b904618",
@@ -3489,7 +3498,11 @@
       "assetGroup": "Mento British Pound::GBPm",
       "currencyId": "Mento British Pound::GBPm",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "GBP" },
         "issuer": { "id": "mento", "name": "Mento", "kind": "protocol" }
       }
@@ -4056,9 +4069,9 @@
           "source": "stablecoin"
         },
         "ccip": {
-          "pool": "0x4ea35565147a7a6bfdaf7e605bdcda4bd039a540",
+          "pool": "0x76e1d575363ecef97d02f58884638c7154f4454c",
           "poolType": "burnMint",
-          "poolVersion": "1.6.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1"]
         },
@@ -6174,6 +6187,16 @@
           "kind": "institution"
         }
       }
+    },
+    "0x19d1b398c195c429db145b7ad75be29f9913b5c9": {
+      "chainId": "143",
+      "decimals": 18,
+      "name": "Midas Hyperithm Arbitrage",
+      "address": "0x19d1b398c195c429db145b7ad75be29f9913b5c9",
+      "symbol": "MARB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102176631/thumb/marb-Dk_69cOu.png?1788920194",
+      "assetGroup": "Midas Hyperithm Arbitrage::MARB",
+      "currencyId": "Midas Hyperithm Arbitrage::MARB"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "143",
