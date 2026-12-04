@@ -40,6 +40,7 @@ import { fileURLToPath } from 'url'
 import { Chain } from '@1delta/chain-registry'
 import { WRAPPED_NATIVE_INFO } from '@1delta/wnative'
 import { lookupNestIdentity, nestGroupOf } from './rwa/nestIdentity'
+import { mergeSolanaIntoOmnis } from './solana/omni'
 import { isUsdt0Deployment, USDT0_IDENTITY } from './oft/usdt0Identity'
 import { applyLogoOverrides } from './logos/logoOverrides'
 // import { scrapeAllPermits } from '../permit/scrapeAllPermits'
@@ -857,6 +858,11 @@ async function readTokenLists(): Promise<{
       }
     }
   })
+
+  // Solana is published by `npm run solana` (base58 mints keep their case, so
+  // it never runs through the loop above); fold it into the omni groups
+  const solanaAdded = mergeSolanaIntoOmnis(omnis, path.resolve(__dirname, '../solana.json'))
+  console.log(`omni-list: ${solanaAdded} Solana currencies merged`)
 
   // attach names if not given
   Object.entries(omnis).forEach(([e, data]) => {
