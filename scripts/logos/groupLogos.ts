@@ -44,6 +44,20 @@ const BY_SYMBOL_PATH = path.join(repoRoot, 'logos-by-symbol.json')
 const isSelfHosted = (uri: string) => uri.includes('1delta-DAO/asset-icons')
 
 /**
+ * Tickers that name a COIN no list carries, answered with that coin's own mark.
+ *
+ * `BTC` means bitcoin — a funding market, a price, a group's unit — yet bitcoin is
+ * a token on no chain we list. The ticker went to the WBTC group (its backfilled
+ * `symbol` is `BTC`), so "BTC" drew BitGo's wrapper. The mark here is not any
+ * deployment's: asset-icons `BTC.webp` is referenced by no chain list (the Bitcoin
+ * L2s' gas rows keep `native/btc.webp`). Only `logos-by-symbol.json` reads this;
+ * `logos.json` and every chain list stay as the sources have them.
+ */
+const COIN_TICKERS: { [symbol: string]: string } = {
+  BTC: 'https://raw.githubusercontent.com/1delta-DAO/asset-icons/main/BTC.webp',
+}
+
+/**
  * Field-by-field comparison of two rank tuples, lowest wins.
  *
  * NOT `a < b`: JavaScript compares arrays by stringifying them, so
@@ -220,6 +234,8 @@ function main() {
       }
     }
   }
+
+  Object.assign(bySymbol, COIN_TICKERS)
 
   const files: [string, object][] = [
     [BY_GROUP_PATH, byGroup],
