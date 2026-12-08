@@ -913,6 +913,13 @@ export const ADDRESS_GROUP_OVERRIDE: Record<string, string> = {
   '1:0x420412e765bfa6d85aaac94b4f7b708c89be2e2b': 'Brazilian Digital v1 (superseded)::BRZ',
   '137:0x491a4eb4f1fc3bff8e1d2fc856a6a46663ad556f': 'Brazilian Digital v1 (superseded)::BRZ',
   '43114:0x491a4eb4f1fc3bff8e1d2fc856a6a46663ad556f': 'Brazilian Digital v1 (superseded)::BRZ',
+  // Pendle PT-USDe-30NOV2027 on Ethereum, deployed twice by the same YieldContractFactory
+  // (0x3e6e…4637). 0x1cae…d143 is the abandoned one: totalSupply 0, its SY 0xf313…353f ("SY
+  // USDe") has supply 0 and no market. It held the plain group and pushed the live PT
+  // (0x2479…c7e5, 50.0M supply, market 0x3f71…d45b, Inverse FiRM collateral) into
+  // `…::1::0` (2026-12-08). The jrDOLA shape: both moves, or our own list carries it forward.
+  '1:0x1cae1e0a328485e100be74866c829948f170d143': 'PT USDe (USDe) Ethereum (unused)::PT-USDe-30NOV2027',
+  '1:0x247934a535e4a37b95c13feb7efef778e39dc7e5': 'PT USDe (USDe) Ethereum::PT-USDe-30NOV2027',
 }
 
 export function overrideAssetGroupByAddress(chainId: string, lcAddress: string, gr: string) {

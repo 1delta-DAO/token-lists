@@ -4502,7 +4502,7 @@
       "address": "0x1cae1e0a328485e100be74866c829948f170d143",
       "symbol": "PT-USDe-30NOV2027",
       "logoURI": "https://storage.googleapis.com/pendle-assets-staging/images/assets/unknown.svg",
-      "assetGroup": "PT USDe (USDe) Ethereum::PT-USDe-30NOV2027",
+      "assetGroup": "PT USDe (USDe) Ethereum (unused)::PT-USDe-30NOV2027",
       "currencyId": "PT USDe (USDe) Ethereum::PT-USDe-30NOV2027",
       "props": {
         "pendle": {
@@ -6080,7 +6080,7 @@
       "address": "0x247934a535e4a37b95c13feb7efef778e39dc7e5",
       "symbol": "PT-USDe-30NOV2027",
       "logoURI": "https://storage.googleapis.com/prod-pendle-bucket-a/images/uploads/f4871114-f555-4801-8e67-7996543fe373.svg",
-      "assetGroup": "PT USDe (USDe) Ethereum::PT-USDe-30NOV2027::1::0",
+      "assetGroup": "PT USDe (USDe) Ethereum::PT-USDe-30NOV2027",
       "currencyId": "PT USDe (USDe) Ethereum::PT-USDe-30NOV2027",
       "props": {
         "pendle": {
@@ -196640,7 +196640,16 @@
           "score": 3,
           "category": "YIELD_STABLE",
           "source": "whitelist"
-        }
+        },
+        "savings": { "underlying": "DOLA", "base": "USD" },
+        "issuer": {
+          "id": "inverse",
+          "name": "Inverse Finance",
+          "kind": "protocol"
+        },
+        "issuerExposures": [
+          { "id": "ethena", "name": "Ethena", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0x1fc80cfcf5b345b904a0fb36d4222196ed9eb8a5": {
@@ -196657,7 +196666,18 @@
           "score": 3,
           "category": "YIELD_STABLE",
           "source": "whitelist"
-        }
+        },
+        "savings": { "underlying": "DOLA-sUSDe", "base": "USD" },
+        "issuer": { "id": "yearn", "name": "Yearn", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "inverse",
+            "name": "Inverse Finance",
+            "kind": "protocol",
+            "hops": 2
+          },
+          { "id": "ethena", "name": "Ethena", "kind": "protocol", "hops": 2 }
+        ]
       }
     },
     "0x8b83c4aa949254895507d09365229bc3a8c7f710": {
@@ -196674,7 +196694,16 @@
           "score": 3,
           "category": "YIELD_STABLE",
           "source": "whitelist"
-        }
+        },
+        "savings": { "underlying": "DOLA", "base": "USD" },
+        "issuer": {
+          "id": "inverse",
+          "name": "Inverse Finance",
+          "kind": "protocol"
+        },
+        "issuerExposures": [
+          { "id": "sky", "name": "Sky", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0x342d24f2a3233f7ac8a7347fa239187bfd186066": {
@@ -196691,7 +196720,18 @@
           "score": 3,
           "category": "YIELD_STABLE",
           "source": "whitelist"
-        }
+        },
+        "savings": { "underlying": "DOLA-sUSDS", "base": "USD" },
+        "issuer": { "id": "yearn", "name": "Yearn", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "inverse",
+            "name": "Inverse Finance",
+            "kind": "protocol",
+            "hops": 2
+          },
+          { "id": "sky", "name": "Sky", "kind": "protocol", "hops": 2 }
+        ]
       }
     },
     "0xff17dab22f1e61078aba2623c89ce6110e878b3c": {
@@ -196748,7 +196788,20 @@
       "symbol": "yvCurve-sDOLA-scrvUSD-f",
       "logoURI": "data:image/webp;base64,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",
       "assetGroup": "Curve sDOLA-scrvUSD Factory yVault::yvCurve-sDOLA-scrvUSD-f",
-      "currencyId": "Curve sDOLA-scrvUSD Factory yVault::yvCurve-sDOLA-scrvUSD-f"
+      "currencyId": "Curve sDOLA-scrvUSD Factory yVault::yvCurve-sDOLA-scrvUSD-f",
+      "props": {
+        "savings": { "underlying": "savedola", "base": "USD" },
+        "issuer": { "id": "yearn", "name": "Yearn", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "inverse",
+            "name": "Inverse Finance",
+            "kind": "protocol",
+            "hops": 2
+          },
+          { "id": "curve", "name": "Curve", "kind": "protocol", "hops": 2 }
+        ]
+      }
     },
     "0x6691dbb44154a9f23f8357c56fc9ff5548a8bdc4": {
       "chainId": "1",
@@ -196824,7 +196877,17 @@
           "score": 3,
           "category": "YIELD_STABLE",
           "source": "whitelist"
-        }
+        },
+        "savings": { "underlying": "reUSD", "base": "USD" },
+        "issuer": { "id": "resupply", "name": "Resupply", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "inverse",
+            "name": "Inverse Finance",
+            "kind": "protocol",
+            "hops": 1
+          }
+        ]
       }
     },
     "0x7c439df9ade8831180ea4d546c1e910d4ba71a86": {
@@ -196841,7 +196904,23 @@
           "score": 3,
           "category": "YIELD_STABLE",
           "source": "whitelist"
-        }
+        },
+        "savings": { "underlying": "reusdsdola", "base": "USD" },
+        "issuer": { "id": "yearn", "name": "Yearn", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "resupply",
+            "name": "Resupply",
+            "kind": "protocol",
+            "hops": 2
+          },
+          {
+            "id": "inverse",
+            "name": "Inverse Finance",
+            "kind": "protocol",
+            "hops": 2
+          }
+        ]
       }
     },
     "0x123b0134930bd5cf8f26b3e3c621acbc791a294b": {
@@ -197088,6 +197167,38 @@
       "assetGroup": "VerityAI::VERITY",
       "currencyId": "VerityAI::VERITY"
     },
+    "0xe28a0b125978d9168075face5fcd7b43ca70c128": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Strata Senior USDe+",
+      "address": "0xe28a0b125978d9168075face5fcd7b43ca70c128",
+      "symbol": "srUSDe+",
+      "assetGroup": "Strata Senior USDe+::srUSDe+",
+      "currencyId": "Strata Senior USDe+::srUSDe+",
+      "props": {
+        "savings": { "underlying": "USDe", "base": "USD" },
+        "issuer": { "id": "strata", "name": "Strata", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "ethena", "name": "Ethena", "kind": "protocol", "hops": 1 }
+        ]
+      }
+    },
+    "0xa2cebd46a6f6eea9e84652d35b55381c300f853d": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Strata Junior USDe+",
+      "address": "0xa2cebd46a6f6eea9e84652d35b55381c300f853d",
+      "symbol": "jrUSDe+",
+      "assetGroup": "Strata Junior USDe+::jrUSDe+",
+      "currencyId": "Strata Junior USDe+::jrUSDe+",
+      "props": {
+        "savings": { "underlying": "USDe", "base": "USD" },
+        "issuer": { "id": "strata", "name": "Strata", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "ethena", "name": "Ethena", "kind": "protocol", "hops": 1 }
+        ]
+      }
+    },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "1",
       "decimals": 18,
@@ -197101,24 +197212,6 @@
         "isNative": true,
         "wrapped": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
       }
-    },
-    "0xe28a0b125978d9168075face5fcd7b43ca70c128": {
-      "chainId": "1",
-      "decimals": 18,
-      "name": "Strata Senior USDe+",
-      "address": "0xe28a0b125978d9168075face5fcd7b43ca70c128",
-      "symbol": "srUSDe+",
-      "assetGroup": "Strata Senior USDe+::srUSDe+",
-      "currencyId": "Strata Senior USDe+::srUSDe+"
-    },
-    "0xa2cebd46a6f6eea9e84652d35b55381c300f853d": {
-      "chainId": "1",
-      "decimals": 18,
-      "name": "Strata Junior USDe+",
-      "address": "0xa2cebd46a6f6eea9e84652d35b55381c300f853d",
-      "symbol": "jrUSDe+",
-      "assetGroup": "Strata Junior USDe+::jrUSDe+",
-      "currencyId": "Strata Junior USDe+::jrUSDe+"
     }
   },
   "mainTokens": [

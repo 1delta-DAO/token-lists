@@ -3228,6 +3228,66 @@
     "what": "Backed tokenized stock · tracks Curtiss-Wright",
     "source": "derived"
   },
+  "Curve DOLA-sUSDS Factory yVault::yvCurve-DOLA-sUSDS-f": {
+    "what": "Yearn v2 vault on the Curve DOLA/sUSDS LP · compounds Convex rewards",
+    "body": "A Yearn v2 (0.4.6) vault whose asset is the Curve DOLA/sUSDS LP (DOLA + sUSDS); its strategy stakes the LP on Convex, harvests the CRV and CVX rewards and sells them for more LP, raising the share price. Yearn takes a 10 % performance fee on harvested gains and no management fee (read on-chain 2026-12-08). It is Inverse Finance FiRM collateral.",
+    "backing": "Curve DOLA/sUSDS LP staked on Convex",
+    "yieldSource": "The LP's own swap fees and leg yield, plus compounded Convex CRV/CVX rewards, less Yearn's 10 % performance fee",
+    "redemption": "withdraw(shares) on the vault pays the LP at the share price; the LP then exits through the Curve pool",
+    "issuer": "Yearn",
+    "links": [
+      "https://etherscan.io/token/0x342d24f2a3233f7ac8a7347fa239187bfd186066",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
+  },
+  "Curve DOLA-sUSDe Factory yVault::yvCurve-DOLA-sUSDe-f": {
+    "what": "Yearn v2 vault on the Curve DOLA/sUSDe LP · compounds Convex rewards",
+    "body": "A Yearn v2 (0.4.6) vault whose asset is the Curve DOLA/sUSDe LP (DOLA + sUSDe); its strategy stakes the LP on Convex, harvests the CRV and CVX rewards and sells them for more LP, raising the share price. Yearn takes a 10 % performance fee on harvested gains and no management fee (read on-chain 2026-12-08). It is Inverse Finance FiRM collateral.",
+    "backing": "Curve DOLA/sUSDe LP staked on Convex",
+    "yieldSource": "The LP's own swap fees and leg yield, plus compounded Convex CRV/CVX rewards, less Yearn's 10 % performance fee",
+    "redemption": "withdraw(shares) on the vault pays the LP at the share price; the LP then exits through the Curve pool",
+    "issuer": "Yearn",
+    "links": [
+      "https://etherscan.io/token/0x1fc80cfcf5b345b904a0fb36d4222196ed9eb8a5",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
+  },
+  "Curve reUSD-sDOLA Factory yVault::yvCurve-reUSD-sDOLA-f": {
+    "what": "Yearn v2 vault on the Curve reUSD/sDOLA LP · compounds Convex rewards",
+    "body": "A Yearn v2 (0.4.6) vault whose asset is the Curve reUSD/sDOLA LP (reUSD + sDOLA); its strategy stakes the LP on Convex, harvests the CRV and CVX rewards and sells them for more LP, raising the share price. Yearn takes a 10 % performance fee on harvested gains and no management fee (read on-chain 2026-12-08). It is Inverse Finance FiRM collateral.",
+    "backing": "Curve reUSD/sDOLA LP staked on Convex",
+    "yieldSource": "The LP's own swap fees and leg yield, plus compounded Convex CRV/CVX rewards, less Yearn's 10 % performance fee",
+    "redemption": "withdraw(shares) on the vault pays the LP at the share price; the LP then exits through the Curve pool",
+    "issuer": "Yearn",
+    "links": [
+      "https://etherscan.io/token/0x7c439df9ade8831180ea4d546c1e910d4ba71a86",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
+  },
+  "Curve sDOLA-scrvUSD Factory yVault::yvCurve-sDOLA-scrvUSD-f": {
+    "what": "Yearn v2 vault on the Curve sDOLA/scrvUSD LP · compounds Convex rewards",
+    "body": "A Yearn v2 (0.4.6) vault whose asset is the Curve sDOLA/scrvUSD LP (sDOLA + scrvUSD); its strategy stakes the LP on Convex, harvests the CRV and CVX rewards and sells them for more LP, raising the share price. Yearn takes a 10 % performance fee on harvested gains and no management fee (read on-chain 2026-12-08). It is Inverse Finance FiRM collateral.",
+    "backing": "Curve sDOLA/scrvUSD LP staked on Convex",
+    "yieldSource": "The LP's own swap fees and leg yield, plus compounded Convex CRV/CVX rewards, less Yearn's 10 % performance fee",
+    "redemption": "withdraw(shares) on the vault pays the LP at the share price; the LP then exits through the Curve pool",
+    "issuer": "Yearn",
+    "links": [
+      "https://etherscan.io/token/0x08c0833af1331831759b8e0bfef1bc5738436325",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
+  },
   "Cygnus Finance Global USD::CGUSD": {
     "what": "Cygnus Finance USD stablecoin",
     "source": "derived"
@@ -3294,8 +3354,49 @@
     "source": "curated"
   },
   "DOLA/SwanUSD::DOLAswan": {
-    "what": "Inverse Finance savings wrapper of DOLA · earns its savings rate",
-    "source": "derived"
+    "what": "Curve stableswap LP of DOLA + swanUSD · swap fees only",
+    "body": "The LP token of a Curve StableSwap-NG pool holding DOLA and swanUSD on Ethereum; it is Inverse Finance FiRM collateral. Both legs are plain dollars, so the LP earns only the pool's 0.01 % swap fee, which stays in the pool and raises the LP's value. The bare LP earns no CRV or CVX: gauge and Convex rewards go only to staked LPs. swanUSD is SwanDAO's Monolith CDP dollar.",
+    "backing": "The pool's DOLA and swanUSD balances",
+    "yieldSource": "Curve swap fees",
+    "redemption": "remove_liquidity on the pool: both coins pro rata, or one coin (DOLA or swanUSD) at the pool's price",
+    "issuer": "Curve (pool)",
+    "links": [
+      "https://etherscan.io/token/0x123b0134930bd5cf8f26b3e3c621acbc791a294b",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
+  },
+  "DOLA/sUSDS::DOLA-sUSDS": {
+    "what": "Curve stableswap LP of DOLA + sUSDS · swap fees + Sky Savings Rate",
+    "body": "The LP token of a Curve StableSwap-NG pool holding DOLA and sUSDS on Ethereum; it is Inverse Finance FiRM collateral. The pool's 0.01 % swap fee stays in the pool and raises the LP's value, and the Sky Savings Rate on sUSDS accrues to the LP through that leg's rising share price. The bare LP earns no CRV or CVX: gauge and Convex rewards go only to staked LPs (Yearn's yvCurve vault stakes and compounds them). On 2026-12-08 it held 3.78M DOLA and 0.80M sUSDS (about $0.9M).",
+    "backing": "The pool's DOLA and sUSDS balances",
+    "yieldSource": "Curve swap fees plus the Sky Savings Rate on sUSDS",
+    "redemption": "remove_liquidity on the pool: both coins pro rata, or one coin (DOLA or sUSDS) at the pool's price",
+    "issuer": "Curve (pool)",
+    "links": [
+      "https://etherscan.io/token/0x8b83c4aa949254895507d09365229bc3a8c7f710",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
+  },
+  "DOLA/sUSDe::DOLA-sUSDe": {
+    "what": "Curve stableswap LP of DOLA + sUSDe · swap fees + sUSDe yield",
+    "body": "The LP token of a Curve StableSwap-NG pool holding DOLA and sUSDe on Ethereum; it is Inverse Finance FiRM collateral. The pool's 0.01 % swap fee stays in the pool and raises the LP's value, and the sUSDe staking yield accrues to the LP through that leg's rising share price. The bare LP earns no CRV or CVX: gauge and Convex rewards go only to staked LPs (Yearn's yvCurve vault stakes and compounds them). On 2026-12-08 it held 25.8M DOLA and 4.87M sUSDe (about $6.2M), so DOLA is most of it.",
+    "backing": "The pool's DOLA and sUSDe balances",
+    "yieldSource": "Curve swap fees plus the sUSDe staking yield",
+    "redemption": "remove_liquidity on the pool: both coins pro rata, or one coin (DOLA or sUSDe) at the pool's price",
+    "issuer": "Curve (pool)",
+    "links": [
+      "https://etherscan.io/token/0x744793b5110f6ca9cc7cdfe1ce16677c3eb192ef",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
   },
   "DTE Energy xStock::DTEX": {
     "what": "Backed tokenized stock · tracks DTE Energy",
@@ -9778,6 +9879,10 @@
     "what": "Pendle principal token on USDe · matured 25 Sep 2025",
     "source": "derived"
   },
+  "PT USDe (USDe) Ethereum (unused)::PT-USDe-30NOV2027": {
+    "what": "Pendle principal token on USDe · redeems for USDe on 30 Nov 2027 · fixed rate",
+    "source": "derived"
+  },
   "PT USDe (USDe) Ethereum::PT-USDe-13AUG2026": {
     "what": "Pendle principal token on USDe · matured 13 Aug 2026",
     "source": "derived"
@@ -9815,10 +9920,6 @@
     "source": "derived"
   },
   "PT USDe (USDe) Ethereum::PT-USDe-30NOV2027": {
-    "what": "Pendle principal token on USDe · redeems for USDe on 30 Nov 2027 · fixed rate",
-    "source": "derived"
-  },
-  "PT USDe (USDe) Ethereum::PT-USDe-30NOV2027::1::0": {
     "what": "Pendle principal token on USDe · redeems for USDe on 30 Nov 2027 · fixed rate",
     "source": "derived"
   },
@@ -15350,8 +15451,19 @@
     "source": "curated"
   },
   "SaveDola::savedola": {
-    "what": "Inverse Finance savings wrapper of sDOLA · earns its savings rate",
-    "source": "derived"
+    "what": "Curve stableswap LP of sDOLA + scrvUSD · swap fees + both savings rates",
+    "body": "The LP token of a Curve StableSwap-NG pool holding sDOLA and scrvUSD on Ethereum; it is Inverse Finance FiRM collateral. The pool's 0.01 % swap fee stays in the pool and raises the LP's value, and the savings rate of each leg (sDOLA and scrvUSD) accrues to the LP through each leg's rising share price. The bare LP earns no CRV or CVX: gauge and Convex rewards go only to staked LPs (Yearn's yvCurve vault stakes and compounds them). Both legs are savings tokens, so neither is a plain dollar.",
+    "backing": "The pool's sDOLA and scrvUSD balances",
+    "yieldSource": "Curve swap fees plus the savings rate of each leg (sDOLA and scrvUSD)",
+    "redemption": "remove_liquidity on the pool: both coins pro rata, or one coin (sDOLA or scrvUSD) at the pool's price",
+    "issuer": "Curve (pool)",
+    "links": [
+      "https://etherscan.io/token/0x76a962ba6770068bcf454d34dde17175611e6637",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
   },
   "Savings Green USD::sGREEN": {
     "what": "Ripe savings vault on Base · ERC-4626 over GREEN, earns Ripe borrow interest",
@@ -26219,6 +26331,21 @@
   "reUSD Monad::SY-reUSD::143::0": {
     "what": "Pendle standardized wrapper (SY) of reUSD",
     "source": "derived"
+  },
+  "reUSD/sDola::reusdsdola": {
+    "what": "Curve stableswap LP of reUSD + sDOLA · swap fees + sDOLA yield",
+    "body": "The LP token of a Curve StableSwap-NG pool holding reUSD and sDOLA on Ethereum; it is Inverse Finance FiRM collateral. The pool's 0.02 % swap fee stays in the pool and raises the LP's value, and the sDOLA savings rate accrues to the LP through that leg's rising share price. The bare LP earns no CRV or CVX: gauge and Convex rewards go only to staked LPs (Yearn's yvCurve vault stakes and compounds them). reUSD is Resupply's CDP dollar. On 2026-12-08 it held 1.31M reUSD and 0.49M sDOLA (about $0.7M).",
+    "backing": "The pool's reUSD and sDOLA balances",
+    "yieldSource": "Curve swap fees plus the sDOLA savings rate",
+    "redemption": "remove_liquidity on the pool: both coins pro rata, or one coin (reUSD or sDOLA) at the pool's price",
+    "issuer": "Curve (pool)",
+    "links": [
+      "https://etherscan.io/token/0x48d670d189b4b48757992d36897bca6e3f889040",
+      "https://www.inverse.finance/firm"
+    ],
+    "updated": "2026-12-08",
+    "confidence": "high",
+    "source": "curated"
   },
   "reUSDe Ethereum::SY-reUSDe": {
     "what": "Pendle standardized wrapper (SY) of reUSDe",

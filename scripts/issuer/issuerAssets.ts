@@ -85,6 +85,10 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   'Re Protocol reUSD::REUSD': { id: 're', name: 'Re', kind: 'protocol' },
   'Re Protocol reUSD::reUSD': { id: 're', name: 'Re', kind: 'protocol' },
   'Resupply USD::REUSD': { id: 'resupply', name: 'Resupply', kind: 'protocol' },
+  // reUSD/sDOLA (Curve LP 0x48d6…9040, FiRM collateral): its larger leg is Resupply's reUSD, the
+  // desk the savedola LPs inherit through `savings.underlying` — but `reUSD` is two desks' ticker
+  // on Ethereum (Re, Resupply), so the walk cannot resolve it and the desk is pinned here.
+  'reUSD/sDola::reusdsdola': { id: 'resupply', name: 'Resupply', kind: 'protocol' },
   'Web 3 Dollar::USD3': { id: 'reserve', name: 'Reserve', kind: 'protocol' },
   '3Jane USD3::USD3': { id: '3jane', name: '3Jane', kind: 'protocol' },
   'Cap USD::cUSD': { id: 'cap', name: 'Cap', kind: 'protocol' },
@@ -253,6 +257,12 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   'Yearn CRV::YCRV': { id: 'yearn', name: 'Yearn', kind: 'protocol' },
   'Yearn CRV::yCRV': { id: 'yearn', name: 'Yearn', kind: 'protocol' },
   'Staked Yearn CRV Vault::ST-YCRV': { id: 'yearn', name: 'Yearn', kind: 'protocol' },
+  // Yearn v2 auto-compounders over Inverse FiRM's Curve LPs (FiRM collateral, `token()` = the
+  // LP). The LP legs' desks are the exposure (ISSUER_EXPOSURE_CURATED, hops 2).
+  'Curve DOLA-sUSDe Factory yVault::yvCurve-DOLA-sUSDe-f': { id: 'yearn', name: 'Yearn', kind: 'protocol' },
+  'Curve DOLA-sUSDS Factory yVault::yvCurve-DOLA-sUSDS-f': { id: 'yearn', name: 'Yearn', kind: 'protocol' },
+  'Curve reUSD-sDOLA Factory yVault::yvCurve-reUSD-sDOLA-f': { id: 'yearn', name: 'Yearn', kind: 'protocol' },
+  'Curve sDOLA-scrvUSD Factory yVault::yvCurve-sDOLA-scrvUSD-f': { id: 'yearn', name: 'Yearn', kind: 'protocol' },
   // Convex cvxCRV — CRV locked as veCRV by Convex, one-way (mint-only via CrvDepositor).
   CVXCRV: { id: 'convex', name: 'Convex', kind: 'protocol' },
   // Aave — sGho (0xe175…) `asset()` = GHO 0x40d1…, already `aave`.
@@ -1245,5 +1255,38 @@ export const ISSUER_EXPOSURE_CURATED: IssuerExposureGroupMap = {
   'DOLA/SwanUSD::DOLAswan': [
     { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 1 },
     { id: 'swandao', name: 'SwanDAO', kind: 'protocol', hops: 1 },
+  ],
+  // DOLA/sUSDe (0x7447…92ef): DOLA 25.8M + sUSDe 4.87M ($6.2M), 2026-12-08.
+  'DOLA/sUSDe::DOLA-sUSDe': [
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 1 },
+    { id: 'ethena', name: 'Ethena', kind: 'protocol', hops: 1 },
+  ],
+  // DOLA/sUSDS (0x8b83…f710): DOLA 3.78M + sUSDS 0.80M ($0.9M).
+  'DOLA/sUSDS::DOLA-sUSDS': [
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 1 },
+    { id: 'sky', name: 'Sky', kind: 'protocol', hops: 1 },
+  ],
+  // reUSD/sDOLA (0x48d6…9040): reUSD 1.31M + sDOLA 0.49M ($0.7M).
+  'reUSD/sDola::reusdsdola': [
+    { id: 'resupply', name: 'Resupply', kind: 'protocol', hops: 1 },
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 1 },
+  ],
+  // Yearn v2 yVaults over those LPs (desk: Yearn, ISSUER_CURATED): the LP's legs, one hop
+  // further. The LP itself is Curve's pool, not a desk.
+  'Curve DOLA-sUSDe Factory yVault::yvCurve-DOLA-sUSDe-f': [
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 2 },
+    { id: 'ethena', name: 'Ethena', kind: 'protocol', hops: 2 },
+  ],
+  'Curve DOLA-sUSDS Factory yVault::yvCurve-DOLA-sUSDS-f': [
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 2 },
+    { id: 'sky', name: 'Sky', kind: 'protocol', hops: 2 },
+  ],
+  'Curve reUSD-sDOLA Factory yVault::yvCurve-reUSD-sDOLA-f': [
+    { id: 'resupply', name: 'Resupply', kind: 'protocol', hops: 2 },
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 2 },
+  ],
+  'Curve sDOLA-scrvUSD Factory yVault::yvCurve-sDOLA-scrvUSD-f': [
+    { id: 'inverse', name: 'Inverse Finance', kind: 'protocol', hops: 2 },
+    { id: 'curve', name: 'Curve', kind: 'protocol', hops: 2 },
   ],
 }

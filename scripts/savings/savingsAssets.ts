@@ -425,11 +425,21 @@ export const SAVINGS_CURATED: SavingsGroupMap = {
   // SwanDAO sSwanUSD (0xfa80…9435) — a 4626 over swanUSD (`asset()` = 0x9bf2…), the Monolith
   // savings vault that takes swanUSD's borrower and PSM (sUSDS) yield. FiRM collateral.
   'Staked SwanUSD::SSWANUSD': { underlying: 'swanUSD', base: 'USD' },
-  // Inverse FiRM's two Curve stableswap LPs of dollars (credit: ISSUER_EXPOSURE_CURATED). Both
+  // Inverse FiRM's Curve stableswap LPs of dollars (credit: ISSUER_EXPOSURE_CURATED). Both
   // legs are dollars, so the LP is one; without `base` a DOLA loop on them read as a price bet,
-  // the Exponent tranche LPs' case above. `underlying` is the larger leg.
+  // the Exponent tranche LPs' case above. `underlying` is the larger leg, and the one
+  // margin-fetcher's `registryFirm.ts` rates the row in (2026-12-08 balances).
   'SaveDola::savedola': { underlying: 'sDOLA', base: 'USD' }, // 0x76a9…6637: sDOLA + scrvUSD
   'DOLA/SwanUSD::DOLAswan': { underlying: 'DOLA', base: 'USD' }, // 0x123b…294b: DOLA + swanUSD
+  'DOLA/sUSDe::DOLA-sUSDe': { underlying: 'DOLA', base: 'USD' }, // 0x7447…92ef: DOLA 25.8M + sUSDe $6.2M
+  'DOLA/sUSDS::DOLA-sUSDS': { underlying: 'DOLA', base: 'USD' }, // 0x8b83…f710: DOLA 3.8M + sUSDS $0.9M
+  'reUSD/sDola::reusdsdola': { underlying: 'reUSD', base: 'USD' }, // 0x48d6…9040: reUSD 1.3M + sDOLA $0.7M
+  // …and Yearn's v2 auto-compounders over them, also FiRM collateral. A yVault's `token()` is
+  // the LP (not a 4626 `asset()`, so the on-chain resolver cannot find it): pinned here.
+  'Curve DOLA-sUSDe Factory yVault::yvCurve-DOLA-sUSDe-f': { underlying: 'DOLA-sUSDe', base: 'USD' }, // 0x1fc8…b8a5
+  'Curve DOLA-sUSDS Factory yVault::yvCurve-DOLA-sUSDS-f': { underlying: 'DOLA-sUSDS', base: 'USD' }, // 0x342d…6066
+  'Curve reUSD-sDOLA Factory yVault::yvCurve-reUSD-sDOLA-f': { underlying: 'reusdsdola', base: 'USD' }, // 0x7c43…1a86
+  'Curve sDOLA-scrvUSD Factory yVault::yvCurve-sDOLA-scrvUSD-f': { underlying: 'savedola', base: 'USD' }, // 0x08c0…6325
   // Yearn ysyBOLD (0x2334…91cd) — "Staked yBOLD", a Yearn V3 vault over yBOLD, which is itself
   // a par 4626 over BOLD deposited in Liquity V2's stability pools; the yield accrues HERE
   // (yBOLD's own price stays 1). The money is BOLD's. FiRM and Morpho collateral.
