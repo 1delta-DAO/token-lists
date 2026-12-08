@@ -194,7 +194,7 @@
     "addresses": { "42220:0xe8537a3d056da446677b9e9d6c5db704eaab4787": "REAL" }
   },
   "BRS": {
-    "names": { "brazilianrealstablecoin": "REAL", "norabrazilreal": "REAL" },
+    "names": { "brazilianrealstablecoin": "REAL", "norabrazilreal": "REAL", "norabrs": "REAL" },
     "addresses": {
       "10:0x0000006238e3c7797ae71827da303560bae1b125": "REAL",
       "137:0x0000006238e3c7797ae71827da303560bae1b125": "REAL",
@@ -281,6 +281,10 @@
   "CDXUSD": {
     "names": { "cod3xusd": "USD" },
     "addresses": { "8453:0xc0d3700000987c99b3c9009069e4f8413fd22330": "USD" }
+  },
+  "CFUSD": {
+    "names": { "coinflowusd": "USD" },
+    "addresses": { "solana:9qh5igeyvb9zc6s6bfnaffyctintqv9khl432ldqyt4y": "USD" }
   },
   "CGHS": { "names": { "celoghaniancedi": "GHS" } },
   "CGUSD": {
@@ -429,6 +433,7 @@
       "davosxyzusd": "USD",
       "digitaldollar": "USD",
       "dtrinityusd": "USD",
+      "dusd": "USD",
       "standxdusd": "USD"
     },
     "addresses": {
@@ -957,7 +962,6 @@
       "59144:0xaca92e438df0b2401ff60da7e4337b687a2435da": "USD"
     }
   },
-  "MUSDC": { "names": { "monstrousdcvault": "USD" } },
   "MUST": { "names": { "mustangfinance": "USD" } },
   "MXNE": {
     "names": { "realmxn": "MXN" },
@@ -1296,6 +1300,7 @@
     "names": { "savvyusd": "USD" },
     "addresses": { "42161:0xf202ab403cd7e90197ec0f010ee897e283037706": "USD" }
   },
+  "SWANUSD": { "names": { "swanusd": "USD" }, "addresses": { "1:0x9bf2b2f57a2968a0e81546ed50cbbbb7c9d6e05e": "USD" } },
   "SYRUPUSDC": { "names": { "syrupusdc": "USD" } },
   "SYRUPUSDG": { "names": { "syrupusdg": "USD" } },
   "SYRUPUSDT": { "names": { "syrupusdt": "USD" } },
@@ -1315,7 +1320,7 @@
     "addresses": { "1:0x4c1b46adb8877e389171ec6ef67b385094c0afad": "REAL" }
   },
   "TGBP": {
-    "names": { "tokenisedgbp": "GBP" },
+    "names": { "tgbp": "GBP", "tokenisedgbp": "GBP" },
     "addresses": {
       "100:0x1f34490f8e8e776ffc547b39b864364035eaf44f": "GBP",
       "137:0x27f6c8289550fce67f6b50bed1f519966afe5287": "GBP",
@@ -1419,6 +1424,10 @@
       "98866:0xc9e3df3d230980b45adc623c81c3df4a73a5350f": "USD",
       "solana:usdsfjbx78ktzunorc7dwvvqz7xh3wdkpgne76gduia": "USD"
     }
+  },
+  "USD.INFRA": {
+    "names": { "usdinfra": "USD" },
+    "addresses": { "solana:dawn7zuf7h7anfuesddau1y3hywikwqnmaenzsqjdnl": "USD" }
   },
   "USD0": {
     "names": { "usualusd": "USD" },
@@ -1591,13 +1600,18 @@
   },
   "USDJ": { "names": { "usdj": "USD" } },
   "USDK": {
-    "names": { "orkiusd": "USD", "usdk": "USD" },
+    "names": { "kastdollar": "USD", "orkiusd": "USD", "usdk": "USD" },
     "addresses": {
       "1923:0x0000baa0b1678229863c0a941c1056b83a1955f5": "USD",
-      "1:0x1c48f86ae57291f7686349f12601910bd8d470bb": "USD"
+      "1:0x1c48f86ae57291f7686349f12601910bd8d470bb": "USD",
+      "solana:usdkbee86pklyrmxffcdkyyspxrb5ndcxvsk2bkrxwx": "USD"
     }
   },
   "USDKG": { "names": { "usdkg": "USD" }, "addresses": { "1:0xe820c06321e60d36257c666643fa5436643445e3": "USD" } },
+  "USDKY": {
+    "names": { "kastyielddollar": "USD" },
+    "addresses": { "solana:usdkyppxgv7sfnykb8edz66ogprkrxg3ws2fvb6lluf": "USD" }
+  },
   "USDL": {
     "names": { "liftdollar": "USD", "lineausd": "USD", "liquidloansusdl": "USD", "liskusd": "USD", "usdlemma": "USD" },
     "addresses": {
@@ -2042,6 +2056,14 @@
     "addresses": { "56:0xdd73ea766b80417c0607a3f08e34a0c415d89d56": "USD" }
   },
   "WITRY": { "names": { "wrappeditry": "USD" } },
+  "WM": {
+    "names": { "wrappedmbym0": "USD" },
+    "addresses": {
+      "1:0x437cc33344a0b27a429f795ff6b469c72698b291": "USD",
+      "42161:0x437cc33344a0b27a429f795ff6b469c72698b291": "USD",
+      "solana:mzeroxdobprvhnexbra27qzamdxgpwvy3dzqw7xmvjp": "USD"
+    }
+  },
   "WMXN": {
     "names": { "mexicanpeso": "MXN" },
     "addresses": {
@@ -2085,6 +2107,7 @@
       "1:0xebf2096e01455108badcbaf86ce30b6e5a72aa52": "IDR"
     }
   },
+  "XO": { "names": { "xocash": "USD" }, "addresses": { "solana:xousdq85rjsb6sbuwjyrefgewqvxdkt7r3c3g7s6p5y": "USD" } },
   "XOFM": {
     "names": { "ecocfa": "XOF", "mentowestafricancfafranc": "XOF" },
     "addresses": { "42220:0x73f93dcc49cb8a239e2032663e9475dd5ef29a08": "XOF" }
@@ -2096,7 +2119,10 @@
       "43114:0xcc18b41a0f63c67f17f23388c848aec67b583422": "USD"
     }
   },
-  "XSGD": { "names": { "xsgd": "SGD" }, "addresses": { "1:0x70e8de73ce538da2beed35d14187f6959a8eca96": "SGD" } },
+  "XSGD": {
+    "names": { "straitsxsgd": "SGD", "xsgd": "SGD" },
+    "addresses": { "1:0x70e8de73ce538da2beed35d14187f6959a8eca96": "SGD" }
+  },
   "XUSD": {
     "names": { "stakedstreamusd": "USD", "straitsxxusd": "USD", "xusd": "USD" },
     "addresses": {

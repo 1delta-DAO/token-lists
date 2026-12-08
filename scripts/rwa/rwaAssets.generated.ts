@@ -12842,6 +12842,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'backed',
       underlying: 'HPQ',
     },
+    '0x05296f8ede17a56ff900213b5a973f280f94a599': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'bstocks',
+      underlying: 'TENCENT',
+    },
     '0x053c784cd87b74f42e0c089f98643e79c1a3ff16': {
       type: 'equity',
       subType: 'stock',
@@ -13806,6 +13812,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'ondo',
       underlying: 'BLK',
+    },
+    '0x253905a715d855c99661edc73261134eded405be': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'bstocks',
+      underlying: 'TTWO',
     },
     '0x255eb175e5dd1a58e7996a6ec18e1d825ea168d9': {
       type: 'equity',
@@ -19418,6 +19430,12 @@ export const RWA_GENERATED: RwaRegistry = {
       underlying: 'SCHW',
     },
     '0xe5ca1585c6053ee891027fd0a2548cb3b27d7f01': { type: 'fund', subType: 'etf', issuer: 'ondo', underlying: 'SHLD' },
+    '0xe5f1ac04227347fb57542e627c117c1e61b787ea': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'bstocks',
+      underlying: 'MINIMAX',
+    },
     '0xe5f6d3b2405abdfe6f660e63202b25d23763160d': {
       type: 'equity',
       subType: 'stock',
@@ -19912,6 +19930,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'backed',
       underlying: 'BMRN',
+    },
+    '0xf4cb91b103f688bac64a97c9eb78253ac20b93a9': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'bstocks',
+      underlying: 'ZHIPU',
     },
     '0xf4ddb292fe88e476eddd9869d386705e6bfab7a2': {
       type: 'equity',
@@ -36593,6 +36617,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'BILI',
     },
+    '0xb200000000000000000000cae20cb1446462e24c': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'UBER',
+    },
     '0xb200000000000000000000cd7dfaef0423f1f103': {
       type: 'equity',
       subType: 'stock',
@@ -36653,11 +36683,23 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'GTLB',
     },
+    '0xb200000000000000000000e0b9460c97f38f412f': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'TAP',
+    },
     '0xb200000000000000000000e215e9b76ecba02468': {
       type: 'equity',
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'MRNA',
+    },
+    '0xb200000000000000000000e2c4cb0f18b68cc776': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'ZBRA',
     },
     '0xb200000000000000000000e3e784cdf88df2959d': {
       type: 'equity',
@@ -36737,6 +36779,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'HSAI',
     },
+    '0xb200000000000000000000f5049c6a6f3a47348d': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'GE',
+    },
     '0xb200000000000000000000f6b0417af5f52341fc': {
       type: 'equity',
       subType: 'stock',
@@ -36760,6 +36808,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'AVGO',
+    },
+    '0xb200000000000000000000fd10d35a781efb5c2f': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'BA',
     },
     '0xb200000000000000000000fd2f87532b90095211': {
       type: 'equity',

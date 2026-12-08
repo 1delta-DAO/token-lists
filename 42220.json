@@ -323,7 +323,11 @@
       "assetGroup": "PUSO::PUSO",
       "currencyId": "PUSO::PUSO",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "PHP" },
         "issuer": { "id": "mento", "name": "Mento", "kind": "protocol" }
       }
@@ -387,7 +391,7 @@
       "assetGroup": "CEUR",
       "currencyId": "Celo Euro::CEUR",
       "props": {
-        "risk": { "score": 3, "category": "STABLECOIN", "source": "stablecoin" }
+        "risk": { "score": 2, "category": "STABLECOIN", "source": "stablecoin" }
       }
     },
     "0x00be915b9dcf56a3cbe739d9b9c202ca692409ec": {
@@ -933,7 +937,7 @@
       "currencyId": "USDA::USDA",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "whitelist"
         },
@@ -1399,7 +1403,7 @@
       "currencyId": "Wrapped USDM::WUSDM",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "issuer_inherit"
         },

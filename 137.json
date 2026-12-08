@@ -6913,14 +6913,7 @@
               "sharedDecimals": 6,
               "oapp": "zro-token",
               "approvalRequired": false,
-              "peers": {
-                "1": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "10": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "56": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "8453": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "42161": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "43114": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
-              }
+              "peers": {}
             }
           ]
         }
@@ -9232,7 +9225,7 @@
       "currencyId": "Wrapped USDM::wUSDM",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "issuer_inherit"
         },
@@ -11050,7 +11043,7 @@
       "currencyId": "Angle USDA::USDA",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "whitelist"
         },
@@ -12769,7 +12762,11 @@
       "assetGroup": "Neutrino Index Token::USDN",
       "currencyId": "Neutrino Index Token::USDN",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "USD" }
       }
     },
@@ -15367,7 +15364,11 @@
       "assetGroup": "Stabl.fi CASH::CASH",
       "currencyId": "Stabl.fi CASH::CASH",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "stabl", "name": "Stabl.fi", "kind": "protocol" }
       }
@@ -17419,7 +17420,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/weth.svg",
       "assetGroup": "Compound WETH::compWETH",
       "currencyId": "Compound WETH::compWETH",
-      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
     },
     "0x28acf29b65604bd0f80e776256e5f5af39fc2031": {
       "chainId": "137",
@@ -19000,7 +19001,7 @@
       "currencyId": "Stable Coin::SBC",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -19697,7 +19698,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/eth.svg",
       "assetGroup": "Compound WETH::compWETH::137::0",
       "currencyId": "Compound WETH::compWETH",
-      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
     },
     "0x5617604ba0a30e0ff1d2163ab94e50d8b6d0b0df": {
       "chainId": "137",
@@ -23071,7 +23072,7 @@
       "props": {
         "savings": { "underlying": "EURA", "base": "EUR" },
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "issuer_inherit"
         },
@@ -23090,7 +23091,7 @@
       "currencyId": "Angle Staked USDA::stUSD",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "savings_inherit"
         },

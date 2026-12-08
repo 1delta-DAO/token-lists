@@ -28275,9 +28275,9 @@
         "lst": { "type": "staking", "asset": "BTC", "provider": "solv" },
         "risk": { "score": 4, "category": "OTHER", "source": "issuer_inherit" },
         "ccip": {
-          "pool": "0x0cd252108ef0ce50f95f75045a97c72a0a8d3118",
+          "pool": "0xcbd6933dda4a7e4025d05e7f81bda31bd5745741",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": [
             "1",
@@ -32945,14 +32945,7 @@
               "sharedDecimals": 6,
               "oapp": "zro-token",
               "approvalRequired": false,
-              "peers": {
-                "1": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "10": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "56": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "137": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "8453": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "43114": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
-              }
+              "peers": {}
             }
           ]
         }
@@ -33086,7 +33079,7 @@
       "props": {
         "permit": { "type": 1, "version": "1" },
         "risk": {
-          "score": 2,
+          "score": 3,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -33827,7 +33820,7 @@
       "currencyId": "Sperax USD::USDs",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 3,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -34373,7 +34366,7 @@
       "props": {
         "savings": { "underlying": "EURA", "base": "EUR" },
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "issuer_inherit"
         },
@@ -40191,7 +40184,7 @@
       "currencyId": "Wrapped USDM::WUSDM",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "issuer_inherit"
         },
@@ -40588,7 +40581,7 @@
       "currencyId": "Angle USDA::USDA",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "whitelist"
         },
@@ -41042,9 +41035,9 @@
         "denomination": "BTC",
         "risk": { "score": 3, "category": "OTHER", "source": "issuer_inherit" },
         "ccip": {
-          "pool": "0x4f628af99578da6a481851779fa297a35500c173",
+          "pool": "0xb2986bd1205b3bba7c50fd13e659db3cab400f22",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": [
             "1",
@@ -45002,6 +44995,7 @@
               "approvalRequired": false,
               "peers": {
                 "1": "0xffb20098fd7b8e84762eea4609f299d101427f24",
+                "196": "0xffb20098fd7b8e84762eea4609f299d101427f24",
                 "5042": "0xffb20098fd7b8e84762eea4609f299d101427f24",
                 "8453": "0xffb20098fd7b8e84762eea4609f299d101427f24",
                 "9745": "0xffb20098fd7b8e84762eea4609f299d101427f24",
@@ -45041,6 +45035,7 @@
               "approvalRequired": false,
               "peers": {
                 "1": "0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
+                "196": "0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
                 "5042": "0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
                 "8453": "0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
                 "9745": "0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
@@ -46101,7 +46096,7 @@
           ]
         },
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -48891,7 +48886,7 @@
       "currencyId": "Angle Staked USDA::stUSD",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "savings_inherit"
         },
@@ -50530,7 +50525,7 @@
       "currencyId": "Mountain Protocol USD::USDM",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "whitelist"
         },
@@ -51057,7 +51052,7 @@
       "props": {
         "savings": { "underlying": "USDA", "base": "USD" },
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "savings_inherit"
         },
@@ -51939,7 +51934,11 @@
       "symbol": "WM",
       "logoURI": "https://assets.coingecko.com/coins/images/55070/thumb/wm.jpg?1743589588",
       "assetGroup": "WrappedM by M 0::WM",
-      "currencyId": "WrappedM by M^0::WM"
+      "currencyId": "WrappedM by M^0::WM",
+      "props": {
+        "risk": { "score": 4, "source": "default" },
+        "stablecoin": { "base": "USD" }
+      }
     },
     "0x4ecf61a6c2fab8a047ceb3b3b263b401763e9d49": {
       "chainId": "42161",
@@ -54155,7 +54154,7 @@
       "symbol": "bbqUSDT0",
       "assetGroup": "Steakhouse High Yield USDT0::bbqUSDT0",
       "currencyId": "Steakhouse High Yield USDT0::bbqUSDT0",
-      "props": { "risk": { "score": 1, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
     },
     "0x4ac33d0e24c9b4e51fcdddd680534755a1d6a514": {
       "chainId": "42161",
@@ -54728,7 +54727,7 @@
       "currencyId": "Stable Mint USD::USDSM",
       "props": {
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -70380,6 +70379,16 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102180374/thumb/ANTs.png?1795263272",
       "assetGroup": "Anthropic (Stove Tokenized Stock)::ANTS",
       "currencyId": "Anthropic (Stove Tokenized Stock)::ANTS"
+    },
+    "0x4122047076a1106618e984a8776a3f7bbcb1d429": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "WisdomTree 500 Digital Fund",
+      "address": "0x4122047076a1106618e984a8776a3f7bbcb1d429",
+      "symbol": "SPXUX",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180565/thumb/spxux.png?1796651420",
+      "assetGroup": "WisdomTree 500 Digital Fund::SPXUX",
+      "currencyId": "WisdomTree 500 Digital Fund::SPXUX"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "42161",

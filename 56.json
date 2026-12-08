@@ -441,7 +441,7 @@
           "ytAddress": "0xc8ea9a8672ea5a61487cd596cc6dac7e288f7655"
         },
         "risk": {
-          "score": 3,
+          "score": 4,
           "category": "STABLECOIN",
           "source": "pendle_inherit"
         },
@@ -2095,7 +2095,7 @@
           "expired": true
         },
         "risk": {
-          "score": 3,
+          "score": 4,
           "category": "PRINCIPAL_TOKEN",
           "source": "pendle_inherit"
         },
@@ -32383,6 +32383,82 @@
         "issuer": { "id": "backed", "name": "Backed", "kind": "institution" }
       }
     },
+    "0x05296f8ede17a56ff900213b5a973f280f94a599": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Tencent (bStocks Tokenized Stock)",
+      "address": "0x05296f8ede17a56ff900213b5a973f280f94a599",
+      "symbol": "TENCENTB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180520/thumb/tencent.png?1796211109",
+      "assetGroup": "Tencent (bStocks Tokenized Stock)::TENCENTB",
+      "currencyId": "Tencent (bStocks Tokenized Stock)::TENCENTB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "TENCENT"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0xe5f1ac04227347fb57542e627c117c1e61b787ea": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Minimax (bStocks Tokenized Stock)",
+      "address": "0xe5f1ac04227347fb57542e627c117c1e61b787ea",
+      "symbol": "MINIMAXB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180521/thumb/minimax.png?1796211276",
+      "assetGroup": "Minimax (bStocks Tokenized Stock)::MINIMAXB",
+      "currencyId": "Minimax (bStocks Tokenized Stock)::MINIMAXB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "MINIMAX"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0x253905a715d855c99661edc73261134eded405be": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Take-Two Interactive Software (bStocks Tokenized Stock)",
+      "address": "0x253905a715d855c99661edc73261134eded405be",
+      "symbol": "TTWOB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180537/thumb/ttwob.png?1796292777",
+      "assetGroup": "Take-Two Interactive Software (bStocks Tokenized Stock)::TTWOB",
+      "currencyId": "Take-Two Interactive Software (bStocks Tokenized Stock)::TTWOB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "TTWO"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0xf4cb91b103f688bac64a97c9eb78253ac20b93a9": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Z.AI (bStocks Tokenized Stock)",
+      "address": "0xf4cb91b103f688bac64a97c9eb78253ac20b93a9",
+      "symbol": "ZHIPUB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180522/thumb/zai.png?1796211526",
+      "assetGroup": "Z.AI (bStocks Tokenized Stock)::ZHIPUB",
+      "currencyId": "Z.AI (bStocks Tokenized Stock)::ZHIPUB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "ZHIPU"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
     "0x52f24a5e03aee338da5fd9df68d2b6fae1178827": {
       "chainId": "56",
       "decimals": 18,
@@ -32753,9 +32829,9 @@
         "lst": { "type": "staking", "asset": "BTC", "provider": "solv" },
         "risk": { "score": 4, "category": "OTHER", "source": "whitelist" },
         "ccip": {
-          "pool": "0xf0314c4b42cd6fca8772bde359e0a7d3b5e70f88",
+          "pool": "0x6749bbf67aee2df0840762801966dba09aa59bb2",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": [
             "1",
@@ -32871,9 +32947,9 @@
       "currencyId": "SolvBTC Bera Vault::SolvBTC.BERA",
       "props": {
         "ccip": {
-          "pool": "0x0cd252108ef0ce50f95f75045a97c72a0a8d3118",
+          "pool": "0x8427550390a4c051d9687c03dd910afd42114c86",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1"]
         },
@@ -36730,14 +36806,7 @@
               "sharedDecimals": 6,
               "oapp": "zro-token",
               "approvalRequired": false,
-              "peers": {
-                "1": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "10": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "137": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "8453": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "42161": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
-                "43114": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
-              }
+              "peers": {}
             }
           ]
         }
@@ -40106,9 +40175,9 @@
         "denomination": "BTC",
         "risk": { "score": 3, "category": "OTHER", "source": "whitelist" },
         "ccip": {
-          "pool": "0x99d94f528cea3ee1791ab7b476a1facb4297ca17",
+          "pool": "0x6702da1844194aa90af71c5e6c17d9acaf3381c8",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": [
             "1",
@@ -71287,7 +71356,7 @@
       "currencyId": "Aegis YUSD::YUSD",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -75206,7 +75275,7 @@
       "props": {
         "savings": { "underlying": "EURA", "base": "EUR" },
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "issuer_inherit"
         },
@@ -75338,7 +75407,7 @@
       "currencyId": "Angle Staked USDA::stUSD",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "whitelist"
         },
@@ -75931,7 +76000,7 @@
       "currencyId": "USDA::USDA",
       "props": {
         "risk": {
-          "score": 5,
+          "score": 6,
           "category": "DISCONTINUED",
           "source": "whitelist"
         },
@@ -77132,7 +77201,7 @@
           ]
         },
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -79752,11 +79821,7 @@
       "assetGroup": "bnb USD::bnbUSD",
       "currencyId": "bnb USD::bnbUSD",
       "props": {
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "stablecoin": { "base": "USD" },
         "issuer": {
           "id": "sigma-money",
@@ -83166,8 +83231,8 @@
       "currencyId": "Yala Stablecoin::YU",
       "props": {
         "risk": {
-          "score": 5,
-          "category": "STABLECOIN",
+          "score": 6,
+          "category": "DISCONTINUED",
           "source": "issuer_inherit"
         },
         "oft": {
@@ -83187,6 +83252,7 @@
             }
           ]
         },
+        "retired": { "reason": "discontinued", "source": "risk" },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "yala", "name": "Yala" }
       }
@@ -91075,7 +91141,7 @@
       "currencyId": "MetaMask USD::mUSD",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -92011,7 +92077,7 @@
       "currencyId": "apxUSD::APXUSD",
       "props": {
         "risk": {
-          "score": 3,
+          "score": 4,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -92037,7 +92103,7 @@
       "currencyId": "apyUSD::APYUSD",
       "props": {
         "risk": {
-          "score": 3,
+          "score": 4,
           "category": "STABLECOIN",
           "source": "savings_inherit"
         },
@@ -97722,46 +97788,6 @@
       "assetGroup": "Stoxes.fun::STX",
       "currencyId": "Stoxes.fun::STX"
     },
-    "0x05296f8ede17a56ff900213b5a973f280f94a599": {
-      "chainId": "56",
-      "decimals": 18,
-      "name": "Tencent (bStocks Tokenized Stock)",
-      "address": "0x05296f8ede17a56ff900213b5a973f280f94a599",
-      "symbol": "TENCENTB",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180520/thumb/tencent.png?1796211109",
-      "assetGroup": "Tencent (bStocks Tokenized Stock)::TENCENTB",
-      "currencyId": "Tencent (bStocks Tokenized Stock)::TENCENTB"
-    },
-    "0xe5f1ac04227347fb57542e627c117c1e61b787ea": {
-      "chainId": "56",
-      "decimals": 18,
-      "name": "Minimax (bStocks Tokenized Stock)",
-      "address": "0xe5f1ac04227347fb57542e627c117c1e61b787ea",
-      "symbol": "MINIMAXB",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180521/thumb/minimax.png?1796211276",
-      "assetGroup": "Minimax (bStocks Tokenized Stock)::MINIMAXB",
-      "currencyId": "Minimax (bStocks Tokenized Stock)::MINIMAXB"
-    },
-    "0x253905a715d855c99661edc73261134eded405be": {
-      "chainId": "56",
-      "decimals": 18,
-      "name": "Take-Two Interactive Software (bStocks Tokenized Stock)",
-      "address": "0x253905a715d855c99661edc73261134eded405be",
-      "symbol": "TTWOB",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180537/thumb/ttwob.png?1796292777",
-      "assetGroup": "Take-Two Interactive Software (bStocks Tokenized Stock)::TTWOB",
-      "currencyId": "Take-Two Interactive Software (bStocks Tokenized Stock)::TTWOB"
-    },
-    "0xf4cb91b103f688bac64a97c9eb78253ac20b93a9": {
-      "chainId": "56",
-      "decimals": 18,
-      "name": "Z.AI (bStocks Tokenized Stock)",
-      "address": "0xf4cb91b103f688bac64a97c9eb78253ac20b93a9",
-      "symbol": "ZHIPUB",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180522/thumb/zai.png?1796211526",
-      "assetGroup": "Z.AI (bStocks Tokenized Stock)::ZHIPUB",
-      "currencyId": "Z.AI (bStocks Tokenized Stock)::ZHIPUB"
-    },
     "0xf052fb3b9b34d4bf78525c2080786cd777a7f752": {
       "chainId": "56",
       "decimals": 18,
@@ -97811,6 +97837,56 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102179308/thumb/HOODs.png?1791446606",
       "assetGroup": "Robinhood (Stove Tokenized Stock)::HOODS",
       "currencyId": "Robinhood (Stove Tokenized Stock)::HOODS"
+    },
+    "0x2bf84642a3f5ec5d9b8d5d67179a968fd89e2ac3": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Wave",
+      "address": "0x2bf84642a3f5ec5d9b8d5d67179a968fd89e2ac3",
+      "symbol": "WAVE",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180549/thumb/Golden_Wave_W_Emblem.png?1796459393",
+      "assetGroup": "Wave::WAVE",
+      "currencyId": "Wave::WAVE"
+    },
+    "0x8a9da5fb6805d8008ac3eb5ea43d21bdcb3839bb": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Walmart (Stove Tokenized Stock)",
+      "address": "0x8a9da5fb6805d8008ac3eb5ea43d21bdcb3839bb",
+      "symbol": "WMTS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179535/thumb/WMTs.png?1792053759",
+      "assetGroup": "Walmart (Stove Tokenized Stock)::WMTS",
+      "currencyId": "Walmart (Stove Tokenized Stock)::WMTS"
+    },
+    "0x147f65a37337b8aa3dadde8d73b63947eefd100e": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Broadcom (Stove Tokenized Stock)",
+      "address": "0x147f65a37337b8aa3dadde8d73b63947eefd100e",
+      "symbol": "AVGOS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179539/thumb/AVGOs.png?1792054282",
+      "assetGroup": "Broadcom (Stove Tokenized Stock)::AVGOS",
+      "currencyId": "Broadcom (Stove Tokenized Stock)::AVGOS"
+    },
+    "0x94a49f4e6ef436687ddbfc703895989a028d50ce": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Alphabet-A (Stove Tokenized Stock)",
+      "address": "0x94a49f4e6ef436687ddbfc703895989a028d50ce",
+      "symbol": "GOOGLS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179310/thumb/GOOGs.png?1791446652",
+      "assetGroup": "Alphabet-A (Stove Tokenized Stock)::GOOGLS",
+      "currencyId": "Alphabet-A (Stove Tokenized Stock)::GOOGLS"
+    },
+    "0xfb618679a73391fa0b048a20d43c6ae306da2288": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Advanced Micro Devices (Stove Tokenized Stock)",
+      "address": "0xfb618679a73391fa0b048a20d43c6ae306da2288",
+      "symbol": "AMDS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179537/thumb/AMDs.png?1792054138",
+      "assetGroup": "Advanced Micro Devices (Stove Tokenized Stock)::AMDS",
+      "currencyId": "Advanced Micro Devices (Stove Tokenized Stock)::AMDS"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "56",
