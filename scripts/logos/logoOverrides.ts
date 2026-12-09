@@ -16,7 +16,8 @@
  * dweb.link, nftstorage.link, …) are gone, so every content-addressed logo with
  * a mirror is swapped for its asset-icons `ipfs/` copy, whatever gateway it named.
  *
- * Applied as the last step before each chain list is written.
+ * Applied as the last step before each chain list is written. Any `data:` logo
+ * still left after that is dropped with a warning (see below).
  */
 import * as fs from 'fs'
 import * as path from 'path'
@@ -69,12 +70,24 @@ export function applyLogoOverrides(chainId: string, list: Record<string, any>): 
       n++
     }
   }
-  const byAddress = LOGO_OVERRIDES[chainId]
-  if (!byAddress) return n
-  for (const [address, logoURI] of Object.entries(byAddress)) {
+  for (const [address, logoURI] of Object.entries(LOGO_OVERRIDES[chainId] ?? {})) {
     const entry = list[address]
     if (entry && entry.logoURI !== logoURI) {
       entry.logoURI = logoURI
+      n++
+    }
+  }
+  // An inline `data:` logo is never published. It is kilobytes per token in
+  // every list and in each consumer's database, and yield-tracer's
+  // `logo_uri varchar(512)` rejected the Inverse composites outright: one
+  // such row failed the whole chain-1 vault insert (2026-12-09). Host the
+  // image in 1delta-DAO/asset-icons and override the address with its URL.
+  for (const [address, entry] of Object.entries(list)) {
+    if (typeof entry?.logoURI === 'string' && entry.logoURI.startsWith('data:')) {
+      console.warn(
+        `[logos] ${chainId} ${address} (${entry.symbol}): inline data: logo dropped — host it in asset-icons and add a logoOverrides.json entry`,
+      )
+      delete entry.logoURI
       n++
     }
   }

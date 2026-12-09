@@ -6,21 +6,26 @@ None of these LP tokens has an icon anywhere: Inverse's own markets API gives
 every one of them the same generic DOLA picture, and the FiRM site draws the
 real thing at runtime — the two pool legs side by side under a Curve (or, for
 the `yv-` vaults, a Yearn) badge. A list carries one `logoURI`, so we render
-that same composite once and embed the bytes as a `data:image/webp;base64,…`
-URI in `logoOverrides.json`. Nothing to host, nothing that can 404.
+that same composite once, write it to 1delta-DAO/asset-icons
+`inverse/<address>.webp` and point `logoOverrides.json` at its raw URL.
+
+Not inlined as a `data:` URI any more: those ~4 kB strings went into every list
+and every consumer's database, and yield-tracer's `logo_uri varchar(512)`
+rejected them, failing the whole chain-1 vault insert (2026-12-09).
 
 Legs and the protocol badge come from Inverse's markets API (`underlying.pairs`,
 `underlying.protocolImage`); each leg's icon is taken from our own list for
 that address, with LEG_ICON covering the legs whose list icon Pillow cannot
 read (SVG) or that are not in the list at all.
 
-    python3 scripts/logos/inverse_lp_icons.py            # write logoOverrides.json
-    python3 scripts/logos/inverse_lp_icons.py --rewrite  # also patch 1.json in place
+    python3 scripts/logos/inverse_lp_icons.py ../asset-icons            # write icons + logoOverrides.json
+    python3 scripts/logos/inverse_lp_icons.py ../asset-icons --rewrite  # also patch 1.json in place
+
+Commit and push asset-icons BEFORE publishing the lists.
 
 Add a new LP collateral to `onchain-fetch/coins.json` and run `pnpm onchain`
 first — an override only applies to an address the list already has.
 """
-import base64
 import io
 import json
 import os
@@ -34,6 +39,7 @@ OVERRIDES_JSON = os.path.join(os.path.dirname(__file__), 'logoOverrides.json')
 MARKETS_API = 'https://www.inverse.finance/api/f2/fixed-markets'
 CHAIN = '1'
 UA = 'Mozilla/5.0 (token-lists inverse lp icons)'
+RAW_ROOT = 'https://raw.githubusercontent.com/1delta-DAO/asset-icons/main/inverse/'
 # 96 px renders crisply at the 24-40 px the UI draws and keeps each URI at a few kB.
 SIZE = 96
 LEG = 60
@@ -95,6 +101,11 @@ def compose(left, right, badge):
 
 def main():
     rewrite = '--rewrite' in sys.argv
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    if not args:
+        sys.exit('usage: inverse_lp_icons.py <asset-icons checkout> [--rewrite]')
+    out_dir = os.path.join(os.path.abspath(args[0]), 'inverse')
+    os.makedirs(out_dir, exist_ok=True)
     list_path = os.path.join(REPO, f'{CHAIN}.json')
     data = json.load(open(list_path))
     lst = data['list']
@@ -118,12 +129,15 @@ def main():
         if not all(urls):
             skipped.append(f'{m["name"]} {addr}: no icon for leg {legs[urls.index(None)]}')
             continue
-        uri = 'data:image/webp;base64,' + base64.b64encode(compose(urls[0], urls[1], u['protocolImage'])).decode()
+        img = compose(urls[0], urls[1], u['protocolImage'])
+        with open(os.path.join(out_dir, f'{addr}.webp'), 'wb') as fh:
+            fh.write(img)
+        uri = RAW_ROOT + f'{addr}.webp'
         by_addr[addr] = uri
         if rewrite:
             lst[addr]['logoURI'] = uri
         done += 1
-        print(f'  {m["name"]:<22} {addr}  {len(uri) // 1024} kB')
+        print(f'  {m["name"]:<22} {addr}  {len(img) // 1024} kB')
 
     overrides[CHAIN] = dict(sorted(by_addr.items()))
     with open(OVERRIDES_JSON, 'w') as fh:
