@@ -959,6 +959,9 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   'Mezzanine Senior PRIME::msPRIME': { id: 'mezzanine', name: 'Mezzanine', kind: 'protocol' },
   'Mezzanine Junior PRIME::mjPRIME': { id: 'mezzanine', name: 'Mezzanine', kind: 'protocol' },
   'Mezzanine PRIME MZUSD::MZUSD': { id: 'mezzanine', name: 'Mezzanine', kind: 'protocol' },
+  'Mezzanine Senior OnRe::msOnRe': { id: 'mezzanine', name: 'Mezzanine', kind: 'protocol' },
+  'Mezzanine Junior OnRe::mjOnRe': { id: 'mezzanine', name: 'Mezzanine', kind: 'protocol' },
+  'Mezzanine OnRe MZUSD::MZUSD': { id: 'mezzanine', name: 'Mezzanine', kind: 'protocol' },
   // Exponent's tranching LPs (Solana), both sides of every market in the
   // roster (solana/exponentTranching.ts): Exponent's own instrument over
   // another desk's asset — the PT / YT rule, but these carry no `exponent`
