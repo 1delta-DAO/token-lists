@@ -335,6 +335,8 @@ export const SAVINGS_CURATED: SavingsGroupMap = {
   // `savings.base` against the debt's money read an ONyc/USDC loop as a
   // price bet. ---
   'OnRe Tokenized Reinsurance::ONyc': { underlying: 'USDC', base: 'USD' },
+  // the Ethereum OFT's pre-alias group (GROUP_ALIAS folds it into the above)
+  'OnRe Tokenized Reinsurance::ONYC': { underlying: 'USDC', base: 'USD' },
 
   // --- Hastra PRIME / AUTO — 4626 (Ethereum) and `vault-stake` (Solana)
   // vaults over wYLDS, Figure's USDC-backed YLDS held 1:1; yield is the share
@@ -359,6 +361,8 @@ export const SAVINGS_CURATED: SavingsGroupMap = {
   'Yuzu Prime::YZPRIME': { underlying: 'USDC', base: 'USD' },
   'Yuzu Money Vault::YZM': { underlying: 'USDC', base: 'USD' },
   'Hastra AUTO::AUTO': { underlying: 'wYLDS', base: 'USD' },
+  // SMB: the third Hastra pool (small-business working-capital loans), same `vault-stake` / 4626 shape
+  'Hastra SMB::SMB': { underlying: 'wYLDS', base: 'USD' },
   // Solstice eUSX (Solana): USX staked in the YieldVault, a rising price. Jupiter tags it `yb` but
   // `savingsFromTags` cannot read a money off "eUSX", so it shipped as `savings: {}`.
   'eUSX::eUSX::solana': { underlying: 'USX', base: 'USD' },

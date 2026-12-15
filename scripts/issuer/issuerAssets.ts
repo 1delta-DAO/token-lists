@@ -923,6 +923,7 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   // solana.json); these are the products no feed names. Same rule as above:
   // the group NAME (or the issuer's own metadata host) names the desk.
   'OnRe Tokenized Reinsurance::ONyc': { id: 'onre', name: 'OnRe', kind: 'institution' }, // 5Y8NV33V… — OnRe's reinsurance note; Exponent's PT-ONyc walks to it
+  'OnRe Tokenized Reinsurance::ONYC': { id: 'onre', name: 'OnRe', kind: 'institution' }, // 0xad6c…c837 Ethereum OFT, pre-alias group
   'Jupiter Perps::JLP::solana': { id: 'jupiter', name: 'Jupiter', kind: 'protocol' }, // 27G8MtK7… — the Jupiter Perps LP token
   'Jupiter Staked SOL::JupSOL::solana': { id: 'jupiter', name: 'Jupiter', kind: 'protocol' }, // jupSoLaH…
   'Jupiter USD::JupUSD::solana': { id: 'jupiter', name: 'Jupiter', kind: 'protocol' }, // JuprjznT…
@@ -947,11 +948,12 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   // OKX's wrapped BTC: X Layer (196 0xb7c0…) and its Solana mint CtzPWv73…,
   // one group. An exchange's own wrapper, like cbBTC / BTCB.
   'OKX Wrapped BTC::xBTC': { id: 'okx', name: 'OKX', kind: 'cex' },
-  // Hastra (Figure's yield program): PRIME on 1 / 4217 / Solana, AUTO on 1 /
-  // Solana, wYLDS on 1 / 4217 / Solana (solana.ts pins the Solana mints to
+  // Hastra (Figure's yield program): PRIME on 1 / 4217 / Solana, AUTO and SMB on 1 /
+  // (8453 for SMB) Solana, wYLDS on 1 / 4217 / Solana (solana.ts pins the Solana mints to
   // these groups; wYLDS used to sit apart as `::wYLDS::solana`).
   'Hastra PRIME::PRIME': { id: 'hastra', name: 'Hastra', kind: 'protocol' },
   'Hastra AUTO::AUTO': { id: 'hastra', name: 'Hastra', kind: 'protocol' },
+  'Hastra SMB::SMB': { id: 'hastra', name: 'Hastra', kind: 'protocol' },
   'Hastra wYLDS::wYLDS': { id: 'hastra', name: 'Hastra', kind: 'protocol' },
   'Mezzanine Senior Hastra::msHastra': { id: 'mezzanine', name: 'Mezzanine', kind: 'protocol' },
   'Mezzanine Junior Hastra::mjHastra': { id: 'mezzanine', name: 'Mezzanine', kind: 'protocol' },

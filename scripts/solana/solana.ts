@@ -163,6 +163,11 @@ const SOLANA_MAPPEDS: { [mint: string]: string } = {
   '8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih': 'Hastra wYLDS::wYLDS',
   '3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7': 'Hastra PRIME::PRIME',
   GNE6oDS6jHrfaV3GQVVCCp37fDnT7PiPuewMKBj2bqNm: 'Hastra AUTO::AUTO',
+  // SMB (small-business loans, 2026-12-14): 1 / 8453 list it as `Hastra SMB`;
+  // ~$10.9M on Solana, held mostly as Kamino collateral, and the list carried
+  // no Solana row at all, so the share took a `solana-<mint>` placeholder
+  // group and the PoR rate (keyed `Hastra SMB::SMB`) never reached it.
+  Gbnmn7yywbbzmGjWwvwRD2KBWbNxA35CRyaVk3Faou3C: 'Hastra SMB::SMB',
   // Bridged / multichain deployments of assets we already carry on EVM, which
   // CoinGecko's platform map does not join (the coin lists no `solana` platform,
   // or no EVM address we publish), so each fell through to `::solana`. Every one
@@ -295,6 +300,10 @@ const SOLANA_EXTRA_MINTS: { [mint: string]: string } = {
     'Loopscale "USDC Genesis" vault lpMint (oneUSDC); collateral on Loopscale USDC + SOL vaults',
   GMGm82jMiMCVQZfnHcD96b8YF8BXvLHteKhEaj3fZjDe:
     'Loopscale "SOL Genesis" vault lpMint (oneSOL); collateral on a Loopscale USDC vault',
+  // Hastra SMB: Jupiter-verified but absent from the verified tag list at the
+  // 2026-12-14 refresh (low liquidity); a Kamino reserve and a Hastra share.
+  Gbnmn7yywbbzmGjWwvwRD2KBWbNxA35CRyaVk3Faou3C:
+    'Hastra SMB; mint published by Hastra PoR (smb_card.mint_address_by_chain.solana), Kamino reserve',
   // Securitize funds — Token-2022 metadata on metadata.securitize.io.
   FubtUcvhSCr3VPXEcxouoQjKQ7NWTCzXyECe76B7L3f8:
     'Loopscale "ACRED / USDG" loop collateral; metadata.securitize.io/acred.json',

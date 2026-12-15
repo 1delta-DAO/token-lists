@@ -250,6 +250,14 @@ export const GROUP_ALIAS: Record<string, string> = {
   // ticker (Celo Dollar, Chips USD, Chad USD, SyntheX), so the qualified form
   // is the safe one either way.
   'Staked Cap USD::stcUSD': 'Staked cap USD::stcUSD',
+  // OnRe ONyc — ONE asset: the Solana fund share (5Y8NV33V…) and its
+  // Ethereum OFT (0xad6c…c837, 9 decimals). The chain answers `ONyc` on both,
+  // but the Ethereum row takes CoinGecko's upper-case `ONYC`, so it fell out
+  // of `OnRe Tokenized Reinsurance::ONyc` — the key `onycFetcher` publishes
+  // and the Solana lenders join on — and its Morpho collateral read 0 %
+  // (2026-12-15: $7.0M in one Mezzanine ONyc/USDC loop). Canonical = the
+  // Solana form. Overlays keyed by group need the pre-alias key too.
+  'OnRe Tokenized Reinsurance::ONYC': 'OnRe Tokenized Reinsurance::ONyc',
   // Tori strUSD / trUSD — the Ethereum vault stores `Tori Staked trUSD::STRUSD`
   // (name "Tori Staked trUSD"); the Monad (143, 9.2M strUSD, Morpho Blue
   // collateral in two USDC markets) and Pharos (1672) mirrors are bare
