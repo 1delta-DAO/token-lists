@@ -116,7 +116,7 @@
               "contract": "0xa1be1572b4beef24f812efdc58bdc41d56a0dab2",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0xb9c2321bb7d0db468f570d10a424d1cc8efd696c",
@@ -14192,25 +14192,6 @@
       "currencyId": "xSolvBTC::xSolvBTC",
       "props": {
         "lst": { "type": "staking", "asset": "BTC", "provider": "solv" },
-        "ccip": {
-          "pool": "0xdb9e8df31ce12817ddd1c4d2c3acef038580f586",
-          "poolType": "burnMint",
-          "poolVersion": "1.5.1",
-          "home": "1",
-          "destinations": [
-            "1",
-            "56",
-            "137",
-            "324",
-            "1329",
-            "1868",
-            "8453",
-            "42161",
-            "43114",
-            "59144",
-            "60808"
-          ]
-        },
         "issuer": { "id": "solv", "name": "Solv", "kind": "protocol" }
       }
     },
@@ -14278,6 +14259,32 @@
         "lst": { "type": "staking", "asset": "ETH", "provider": "lido" },
         "risk": { "score": 2, "source": "issuer_inherit" },
         "issuer": { "id": "lido", "name": "Lido", "kind": "protocol" }
+      }
+    },
+    "0x2a66bb2da3ad1c854e79307f64b862decd860d4c": {
+      "chainId": "57073",
+      "decimals": 18,
+      "name": "Real World Asset USD",
+      "address": "0x2a66bb2da3ad1c854e79307f64b862decd860d4c",
+      "symbol": "rwaUSD",
+      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/rwaUSD/logo.png",
+      "assetGroup": "Real World Asset USD::rwaUSD",
+      "currencyId": "Real World Asset USD::rwaUSD",
+      "props": {
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "ccip": {
+          "pool": "0xd74fb32112b1ef5b4c428fead8da8d85a0019009",
+          "poolType": "burnMint",
+          "poolVersion": "1.6.1",
+          "home": "143",
+          "destinations": ["1"]
+        },
+        "stablecoin": { "base": "USD" },
+        "issuer": { "id": "multipli", "name": "Multipli", "kind": "protocol" }
       }
     },
     "0x2cd3cdb3bd68eea0d3be81da707bc0c8743d7335": {
@@ -14490,7 +14497,7 @@
               "contract": "0x1cb6de532588fca4a21b7209de7c456af8434a65",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
@@ -14665,14 +14672,11 @@
           "destinations": [
             "1",
             "56",
-            "137",
-            "324",
             "1329",
             "1868",
             "8453",
             "42161",
             "43114",
-            "59144",
             "60808"
           ]
         },
@@ -15103,9 +15107,9 @@
           "source": "stablecoin"
         },
         "ccip": {
-          "pool": "0x543164a51401a468b6fee3f7db27a30871448ff5",
+          "pool": "0x9547164b7b6451bd0ce32cd88d39df243efc6cf3",
           "poolType": "burnMint",
-          "poolVersion": "1.6.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1"]
         },
@@ -16082,6 +16086,11 @@
       "currencyId": "Hastra PRIME::PRIME",
       "props": {
         "savings": { "underlying": "wYLDS", "base": "USD" },
+        "risk": {
+          "score": 3,
+          "category": "YIELD_STABLE",
+          "source": "issuer_inherit"
+        },
         "issuer": { "id": "hastra", "name": "Hastra", "kind": "protocol" }
       }
     },
@@ -16107,7 +16116,11 @@
       "symbol": "SMB",
       "logoURI": "https://assets.coingecko.com/coins/images/102176678/thumb/smbtoken.png?1788499336",
       "assetGroup": "Hastra SMB::SMB",
-      "currencyId": "Hastra SMB::SMB"
+      "currencyId": "Hastra SMB::SMB",
+      "props": {
+        "savings": { "underlying": "wYLDS", "base": "USD" },
+        "issuer": { "id": "hastra", "name": "Hastra", "kind": "protocol" }
+      }
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "57073",

@@ -228,6 +228,12 @@ const SOLANA_MAPPEDS: { [mint: string]: string } = {
   CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2: 'Superstate Short Duration US Government Securities Fund::USTB',
   BTRR3sj1Bn2ZjuemgbeQ6SCtf84iXS81CS7UDTSxUCaK: 'Superstate USCC::USCC',
   '59CwZq5b6drmDizgGfxECG7f16hxDpG1nXrxPoQx4y8g': 'sACRED::sACRED',
+  // LayerZero OFT meshes whose Solana end CoinGecko does not join: the EVM OFT's
+  // `solana` peer is an OFT store whose account data names this mint (read
+  // 2026-12-15), so `oft:mesh:check` flags the split until they share a group.
+  DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump: 'AVA::AVA', // Holoworld, Base peer JAVgARhe…
+  J1wnHdKvP34fg7TtYdX63UPJMTdXNzJGEqfNJB22vKjU: 'RateX::RTX', // BSC peer 7soLRvyi…
+  '8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn': 'zerebro::ZEREBRO', // Base peer 2WYP9nN3…
 }
 
 /**

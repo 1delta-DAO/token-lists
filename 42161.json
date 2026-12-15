@@ -9895,7 +9895,7 @@
               "contract": "0xf40542a7b66ad7c68c459ee3679635d2fdb6df39",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0xb9c2321bb7d0db468f570d10a424d1cc8efd696c",
@@ -28279,16 +28279,7 @@
           "poolType": "burnMint",
           "poolVersion": "2.0.0",
           "home": "1",
-          "destinations": [
-            "1",
-            "56",
-            "137",
-            "8453",
-            "43114",
-            "57073",
-            "59144",
-            "60808"
-          ]
+          "destinations": ["1", "56", "8453", "43114", "60808"]
         },
         "issuer": { "id": "solv", "name": "Solv", "kind": "protocol" }
       }
@@ -32224,7 +32215,7 @@
               "contract": "0x14e4a1b13bf7f943c8ff7c51fb60fa964a298d92",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
@@ -32252,7 +32243,7 @@
               "contract": "0x77652d5aba086137b595875263fc200182919b92",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": true,
               "peers": {
                 "1": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
@@ -34811,9 +34802,9 @@
       "currencyId": "Wrapped stLINK::wstLINK",
       "props": {
         "ccip": {
-          "pool": "0x5406e9d1cef8f54eb675bd41139a5e3d83bff80c",
+          "pool": "0x7f0e15af3d289f9735423f7316c7cece6e66b3d5",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1", "137", "8453", "43114"]
         }
@@ -34830,9 +34821,9 @@
       "currencyId": "stake.link::SDL",
       "props": {
         "ccip": {
-          "pool": "0x26adfa2f46f5efdd5dfdf5b2f9849fd97b8390cc",
+          "pool": "0x50f8fb466d903e04fc2b49c2196e4290e38f648e",
           "poolType": "burnMint",
-          "poolVersion": "1.6.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1", "8453"]
         }
@@ -41039,16 +41030,7 @@
           "poolType": "burnMint",
           "poolVersion": "2.0.0",
           "home": "1",
-          "destinations": [
-            "1",
-            "56",
-            "137",
-            "8453",
-            "43114",
-            "57073",
-            "59144",
-            "60808"
-          ]
+          "destinations": ["1", "56", "8453", "43114", "57073", "60808"]
         },
         "issuer": { "id": "solv", "name": "Solv", "kind": "protocol" }
       }
@@ -52485,11 +52467,7 @@
       "currencyId": "Frontier Stable Token::FRNT",
       "props": {
         "permit": { "type": 1, "version": "1" },
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "ccip": {
           "pool": "0xd071062d0b99b78c7ce6d036c7c79aa2690ca9a7",
           "poolType": "burnMint",
@@ -52913,8 +52891,7 @@
                 "146": "0xb4818bb69478730ef4e33cc068dd94278e2766cb",
                 "196": "0xcef6c74ce218c0e1f48ca2430635d0a65cd3737a",
                 "8453": "0x70654aad8b7734dc319d0c3608ec7b32e03fa162",
-                "43111": "0xb4818bb69478730ef4e33cc068dd94278e2766cb",
-                "60808": "0xecf21b335b41f9d5a89f6186a99c19a3c467871f"
+                "43111": "0xb4818bb69478730ef4e33cc068dd94278e2766cb"
               }
             }
           ]
@@ -53058,7 +53035,6 @@
           "category": "COMPROMISED",
           "source": "whitelist"
         },
-        "stablecoin": { "base": "USD" },
         "issuer": {
           "id": "stream",
           "name": "Stream Finance",
@@ -54154,7 +54130,7 @@
       "symbol": "bbqUSDT0",
       "assetGroup": "Steakhouse High Yield USDT0::bbqUSDT0",
       "currencyId": "Steakhouse High Yield USDT0::bbqUSDT0",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 1, "source": "vault_inherit" } }
     },
     "0x4ac33d0e24c9b4e51fcdddd680534755a1d6a514": {
       "chainId": "42161",
@@ -54727,7 +54703,7 @@
       "currencyId": "Stable Mint USD::USDSM",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -70389,6 +70365,156 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102180565/thumb/spxux.png?1796651420",
       "assetGroup": "WisdomTree 500 Digital Fund::SPXUX",
       "currencyId": "WisdomTree 500 Digital Fund::SPXUX"
+    },
+    "0x1f6d65cab6ab468f1644bd257640512d40840697": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "AECOM Technology (Stove Tokenized Stock)",
+      "address": "0x1f6d65cab6ab468f1644bd257640512d40840697",
+      "symbol": "ACMS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180599/thumb/ACMs.png?1796808525",
+      "assetGroup": "AECOM Technology (Stove Tokenized Stock)::ACMS",
+      "currencyId": "AECOM Technology (Stove Tokenized Stock)::ACMS"
+    },
+    "0x5a5772dd527f07fe73683771884c0cdd031c600d": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Ritchie Bros Auctioneers (Stove Tokenized Stock)",
+      "address": "0x5a5772dd527f07fe73683771884c0cdd031c600d",
+      "symbol": "RBAS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180592/thumb/RBAs.png?1796808500",
+      "assetGroup": "Ritchie Bros Auctioneers (Stove Tokenized Stock)::RBAS",
+      "currencyId": "Ritchie Bros Auctioneers (Stove Tokenized Stock)::RBAS"
+    },
+    "0x9c43e47c6c0f14e57ba1129b4f0408a71641a4f9": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Simon Property (Stove Tokenized Stock)",
+      "address": "0x9c43e47c6c0f14e57ba1129b4f0408a71641a4f9",
+      "symbol": "SPGS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180593/thumb/SPGs.png?1796808503",
+      "assetGroup": "Simon Property (Stove Tokenized Stock)::SPGS",
+      "currencyId": "Simon Property (Stove Tokenized Stock)::SPGS"
+    },
+    "0x134b4fe090c6b590572693a1e4ec37d6552dd113": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "TPG Inc (Stove Tokenized Stock)",
+      "address": "0x134b4fe090c6b590572693a1e4ec37d6552dd113",
+      "symbol": "TPGS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180594/thumb/TPGs.png?1796808507",
+      "assetGroup": "TPG Inc (Stove Tokenized Stock)::TPGS",
+      "currencyId": "TPG Inc (Stove Tokenized Stock)::TPGS"
+    },
+    "0xd5ea4bcd39eeb5066df5615fa02cfe4d22aa7212": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Zions Bancorp (Stove Tokenized Stock)",
+      "address": "0xd5ea4bcd39eeb5066df5615fa02cfe4d22aa7212",
+      "symbol": "ZIONS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180677/thumb/ZIONs.png?1797337523",
+      "assetGroup": "Zions Bancorp (Stove Tokenized Stock)::ZIONS",
+      "currencyId": "Zions Bancorp (Stove Tokenized Stock)::ZIONS"
+    },
+    "0x28793c6f177f419ebbf7e03089fbd849281ecb9b": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Symbotic (Stove Tokenized Stock)",
+      "address": "0x28793c6f177f419ebbf7e03089fbd849281ecb9b",
+      "symbol": "SYMS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180595/thumb/SYMs.png?1796808512",
+      "assetGroup": "Symbotic (Stove Tokenized Stock)::SYMS",
+      "currencyId": "Symbotic (Stove Tokenized Stock)::SYMS"
+    },
+    "0x911ed626ca2cecb4b2059795cfa09a1b4f9b8ce7": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Cheniere Energy (Stove Tokenized Stock)",
+      "address": "0x911ed626ca2cecb4b2059795cfa09a1b4f9b8ce7",
+      "symbol": "LNGS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180678/thumb/LNGs.png?1797337532",
+      "assetGroup": "Cheniere Energy (Stove Tokenized Stock)::LNGS",
+      "currencyId": "Cheniere Energy (Stove Tokenized Stock)::LNGS"
+    },
+    "0x21898efabfcac4920b0e9b1f51c3e1e5983a279f": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Northrop Grumman (Stove Tokenized Stock)",
+      "address": "0x21898efabfcac4920b0e9b1f51c3e1e5983a279f",
+      "symbol": "NOCS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180679/thumb/NOCs.png?1797337535",
+      "assetGroup": "Northrop Grumman (Stove Tokenized Stock)::NOCS",
+      "currencyId": "Northrop Grumman (Stove Tokenized Stock)::NOCS"
+    },
+    "0xb6fcf928c90c70c9a8395b9b5419dcb3b05d7f97": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Globus Medical (Stove Tokenized Stock)",
+      "address": "0xb6fcf928c90c70c9a8395b9b5419dcb3b05d7f97",
+      "symbol": "GMEDS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180680/thumb/GMEDs.png?1797337537",
+      "assetGroup": "Globus Medical (Stove Tokenized Stock)::GMEDS",
+      "currencyId": "Globus Medical (Stove Tokenized Stock)::GMEDS"
+    },
+    "0x663cb8f429cf8c14c86e0d23b4a4483c2a93b703": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Hilton Worldwide (Stove Tokenized Stock)",
+      "address": "0x663cb8f429cf8c14c86e0d23b4a4483c2a93b703",
+      "symbol": "HLTS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180600/thumb/HLTs.png?1796808527",
+      "assetGroup": "Hilton Worldwide (Stove Tokenized Stock)::HLTS",
+      "currencyId": "Hilton Worldwide (Stove Tokenized Stock)::HLTS"
+    },
+    "0x872aeaca78a6d90bbc9e4b700b5c514c193f5d1c": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Arrowhead Pharmaceuticals (Stove Tokenized Stock)",
+      "address": "0x872aeaca78a6d90bbc9e4b700b5c514c193f5d1c",
+      "symbol": "ARWRS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180597/thumb/ARWRs.png?1796808519",
+      "assetGroup": "Arrowhead Pharmaceuticals (Stove Tokenized Stock)::ARWRS",
+      "currencyId": "Arrowhead Pharmaceuticals (Stove Tokenized Stock)::ARWRS"
+    },
+    "0x8598713c87351ba926825470ecf9dbe7a319c593": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Marathon Petroleum (Stove Tokenized Stock)",
+      "address": "0x8598713c87351ba926825470ecf9dbe7a319c593",
+      "symbol": "MPCS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180601/thumb/MPCs.png?1796808531",
+      "assetGroup": "Marathon Petroleum (Stove Tokenized Stock)::MPCS",
+      "currencyId": "Marathon Petroleum (Stove Tokenized Stock)::MPCS"
+    },
+    "0xcfce44f82e917e58ddf60a656e1c2cd278d81395": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "Builders FirstSource (Stove Tokenized Stock)",
+      "address": "0xcfce44f82e917e58ddf60a656e1c2cd278d81395",
+      "symbol": "BLDRS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180598/thumb/BLDRs.png?1796808522",
+      "assetGroup": "Builders FirstSource (Stove Tokenized Stock)::BLDRS",
+      "currencyId": "Builders FirstSource (Stove Tokenized Stock)::BLDRS"
+    },
+    "0xa0d0e13b23fe8bfd818eacb6dfaf4a55c6cc0b77": {
+      "chainId": "42161",
+      "decimals": 18,
+      "name": "A.O. Smith (Stove Tokenized Stock)",
+      "address": "0xa0d0e13b23fe8bfd818eacb6dfaf4a55c6cc0b77",
+      "symbol": "AOSS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180596/thumb/AOSs.png?1796808515",
+      "assetGroup": "A.O. Smith (Stove Tokenized Stock)::AOSS",
+      "currencyId": "A.O. Smith (Stove Tokenized Stock)::AOSS"
+    },
+    "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38": {
+      "chainId": "42161",
+      "decimals": 6,
+      "name": "Extended",
+      "address": "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38",
+      "symbol": "XTEN",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179927/thumb/extended.png?1793359432",
+      "assetGroup": "Extended::XTEN",
+      "currencyId": "Extended::XTEN"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "42161",

@@ -462,7 +462,7 @@
               "contract": "0x5421cf4288d8007d3c43ac4246eafce5b049e352",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0xb9c2321bb7d0db468f570d10a424d1cc8efd696c",
@@ -692,25 +692,6 @@
       "currencyId": "xSolvBTC::xSolvBTC",
       "props": {
         "lst": { "type": "staking", "asset": "BTC", "provider": "solv" },
-        "ccip": {
-          "pool": "0x44f2b4de683f5225704376699fd1ef3e2769107b",
-          "poolType": "burnMint",
-          "poolVersion": "1.5.1",
-          "home": "1",
-          "destinations": [
-            "1",
-            "56",
-            "324",
-            "1329",
-            "1868",
-            "8453",
-            "42161",
-            "43114",
-            "57073",
-            "59144",
-            "60808"
-          ]
-        },
         "issuer": { "id": "solv", "name": "Solv", "kind": "protocol" }
       }
     },
@@ -895,9 +876,9 @@
       "currencyId": "Wrapped stLINK::wstLINK",
       "props": {
         "ccip": {
-          "pool": "0x97f40e42e4ae3ba12b5856f685136f6747fa49a5",
+          "pool": "0x0ec28e328a61cb184a68f907a3404aa7ff157347",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1", "8453", "42161", "43114"]
         }
@@ -6247,7 +6228,7 @@
               "contract": "0x6ba10300f0dc58b7a1e4c0e41f5dabb7d7829e13",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
@@ -15364,11 +15345,7 @@
       "assetGroup": "Stabl.fi CASH::CASH",
       "currencyId": "Stabl.fi CASH::CASH",
       "props": {
-        "risk": {
-          "score": 5,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "stabl", "name": "Stabl.fi", "kind": "protocol" }
       }
@@ -17420,7 +17397,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/weth.svg",
       "assetGroup": "Compound WETH::compWETH",
       "currencyId": "Compound WETH::compWETH",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x28acf29b65604bd0f80e776256e5f5af39fc2031": {
       "chainId": "137",
@@ -19001,7 +18978,7 @@
       "currencyId": "Stable Coin::SBC",
       "props": {
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -19698,7 +19675,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/eth.svg",
       "assetGroup": "Compound WETH::compWETH::137::0",
       "currencyId": "Compound WETH::compWETH",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x5617604ba0a30e0ff1d2163ab94e50d8b6d0b0df": {
       "chainId": "137",
@@ -23360,25 +23337,6 @@
       "currencyId": "Solv BTC::SolvBTC",
       "props": {
         "denomination": "BTC",
-        "ccip": {
-          "pool": "0x0809fc59b735e0aa90448514bbbee0c75a080475",
-          "poolType": "burnMint",
-          "poolVersion": "1.5.1",
-          "home": "1",
-          "destinations": [
-            "1",
-            "56",
-            "324",
-            "1329",
-            "1868",
-            "8453",
-            "42161",
-            "43114",
-            "57073",
-            "59144",
-            "60808"
-          ]
-        },
         "issuer": { "id": "solv", "name": "Solv", "kind": "protocol" }
       }
     },
@@ -27279,11 +27237,7 @@
       "assetGroup": "Frontier Stable Token::FRNT",
       "currencyId": "Frontier Stable Token::FRNT",
       "props": {
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "ccip": {
           "pool": "0x0e861b4e950783b15168c6689eb1051242de876e",
           "poolType": "burnMint",
@@ -27846,7 +27800,11 @@
       "assetGroup": "Quantoz EURQ::EURQ",
       "currencyId": "Quantoz EURQ::EURQ",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "oft": {
           "eid": 30109,
           "routes": [
@@ -27874,7 +27832,11 @@
       "assetGroup": "Quantoz USDQ::USDQ",
       "currencyId": "Quantoz USDQ::USDQ",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "oft": {
           "eid": 30109,
           "routes": [
@@ -28177,7 +28139,7 @@
       "currencyId": "eUSD::eUSD",
       "props": {
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },

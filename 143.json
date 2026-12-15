@@ -42,7 +42,8 @@
           "expiry": 1796860800,
           "underlyingAsset": "0xd25f563e12ff616262f8c947fec108db934f8059",
           "ptAddress": "0xbb0dcdd5f0159c3d51d8bce7d84f1b9fa390ef09",
-          "syAddress": "0x8c0ee449b8babc933047541249952d5084a7d99d"
+          "syAddress": "0x8c0ee449b8babc933047541249952d5084a7d99d",
+          "expired": true
         },
         "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
@@ -890,7 +891,8 @@
           "expiry": 1796860800,
           "underlyingAsset": "0xd25f563e12ff616262f8c947fec108db934f8059",
           "ytAddress": "0x00e2a1a388fb871b0cbcc73e55b9b7dde8dc1518",
-          "syAddress": "0x8c0ee449b8babc933047541249952d5084a7d99d"
+          "syAddress": "0x8c0ee449b8babc933047541249952d5084a7d99d",
+          "expired": true
         },
         "risk": {
           "score": 2,
@@ -1397,7 +1399,7 @@
               "contract": "0x21caef8a43163eea865baee23b9c2e327696a3bf",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0xb9c2321bb7d0db468f570d10a424d1cc8efd696c",
@@ -1945,9 +1947,9 @@
         "lst": { "type": "staking", "asset": "ETH", "provider": "lido" },
         "risk": { "score": 2, "category": "LST", "source": "whitelist" },
         "ccip": {
-          "pool": "0x2f2e55517aac64c4066f6eb333b4cb072ed00e8a",
+          "pool": "0x3615fa6cdfc241f1f5bb1ed8f0d177b3af4a22db",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1"]
         },
@@ -2346,7 +2348,7 @@
               "contract": "0x9151434b16b9763660705744891fa906f660ecc5",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
@@ -3498,11 +3500,7 @@
       "assetGroup": "Mento British Pound::GBPm",
       "currencyId": "Mento British Pound::GBPm",
       "props": {
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "stablecoin": { "base": "GBP" },
         "issuer": { "id": "mento", "name": "Mento", "kind": "protocol" }
       }
@@ -4184,6 +4182,13 @@
           "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
+        },
+        "ccip": {
+          "pool": "0x43a045f016848117c10a8d89cf99432d8112432c",
+          "poolType": "burnMint",
+          "poolVersion": "1.6.1",
+          "home": "143",
+          "destinations": ["1"]
         },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "multipli", "name": "Multipli", "kind": "protocol" }
@@ -5581,6 +5586,13 @@
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
+        "ccip": {
+          "pool": "0x9921f41df5a816ff1940dba35b8c394e4917667d",
+          "poolType": "burnMint",
+          "poolVersion": "1.6.1",
+          "home": "143",
+          "destinations": ["1"]
+        },
         "issuer": { "id": "multipli", "name": "Multipli", "kind": "protocol" }
       }
     },
@@ -6201,6 +6213,36 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102176631/thumb/marb-Dk_69cOu.png?1788920194",
       "assetGroup": "Midas Hyperithm Arbitrage::MARB",
       "currencyId": "Midas Hyperithm Arbitrage::MARB"
+    },
+    "0x9b0189b80c7041c98ce354531e039b8f0fa7258d": {
+      "chainId": "143",
+      "decimals": 18,
+      "name": "Saturn",
+      "address": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+      "symbol": "STRN",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180591/thumb/Frame_2147225000.png?1796787091",
+      "assetGroup": "Saturn::STRN",
+      "currencyId": "Saturn::STRN"
+    },
+    "0xf0303a66b7e6bdacaa973887f32e34ef8683a6fd": {
+      "chainId": "143",
+      "decimals": 18,
+      "name": "Midas Hyperithm Arbitrage BTC",
+      "address": "0xf0303a66b7e6bdacaa973887f32e34ef8683a6fd",
+      "symbol": "MARBBTC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102176632/thumb/mhyper-ae4OaufE.png?1788351516",
+      "assetGroup": "Midas Hyperithm Arbitrage BTC::MARBBTC",
+      "currencyId": "Midas Hyperithm Arbitrage BTC::MARBBTC"
+    },
+    "0xc88f78adc8020d162a6f79da268ffbb75e2d95f4": {
+      "chainId": "143",
+      "decimals": 18,
+      "name": "Midas Hyperithm Arbitrage ETH",
+      "address": "0xc88f78adc8020d162a6f79da268ffbb75e2d95f4",
+      "symbol": "MARBETH",
+      "logoURI": "https://assets.coingecko.com/coins/images/102176633/thumb/mHYPER_icon_32x32.png?1788351621",
+      "assetGroup": "Midas Hyperithm Arbitrage ETH::MARBETH",
+      "currencyId": "Midas Hyperithm Arbitrage ETH::MARBETH"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "143",

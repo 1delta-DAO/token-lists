@@ -456,7 +456,8 @@
           "expiry": 1796860800,
           "underlyingAsset": "0x7066a64c24e4206cd62e83bf198c1e7eb361f51e",
           "ptAddress": "0xf9cd484f7e7799ae32b7f9a75e60c478fd1f0b6e",
-          "syAddress": "0x8c7454d4d64abd04fbf5f5ffe0dbcd5e3abcecf6"
+          "syAddress": "0x8c7454d4d64abd04fbf5f5ffe0dbcd5e3abcecf6",
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -1118,7 +1119,8 @@
           "expiry": 1796860800,
           "underlyingAsset": "0x7066a64c24e4206cd62e83bf198c1e7eb361f51e",
           "ytAddress": "0x7600d0a61f83d7e4c4154c4664b19be6d9acf180",
-          "syAddress": "0x8c7454d4d64abd04fbf5f5ffe0dbcd5e3abcecf6"
+          "syAddress": "0x8c7454d4d64abd04fbf5f5ffe0dbcd5e3abcecf6",
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -6544,9 +6546,9 @@
         "lst": { "type": "staking", "asset": "ETH", "provider": "lido" },
         "risk": { "score": 2, "source": "issuer_inherit" },
         "ccip": {
-          "pool": "0x1c2f528e3beeff81bc03cc63e64db131d18be7fa",
+          "pool": "0x9f196d47f5ff60bbd2080bcf57e465e3fcdbb3d2",
           "poolType": "burnMint",
-          "poolVersion": "1.6.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1"]
         },
@@ -6649,6 +6651,26 @@
           "home": "8453",
           "destinations": ["8453"]
         }
+      }
+    },
+    "0xf83d9fa66162b887dca53d246ca7c3706c9d6e2c": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Real World Asset USD",
+      "address": "0xf83d9fa66162b887dca53d246ca7c3706c9d6e2c",
+      "symbol": "rwaUSD",
+      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/rwaUSD/logo.png",
+      "assetGroup": "Real World Asset USD::rwaUSD",
+      "currencyId": "Real World Asset USD::rwaUSD",
+      "props": {
+        "ccip": {
+          "pool": "0xbbddae15528852b065c8530b69433931ccc178ba",
+          "poolType": "burnMint",
+          "poolVersion": "1.6.1",
+          "home": "143",
+          "destinations": ["1"]
+        },
+        "issuer": { "id": "multipli", "name": "Multipli", "kind": "protocol" }
       }
     },
     "0x7168563b0e70124f0c7c0cf2f13a8d1861baf4a5": {
@@ -6928,9 +6950,9 @@
           "source": "stablecoin"
         },
         "ccip": {
-          "pool": "0x01fa676ecc8662e6923fdf06ba5278a96ccd725c",
+          "pool": "0x0584b6e8b2e9b96f8edab12d7a2ac517a1cf9328",
           "poolType": "burnMint",
-          "poolVersion": "1.6.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1"]
         },
@@ -20635,6 +20657,166 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102180542/thumb/Minerva_PFP.png?1796350729",
       "assetGroup": "Minerva::MRV",
       "currencyId": "Minerva::MRV"
+    },
+    "0x616a037cc0fc9b32dc039112d9c8876045abbcd0": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Mortise",
+      "address": "0x616a037cc0fc9b32dc039112d9c8876045abbcd0",
+      "symbol": "MORTISE",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180580/thumb/uwg40097lu9pgtb5l73t4y54zetn.?1796736523",
+      "assetGroup": "Mortise::MORTISE",
+      "currencyId": "Mortise::MORTISE"
+    },
+    "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "PepsiCo • Robinhood Token",
+      "address": "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4",
+      "symbol": "PEP",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180629/thumb/PEP.png?1796844675",
+      "assetGroup": "PepsiCo • Robinhood Token::PEP",
+      "currencyId": "PepsiCo • Robinhood Token::PEP"
+    },
+    "0x9ceed531991d5c04c69a2497056c4b3e984bca4d": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "DoorDash • Robinhood Token",
+      "address": "0x9ceed531991d5c04c69a2497056c4b3e984bca4d",
+      "symbol": "DASH",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180633/thumb/DASH.png?1796844801",
+      "assetGroup": "DoorDash • Robinhood Token::DASH",
+      "currencyId": "DoorDash • Robinhood Token::DASH"
+    },
+    "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Starbucks • Robinhood Token",
+      "address": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
+      "symbol": "SBUX",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180631/thumb/SBUX.png?1796844767",
+      "assetGroup": "Starbucks • Robinhood Token::SBUX",
+      "currencyId": "Starbucks • Robinhood Token::SBUX"
+    },
+    "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "CLAWDE",
+      "address": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+      "symbol": "CLAWDE",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180637/thumb/clawde.jpg?1796871530",
+      "assetGroup": "CLAWDE::CLAWDE",
+      "currencyId": "CLAWDE::CLAWDE"
+    },
+    "0xc9e9cb5b982fa6f268766f12af55343675c9dc70": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Hooja",
+      "address": "0xc9e9cb5b982fa6f268766f12af55343675c9dc70",
+      "symbol": "HOOJA",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180649/thumb/hoojafun.jpg?1796971968",
+      "assetGroup": "Hooja::HOOJA::4663::0",
+      "currencyId": "Hooja::HOOJA"
+    },
+    "0x5dd89189769deb28e1e24fb8623e28856b6b5300": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Tidewell",
+      "address": "0x5dd89189769deb28e1e24fb8623e28856b6b5300",
+      "symbol": "TIDE",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180666/thumb/tidewell-logo-200-tight.png?1797153257",
+      "assetGroup": "Tidewell::TIDE",
+      "currencyId": "Tidewell::TIDE"
+    },
+    "0x380b5636bbb7e534a88a190597f71f61687c1b8d": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Buy Button",
+      "address": "0x380b5636bbb7e534a88a190597f71f61687c1b8d",
+      "symbol": "BUY",
+      "logoURI": "https://assets.coingecko.com/coins/images/102174563/thumb/0vwsqrv1p93nz9kkkx58kyol3irk.?1784020345",
+      "assetGroup": "Buy Button::BUY::4663::0",
+      "currencyId": "Buy Button::BUY"
+    },
+    "0x11582724a2ff273b156a88e349b453c6c4288ab4": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Kompyutah",
+      "address": "0x11582724a2ff273b156a88e349b453c6c4288ab4",
+      "symbol": "KOMP",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180651/thumb/9kc2xs8uh4jnxlmjde2nr65ekqkt.?1797060265",
+      "assetGroup": "Kompyutah::KOMP",
+      "currencyId": "Kompyutah::KOMP"
+    },
+    "0x8b8daa9d27741528f567221ed724abb963d9ab26": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Sony Group • Robinhood Token",
+      "address": "0x8b8daa9d27741528f567221ed724abb963d9ab26",
+      "symbol": "SONY",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180634/thumb/SONY.png?1796844825",
+      "assetGroup": "Sony Group • Robinhood Token::SONY",
+      "currencyId": "Sony Group • Robinhood Token::SONY"
+    },
+    "0xe3a0ab7b487d1c3f7c60a18dd14eeeafd42f4f77": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Nostra",
+      "address": "0xe3a0ab7b487d1c3f7c60a18dd14eeeafd42f4f77",
+      "symbol": "NOSTRA",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180682/thumb/nostra-token-200.png?1797338109",
+      "assetGroup": "Nostra::NOSTRA",
+      "currencyId": "Nostra::NOSTRA"
+    },
+    "0xd938e7a9dfc827151815f0caa2da82dca01de137": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Coca-Cola • Robinhood Token",
+      "address": "0xd938e7a9dfc827151815f0caa2da82dca01de137",
+      "symbol": "KO",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180630/thumb/KO.png?1796844739",
+      "assetGroup": "Coca-Cola • Robinhood Token::KO",
+      "currencyId": "Coca-Cola • Robinhood Token::KO"
+    },
+    "0x999129f011665f03516186bbf1a61476bc531323": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Domino's Pizza • Robinhood Token",
+      "address": "0x999129f011665f03516186bbf1a61476bc531323",
+      "symbol": "DPZ",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180632/thumb/DPZ.png?1796844778",
+      "assetGroup": "Domino's Pizza • Robinhood Token::DPZ",
+      "currencyId": "Domino's Pizza • Robinhood Token::DPZ"
+    },
+    "0x9aa68a205954083361669187e79809b459658c14": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "TensorGrid",
+      "address": "0x9aa68a205954083361669187e79809b459658c14",
+      "symbol": "TGRD",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180671/thumb/IMG_5051.jpeg?1797234728",
+      "assetGroup": "TensorGrid::TGRD",
+      "currencyId": "TensorGrid::TGRD"
+    },
+    "0x36c51c465f5f8f25dc201f0152357cca394d2510": {
+      "chainId": "4663",
+      "decimals": 8,
+      "name": "Atlantis USD",
+      "address": "0x36c51c465f5f8f25dc201f0152357cca394d2510",
+      "symbol": "USDA",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180627/thumb/D106952C-D100-4330-B817-9D4378B45F0A.jpeg?1796820590",
+      "assetGroup": "Atlantis USD::USDA",
+      "currencyId": "Atlantis USD::USDA"
+    },
+    "0x00000000eb7080cd447674962292248f3b6663b6": {
+      "chainId": "4663",
+      "decimals": 18,
+      "name": "Gate",
+      "address": "0x00000000eb7080cd447674962292248f3b6663b6",
+      "symbol": "GT",
+      "logoURI": "https://assets.coingecko.com/coins/images/8183/thumb/200X200.png?1735246724",
+      "assetGroup": "Gate::GT",
+      "currencyId": "Gate::GT"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "4663",

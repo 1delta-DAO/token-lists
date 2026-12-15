@@ -36521,6 +36521,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'ASTS',
     },
+    '0xb200000000000000000000b1b9200405fb52a8cf': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'RUN',
+    },
     '0xb200000000000000000000b2e8dba585b1ffb158': {
       type: 'equity',
       subType: 'stock',
@@ -36623,6 +36629,12 @@ export const RWA_GENERATED: RwaRegistry = {
       issuer: 'coinbase',
       underlying: 'UBER',
     },
+    '0xb200000000000000000000cb6b2f4e33f0471556': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'PL',
+    },
     '0xb200000000000000000000cd7dfaef0423f1f103': {
       type: 'equity',
       subType: 'stock',
@@ -36640,6 +36652,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'AAOI',
+    },
+    '0xb200000000000000000000cf62d7125cc77d2f96': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'AUR',
     },
     '0xb200000000000000000000d2b7d9aee52f6c6bef': {
       type: 'equity',
@@ -36748,6 +36766,12 @@ export const RWA_GENERATED: RwaRegistry = {
       subType: 'stock',
       issuer: 'coinbase',
       underlying: 'LITE',
+    },
+    '0xb200000000000000000000ee6fd7de967ea1a0dc': {
+      type: 'equity',
+      subType: 'stock',
+      issuer: 'coinbase',
+      underlying: 'FIZZ',
     },
     '0xb200000000000000000000f0e13d9c1cdfd211c8': {
       type: 'equity',

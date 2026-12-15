@@ -175,6 +175,7 @@
       "props": {
         "pendle": {
           "tokenType": "PT",
+          "marketAddress": "0x520115fa6fbb5ec0a3b13805cae8c4ff48836fc2",
           "expiry": 1803772800,
           "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
           "ytAddress": "0xe0c8491bf78e1789f3b1ec8d7a69dbd2983ff025",
@@ -695,6 +696,7 @@
       "props": {
         "pendle": {
           "tokenType": "PT",
+          "marketAddress": "0x7a1770251b62622b39037e097d8b3bcff7bb2a83",
           "expiry": 1827532800,
           "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
           "ytAddress": "0xda55e24f67ba2f2a21a5755d9ca062cc33752d58",
@@ -888,7 +890,14 @@
       "assetGroup": "USDe Base::SY-USDe",
       "currencyId": "USDe Base::SY-USDe",
       "props": {
-        "pendle": { "tokenType": "SY" },
+        "pendle": {
+          "tokenType": "SY",
+          "marketAddress": "0x520115fa6fbb5ec0a3b13805cae8c4ff48836fc2",
+          "expiry": 1803772800,
+          "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+          "ptAddress": "0x065a77445757d6c1baa5441952cb5517a0e20cd7",
+          "ytAddress": "0xe0c8491bf78e1789f3b1ec8d7a69dbd2983ff025"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -902,7 +911,14 @@
       "assetGroup": "USDe Base::SY-USDe::8453::0",
       "currencyId": "USDe Base::SY-USDe",
       "props": {
-        "pendle": { "tokenType": "SY" },
+        "pendle": {
+          "tokenType": "SY",
+          "marketAddress": "0x28509f0eb84602e006217d90b4af9fd26ee6b729",
+          "expiry": 1811721600,
+          "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+          "ptAddress": "0x8fd93a272dba4511d5c3a56de9d439f4851ae48e",
+          "ytAddress": "0x71c82540da319fdb9ede619ffa07ff8cc19b9c83"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -937,7 +953,14 @@
       "assetGroup": "reUSD Base::SY-reUSD",
       "currencyId": "reUSD Base::SY-reUSD",
       "props": {
-        "pendle": { "tokenType": "SY" },
+        "pendle": {
+          "tokenType": "SY",
+          "marketAddress": "0x5ef74e56579561dd9b724eb0ee4de4d386765aec",
+          "expiry": 1804723200,
+          "underlyingAsset": "0x7d214438d0f27afccc23b3d1e1a53906ace5cfea",
+          "ptAddress": "0x64b5849cc8e76f76a7aa675c8ed46f70632c8e8f",
+          "ytAddress": "0xfadb3112b634051b123653f8edca6568a0807ac7"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -1950,12 +1973,21 @@
       "props": {
         "pendle": {
           "tokenType": "PT",
+          "marketAddress": "0x5ef74e56579561dd9b724eb0ee4de4d386765aec",
           "expiry": 1804723200,
           "underlyingAsset": "0x7d214438d0f27afccc23b3d1e1a53906ace5cfea",
           "ytAddress": "0xfadb3112b634051b123653f8edca6568a0807ac7",
           "syAddress": "0x3144ae64456a28bc55f19d0f76d6bbbd8a70da66"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "risk": {
+          "score": 2,
+          "category": "PRINCIPAL_TOKEN",
+          "source": "pendle_inherit"
+        },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "re", "name": "Re", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0x65c3faaf6a25cb0311a29cce4b79bf8d37474342": {
@@ -2249,6 +2281,7 @@
       "props": {
         "pendle": {
           "tokenType": "YT",
+          "marketAddress": "0x28509f0eb84602e006217d90b4af9fd26ee6b729",
           "expiry": 1811721600,
           "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
           "ptAddress": "0x8fd93a272dba4511d5c3a56de9d439f4851ae48e",
@@ -2645,6 +2678,7 @@
       "props": {
         "pendle": {
           "tokenType": "PT",
+          "marketAddress": "0x28509f0eb84602e006217d90b4af9fd26ee6b729",
           "expiry": 1811721600,
           "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
           "ytAddress": "0x71c82540da319fdb9ede619ffa07ff8cc19b9c83",
@@ -2866,6 +2900,7 @@
       "props": {
         "pendle": {
           "tokenType": "YT",
+          "marketAddress": "0x2db75c9adcc6fd049f667987bc0b13aa931fb235",
           "expiry": 1819670400,
           "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
           "ptAddress": "0xbe454e51c5ab4af33e966448bb7c14fe2187a8c5",
@@ -3240,6 +3275,7 @@
       "props": {
         "pendle": {
           "tokenType": "PT",
+          "marketAddress": "0x2db75c9adcc6fd049f667987bc0b13aa931fb235",
           "expiry": 1819670400,
           "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
           "ytAddress": "0xa6450981911c7dab9ba040871f690a628433f37d",
@@ -3323,7 +3359,14 @@
       "assetGroup": "USDe Base::SY-USDe::8453::2",
       "currencyId": "USDe Base::SY-USDe",
       "props": {
-        "pendle": { "tokenType": "SY" },
+        "pendle": {
+          "tokenType": "SY",
+          "marketAddress": "0x7a1770251b62622b39037e097d8b3bcff7bb2a83",
+          "expiry": 1827532800,
+          "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+          "ptAddress": "0x24f040ef66f15eab886f29accb3f0e3673fe7507",
+          "ytAddress": "0xda55e24f67ba2f2a21a5755d9ca062cc33752d58"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -3510,7 +3553,14 @@
       "assetGroup": "USDe Base::SY-USDe::8453::3",
       "currencyId": "USDe Base::SY-USDe",
       "props": {
-        "pendle": { "tokenType": "SY" },
+        "pendle": {
+          "tokenType": "SY",
+          "marketAddress": "0x2db75c9adcc6fd049f667987bc0b13aa931fb235",
+          "expiry": 1819670400,
+          "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+          "ptAddress": "0xbe454e51c5ab4af33e966448bb7c14fe2187a8c5",
+          "ytAddress": "0xa6450981911c7dab9ba040871f690a628433f37d"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -3638,6 +3688,7 @@
       "props": {
         "pendle": {
           "tokenType": "YT",
+          "marketAddress": "0x7a1770251b62622b39037e097d8b3bcff7bb2a83",
           "expiry": 1827532800,
           "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
           "ptAddress": "0x24f040ef66f15eab886f29accb3f0e3673fe7507",
@@ -3746,7 +3797,8 @@
             "chainId": "1",
             "address": "0xecfafdc7741323a945a163ed068b5a3c43483957"
           },
-          "expiry": 1796860800
+          "expiry": 1796860800,
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
@@ -3835,6 +3887,7 @@
       "props": {
         "pendle": {
           "tokenType": "YT",
+          "marketAddress": "0x520115fa6fbb5ec0a3b13805cae8c4ff48836fc2",
           "expiry": 1803772800,
           "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
           "ptAddress": "0x065a77445757d6c1baa5441952cb5517a0e20cd7",
@@ -4312,12 +4365,17 @@
       "props": {
         "pendle": {
           "tokenType": "YT",
+          "marketAddress": "0x5ef74e56579561dd9b724eb0ee4de4d386765aec",
           "expiry": 1804723200,
           "underlyingAsset": "0x7d214438d0f27afccc23b3d1e1a53906ace5cfea",
           "ptAddress": "0x64b5849cc8e76f76a7aa675c8ed46f70632c8e8f",
           "syAddress": "0x3144ae64456a28bc55f19d0f76d6bbbd8a70da66"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "re", "name": "Re", "kind": "protocol", "hops": 1 }
+        ]
       }
     },
     "0xfcb62bae499419d3a29135ccafc834f7946bba9e": {
@@ -4590,6 +4648,29 @@
         "issuer": { "id": "spectra", "name": "Spectra", "kind": "protocol" }
       }
     },
+    "0x457842d6de59fa460da58bd2712532b7c27dc579": {
+      "chainId": "8453",
+      "decimals": 18,
+      "name": "Principal Token: sw-lANTS(ANTS) 2027/03/13 Base",
+      "address": "0x457842d6de59fa460da58bd2712532b7c27dc579",
+      "symbol": "PT-sw-lANTS(ANTS)-2027/03/13",
+      "logoURI": "https://tokens.spectra.finance/images/tokens/8453/0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263.svg",
+      "assetGroup": "Principal Token: sw-lANTS(ANTS) 2027/03/13 Base::PT-sw-lANTS(ANTS)-2027/03/13",
+      "currencyId": "Principal Token: sw-lANTS(ANTS) 2027/03/13 Base::PT-sw-lANTS(ANTS)-2027/03/13",
+      "props": {
+        "spectra": {
+          "tokenType": "PT",
+          "poolAddress": "0x1d6b4d8fb52c8c9fddea202ff6346ba738c4f33b",
+          "ptAddress": "0x457842d6de59fa460da58bd2712532b7c27dc579",
+          "ytAddress": "0xd28426b8a1e62867548684b966ba2c1625c2972e",
+          "ibtAddress": "0xf254228433443649bc5ced37e56c26cb5674f9af",
+          "baseIbtAddress": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
+          "underlyingAsset": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
+          "maturity": 1804896005
+        },
+        "issuer": { "id": "spectra", "name": "Spectra", "kind": "protocol" }
+      }
+    },
     "0x554e6255dda7dbad01d7e29c887ad5eac6c64ec2": {
       "chainId": "8453",
       "decimals": 8,
@@ -4703,6 +4784,29 @@
         "issuer": { "id": "spectra", "name": "Spectra", "kind": "protocol" }
       }
     },
+    "0xd28426b8a1e62867548684b966ba2c1625c2972e": {
+      "chainId": "8453",
+      "decimals": 18,
+      "name": "Yield Token: sw-lANTS(ANTS) 2027/03/13 Base",
+      "address": "0xd28426b8a1e62867548684b966ba2c1625c2972e",
+      "symbol": "YT-sw-lANTS(ANTS)-2027/03/13",
+      "logoURI": "https://tokens.spectra.finance/images/tokens/8453/0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263.svg",
+      "assetGroup": "Yield Token: sw-lANTS(ANTS) 2027/03/13 Base::YT-sw-lANTS(ANTS)-2027/03/13",
+      "currencyId": "Yield Token: sw-lANTS(ANTS) 2027/03/13 Base::YT-sw-lANTS(ANTS)-2027/03/13",
+      "props": {
+        "spectra": {
+          "tokenType": "YT",
+          "poolAddress": "0x1d6b4d8fb52c8c9fddea202ff6346ba738c4f33b",
+          "ptAddress": "0x457842d6de59fa460da58bd2712532b7c27dc579",
+          "ytAddress": "0xd28426b8a1e62867548684b966ba2c1625c2972e",
+          "ibtAddress": "0xf254228433443649bc5ced37e56c26cb5674f9af",
+          "baseIbtAddress": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
+          "underlyingAsset": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
+          "maturity": 1804896005
+        },
+        "issuer": { "id": "spectra", "name": "Spectra", "kind": "protocol" }
+      }
+    },
     "0xe0badfb6315ad200b1687ff6900e97d881a7b280": {
       "chainId": "8453",
       "decimals": 8,
@@ -4804,6 +4908,25 @@
         "issuerExposures": [
           { "id": "circle", "name": "Circle", "kind": "institution", "hops": 1 }
         ]
+      }
+    },
+    "0xf254228433443649bc5ced37e56c26cb5674f9af": {
+      "chainId": "8453",
+      "decimals": 18,
+      "name": "Spectra ERC4626 Wrapper: AntSeed Locked ANTS Base",
+      "address": "0xf254228433443649bc5ced37e56c26cb5674f9af",
+      "symbol": "sw-lANTS",
+      "logoURI": "https://tokens.spectra.finance/images/tokens/8453/0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263.svg",
+      "assetGroup": "Spectra ERC4626 Wrapper: AntSeed Locked ANTS Base::sw-lANTS",
+      "currencyId": "Spectra ERC4626 Wrapper: AntSeed Locked ANTS Base::sw-lANTS",
+      "props": {
+        "spectra": {
+          "tokenType": "IBT",
+          "ibtAddress": "0xf254228433443649bc5ced37e56c26cb5674f9af",
+          "baseIbtAddress": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
+          "underlyingAsset": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263"
+        },
+        "issuer": { "id": "spectra", "name": "Spectra", "kind": "protocol" }
       }
     },
     "0xfc72de4009148a730f89db04f287a28178898a9c": {
@@ -14207,6 +14330,82 @@
         "issuer": { "id": "coinbase", "name": "Coinbase", "kind": "cex" }
       }
     },
+    "0xb200000000000000000000b1b9200405fb52a8cf": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Sunrun Inc. (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000b1b9200405fb52a8cf",
+      "symbol": "RUNC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180543/thumb/RUNc-official.png?1796350825",
+      "assetGroup": "Sunrun Inc. (Coinbase Tokenized Stock)::RUNC",
+      "currencyId": "Sunrun Inc. (Coinbase Tokenized Stock)::RUNC",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "coinbase",
+          "underlying": "RUN"
+        },
+        "issuer": { "id": "coinbase", "name": "Coinbase", "kind": "cex" }
+      }
+    },
+    "0xb200000000000000000000cb6b2f4e33f0471556": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Planet Labs PBC (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000cb6b2f4e33f0471556",
+      "symbol": "PLC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180544/thumb/PLc-official.png?1796350899",
+      "assetGroup": "Planet Labs PBC (Coinbase Tokenized Stock)::PLC",
+      "currencyId": "Planet Labs PBC (Coinbase Tokenized Stock)::PLC",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "coinbase",
+          "underlying": "PL"
+        },
+        "issuer": { "id": "coinbase", "name": "Coinbase", "kind": "cex" }
+      }
+    },
+    "0xb200000000000000000000cf62d7125cc77d2f96": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000cf62d7125cc77d2f96",
+      "symbol": "AURC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180545/thumb/AURc-official.png?1796350968",
+      "assetGroup": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)::AURC",
+      "currencyId": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)::AURC",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "coinbase",
+          "underlying": "AUR"
+        },
+        "issuer": { "id": "coinbase", "name": "Coinbase", "kind": "cex" }
+      }
+    },
+    "0xb200000000000000000000ee6fd7de967ea1a0dc": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "National Beverage Corp. (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000ee6fd7de967ea1a0dc",
+      "symbol": "FIZZC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180546/thumb/FIZZc-official.png?1796351040",
+      "assetGroup": "National Beverage Corp. (Coinbase Tokenized Stock)::FIZZC",
+      "currencyId": "National Beverage Corp. (Coinbase Tokenized Stock)::FIZZC",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "coinbase",
+          "underlying": "FIZZ"
+        },
+        "issuer": { "id": "coinbase", "name": "Coinbase", "kind": "cex" }
+      }
+    },
     "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": {
       "chainId": "8453",
       "decimals": 18,
@@ -14629,16 +14828,7 @@
           "poolType": "burnMint",
           "poolVersion": "2.0.0",
           "home": "1",
-          "destinations": [
-            "1",
-            "56",
-            "137",
-            "42161",
-            "43114",
-            "57073",
-            "59144",
-            "60808"
-          ]
+          "destinations": ["1", "56", "42161", "43114", "60808"]
         },
         "issuer": { "id": "solv", "name": "Solv", "kind": "protocol" }
       }
@@ -14785,6 +14975,32 @@
           "home": "42161",
           "destinations": ["1", "10", "56", "146", "34443", "42161"]
         }
+      }
+    },
+    "0x272ec977f4575df41cd47b1b254954e1c7972789": {
+      "chainId": "8453",
+      "decimals": 18,
+      "name": "Real World Asset USD",
+      "address": "0x272ec977f4575df41cd47b1b254954e1c7972789",
+      "symbol": "rwaUSD",
+      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/rwaUSD/logo.png",
+      "assetGroup": "Real World Asset USD::rwaUSD",
+      "currencyId": "Real World Asset USD::rwaUSD",
+      "props": {
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "ccip": {
+          "pool": "0x7dc0496016d88c3eba6d54d1514f24b3c9872894",
+          "poolType": "burnMint",
+          "poolVersion": "1.6.1",
+          "home": "143",
+          "destinations": ["1"]
+        },
+        "stablecoin": { "base": "USD" },
+        "issuer": { "id": "multipli", "name": "Multipli", "kind": "protocol" }
       }
     },
     "0x30974f73a4ac9e606ed80da928e454977ac486d2": {
@@ -18899,7 +19115,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/51550/thumb/pngtree-usd-coin-usdc-digital-stablecoin-icon-technology-pay-web-vector-png-image_37843734.png?1731517093",
       "assetGroup": "Pyth USDC::PYTHUSDC",
       "currencyId": "Pyth USDC::PYTHUSDC",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x1c9f5e5b5c172955660c11ec0df65b68ecb5fb69": {
       "chainId": "8453",
@@ -19222,7 +19438,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/51552/thumb/mai-logo.png?1731517339",
       "assetGroup": "Morpho MAI::MMAI",
       "currencyId": "Morpho MAI::MMAI",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0xb3ecba1330fe26bb36f40344992c481c2c916f23": {
       "chainId": "8453",
@@ -19767,7 +19983,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/52606/thumb/steakETH.png?1733757574",
       "assetGroup": "Steakhouse ETH Base Morpho Vault::STEAKETH",
       "currencyId": "Steakhouse ETH Base Morpho Vault::STEAKETH",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0xc438b0c0e80a8fa1b36898d1b36a3fc2ec371c54": {
       "chainId": "8453",
@@ -20015,7 +20231,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/51546/thumb/ethereum-eth-logo.png?1731516766",
       "assetGroup": "Re7 WETH::RE7WETH",
       "currencyId": "Re7 WETH::RE7WETH",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x8b67f2e56139ca052a7ec49cbcd1aa9c83f2752a": {
       "chainId": "8453",
@@ -20316,7 +20532,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/52387/thumb/ethereum-eth-logo.png?1733265577",
       "assetGroup": "Moonwell Flagship ETH  Morpho Vault::MWETH",
       "currencyId": "Moonwell Flagship ETH  Morpho Vault::MWETH",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x2615a94df961278dcbc41fb0a54fec5f10a693ae": {
       "chainId": "8453",
@@ -21616,7 +21832,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/52375/thumb/usd-coin-usdc-logo.png?1733253278",
       "assetGroup": "Moonwell Flagship USDC  Morpho Vault::MWUSDC",
       "currencyId": "Moonwell Flagship USDC  Morpho Vault::MWUSDC",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x4acc81dc9c03e5329a2c19763a1d10ba9308339f": {
       "chainId": "8453",
@@ -22270,7 +22486,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/51563/thumb/pngtree-usd-coin-usdc-digital-stablecoin-icon-technology-pay-web-vector-png-image_37843734.png?1731519821",
       "assetGroup": "Universal Protocol USDC::uUSDC",
       "currencyId": "Universal Protocol USDC::uUSDC",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x0d5d2450f19ffa71b16a95b3fabef52786238828": {
       "chainId": "8453",
@@ -22451,7 +22667,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/51548/thumb/ethereum-eth-logo.png?1731517011",
       "assetGroup": "Pyth ETH::PYTHETH",
       "currencyId": "Pyth ETH::PYTHETH",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0xf8f97a79a3fa77104fab4814e3ed93899777de0d": {
       "chainId": "8453",
@@ -23281,7 +23497,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/51547/thumb/22933.png?1731516835",
       "assetGroup": "Morpho eUSD::MEUSD",
       "currencyId": "Morpho eUSD::MEUSD",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x97b959385dfdcaf252223838746beb232ac601aa": {
       "chainId": "8453",
@@ -29955,16 +30171,7 @@
           "poolType": "burnMint",
           "poolVersion": "2.0.0",
           "home": "1",
-          "destinations": [
-            "1",
-            "56",
-            "137",
-            "42161",
-            "43114",
-            "57073",
-            "59144",
-            "60808"
-          ]
+          "destinations": ["1", "56", "42161", "43114", "57073", "60808"]
         },
         "issuer": { "id": "solv", "name": "Solv", "kind": "protocol" }
       }
@@ -32490,7 +32697,11 @@
       "assetGroup": "Apostro Resolv USD::aprUSR",
       "currencyId": "Apostro Resolv USD::aprUSR",
       "props": {
-        "risk": { "score": 7, "category": "COMPROMISED", "source": "whitelist" }
+        "risk": {
+          "score": 7,
+          "category": "COMPROMISED",
+          "source": "vault_inherit"
+        }
       }
     },
     "0xa61beb4a3d02decb01039e378237032b351125b4": {
@@ -32996,11 +33207,7 @@
       "assetGroup": "Real MXN::MXNE",
       "currencyId": "Real MXN::MXNE",
       "props": {
-        "risk": {
-          "score": 5,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "stablecoin": { "base": "MXN" }
       }
     },
@@ -34927,7 +35134,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/smcbbtc.svg",
       "assetGroup": "Seamless cbBTC Vault::smcbBTC",
       "currencyId": "Seamless cbBTC Vault::smcbBTC",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x5fede9d65714907381a76aa9bf949219dd1c5023": {
       "chainId": "8453",
@@ -39481,7 +39688,7 @@
       "symbol": "gtWETHc",
       "assetGroup": "Gauntlet WETH Core::gtWETHc",
       "currencyId": "Gauntlet WETH Core::gtWETHc",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x28aff0e8f18eb07e2f1221eb50a3ae26bd02d101": {
       "chainId": "8453",
@@ -40301,7 +40508,7 @@
       "symbol": "mwcbBTC",
       "assetGroup": "Moonwell Frontier cbBTC::mwcbBTC",
       "currencyId": "Moonwell Frontier cbBTC::mwcbBTC",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x949e2130a6f9f24b95d023aa8089c8caa446ea05": {
       "chainId": "8453",
@@ -42293,8 +42500,7 @@
                 "146": "0xb4818bb69478730ef4e33cc068dd94278e2766cb",
                 "196": "0xcef6c74ce218c0e1f48ca2430635d0a65cd3737a",
                 "42161": "0xb4818bb69478730ef4e33cc068dd94278e2766cb",
-                "43111": "0xb4818bb69478730ef4e33cc068dd94278e2766cb",
-                "60808": "0xecf21b335b41f9d5a89f6186a99c19a3c467871f"
+                "43111": "0xb4818bb69478730ef4e33cc068dd94278e2766cb"
               }
             }
           ]
@@ -45033,7 +45239,7 @@
       "currencyId": "Stable Coin::SBC",
       "props": {
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -45904,11 +46110,7 @@
       "assetGroup": "Frontier Stable Token::FRNT",
       "currencyId": "Frontier Stable Token::FRNT",
       "props": {
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "ccip": {
           "pool": "0x792408ecd66c3db361c0fbdd3358846735ce966d",
           "poolType": "burnMint",
@@ -49742,7 +49944,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/steakusdc.svg",
       "assetGroup": "Steakhouse Prime USDC::steakUSDC",
       "currencyId": "Steakhouse Prime USDC::steakUSDC",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "vault_inherit" } }
     },
     "0x65d88916d9fa10762e62d26592610fe52de31d5a": {
       "chainId": "8453",
@@ -50480,7 +50682,7 @@
       "currencyId": "eUSD::EUSD",
       "props": {
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -59149,7 +59351,7 @@
       "currencyId": "Stable Mint USD::USDSM",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -60164,7 +60366,7 @@
       "symbol": "vamsETH",
       "assetGroup": "vamsETH Pool::vamsETH",
       "currencyId": "vamsETH Pool::vamsETH",
-      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "vault_inherit" } }
     },
     "0x82562507429876486b60af4f32390ef0947b3d13": {
       "chainId": "8453",
@@ -60174,7 +60376,7 @@
       "symbol": "vaETH",
       "assetGroup": "vaETH Pool::vaETH",
       "currencyId": "vaETH Pool::vaETH",
-      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "vault_inherit" } }
     },
     "0x2e9705d95f1624fab9caaba775234571bd557f24": {
       "chainId": "8453",
@@ -62821,46 +63023,6 @@
       "assetGroup": "Hastra Wrapped YLDS::WYLDS",
       "currencyId": "Hastra Wrapped YLDS::WYLDS"
     },
-    "0xb200000000000000000000b1b9200405fb52a8cf": {
-      "chainId": "8453",
-      "decimals": 8,
-      "name": "Sunrun Inc. (Coinbase Tokenized Stock)",
-      "address": "0xb200000000000000000000b1b9200405fb52a8cf",
-      "symbol": "RUNC",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180543/thumb/RUNc-official.png?1796350825",
-      "assetGroup": "Sunrun Inc. (Coinbase Tokenized Stock)::RUNC",
-      "currencyId": "Sunrun Inc. (Coinbase Tokenized Stock)::RUNC"
-    },
-    "0xb200000000000000000000cb6b2f4e33f0471556": {
-      "chainId": "8453",
-      "decimals": 8,
-      "name": "Planet Labs PBC (Coinbase Tokenized Stock)",
-      "address": "0xb200000000000000000000cb6b2f4e33f0471556",
-      "symbol": "PLC",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180544/thumb/PLc-official.png?1796350899",
-      "assetGroup": "Planet Labs PBC (Coinbase Tokenized Stock)::PLC",
-      "currencyId": "Planet Labs PBC (Coinbase Tokenized Stock)::PLC"
-    },
-    "0xb200000000000000000000cf62d7125cc77d2f96": {
-      "chainId": "8453",
-      "decimals": 8,
-      "name": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)",
-      "address": "0xb200000000000000000000cf62d7125cc77d2f96",
-      "symbol": "AURC",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180545/thumb/AURc-official.png?1796350968",
-      "assetGroup": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)::AURC",
-      "currencyId": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)::AURC"
-    },
-    "0xb200000000000000000000ee6fd7de967ea1a0dc": {
-      "chainId": "8453",
-      "decimals": 8,
-      "name": "National Beverage Corp. (Coinbase Tokenized Stock)",
-      "address": "0xb200000000000000000000ee6fd7de967ea1a0dc",
-      "symbol": "FIZZC",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180546/thumb/FIZZc-official.png?1796351040",
-      "assetGroup": "National Beverage Corp. (Coinbase Tokenized Stock)::FIZZC",
-      "currencyId": "National Beverage Corp. (Coinbase Tokenized Stock)::FIZZC"
-    },
     "0xfec440fdf48860ff6e2265bd1ef9cae8bb2cce8a": {
       "chainId": "8453",
       "decimals": 18,
@@ -62886,6 +63048,7 @@
       "name": "Archer Aviation Inc.",
       "address": "0xb2000000000000000000008a494d531d88cf55d6",
       "symbol": "ACHRc",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180575/thumb/ACHRc-official.png?1796733157",
       "assetGroup": "Archer Aviation Inc.::ACHRc",
       "currencyId": "Archer Aviation Inc.::ACHRc"
     },
@@ -62913,6 +63076,7 @@
       "name": "MongoDB, Inc.",
       "address": "0xb20000000000000000000086fffb23cbfbb1f1d8",
       "symbol": "MDBc",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180574/thumb/MDBc-official.png?1796733154",
       "assetGroup": "MongoDB, Inc.::MDBc",
       "currencyId": "MongoDB, Inc.::MDBc"
     },
@@ -62958,8 +63122,242 @@
       "name": "Ciena Corporation",
       "address": "0xb2000000000000000000008258e8647cea5f4a19",
       "symbol": "CIENc",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180573/thumb/CIENc-official.png?1796733152",
       "assetGroup": "Ciena Corporation::CIENc",
       "currencyId": "Ciena Corporation::CIENc"
+    },
+    "0x89a0a44100628b1011ee69783ce867f26c32d07a": {
+      "chainId": "8453",
+      "decimals": 18,
+      "name": "Super Seeder",
+      "address": "0x89a0a44100628b1011ee69783ce867f26c32d07a",
+      "symbol": "SEED",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180664/thumb/seed-logo-200x200-coingecko.png?1797152586",
+      "assetGroup": "Super Seeder::SEED",
+      "currencyId": "Super Seeder::SEED"
+    },
+    "0x36c51c465f5f8f25dc201f0152357cca394d2510": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Atlantis USD",
+      "address": "0x36c51c465f5f8f25dc201f0152357cca394d2510",
+      "symbol": "USDA",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180627/thumb/D106952C-D100-4330-B817-9D4378B45F0A.jpeg?1796820590",
+      "assetGroup": "Atlantis USD::USDA",
+      "currencyId": "Atlantis USD::USDA"
+    },
+    "0xb200000000000000000000fbc17101e786511a5e": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Hycroft Mining Holding Corporation (Coinbase Tokenized Stock",
+      "address": "0xb200000000000000000000fbc17101e786511a5e",
+      "symbol": "HYMCC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180621/thumb/HYMCc-official.png?1796809787",
+      "assetGroup": "Hycroft Mining Holding Corporation (Coinbase Tokenized Stock::HYMCC",
+      "currencyId": "Hycroft Mining Holding Corporation (Coinbase Tokenized Stock::HYMCC"
+    },
+    "0xb200000000000000000000e6eb8a05d09d73dad5": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "RTX Corporation (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000e6eb8a05d09d73dad5",
+      "symbol": "RTXC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180619/thumb/RTXc-official.png?1796809782",
+      "assetGroup": "RTX Corporation (Coinbase Tokenized Stock)::RTXC",
+      "currencyId": "RTX Corporation (Coinbase Tokenized Stock)::RTXC"
+    },
+    "0xb200000000000000000000e1b0b17fd671771813": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "ProPetro Holding Corp. (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000e1b0b17fd671771813",
+      "symbol": "PUMPC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180618/thumb/PUMPc-official.png?1796809780",
+      "assetGroup": "ProPetro Holding Corp. (Coinbase Tokenized Stock)::PUMPC",
+      "currencyId": "ProPetro Holding Corp. (Coinbase Tokenized Stock)::PUMPC"
+    },
+    "0xb200000000000000000000dba9e310296c1066c0": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "KLA Corporation (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000dba9e310296c1066c0",
+      "symbol": "KLACC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180617/thumb/KLACc-official.png?1796809776",
+      "assetGroup": "KLA Corporation (Coinbase Tokenized Stock)::KLACC",
+      "currencyId": "KLA Corporation (Coinbase Tokenized Stock)::KLACC"
+    },
+    "0xb200000000000000000000d8aeccf70906ab125d": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Hewlett Packard Enterprise Company (Coinbase Tokenized Stock",
+      "address": "0xb200000000000000000000d8aeccf70906ab125d",
+      "symbol": "HPEC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180615/thumb/HPEc-official.png?1796809757",
+      "assetGroup": "Hewlett Packard Enterprise Company (Coinbase Tokenized Stock::HPEC",
+      "currencyId": "Hewlett Packard Enterprise Company (Coinbase Tokenized Stock::HPEC"
+    },
+    "0xb200000000000000000000d033253abb1104107b": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Tempus AI, Inc. (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000d033253abb1104107b",
+      "symbol": "TEMC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180614/thumb/TEMc-official.png?1796809754",
+      "assetGroup": "Tempus AI, Inc. (Coinbase Tokenized Stock)::TEMC",
+      "currencyId": "Tempus AI, Inc. (Coinbase Tokenized Stock)::TEMC"
+    },
+    "0xb200000000000000000000c715439d0cc5a8c67d": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Target Corporation (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000c715439d0cc5a8c67d",
+      "symbol": "TGTC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180612/thumb/TGTc-official.png?1796809724",
+      "assetGroup": "Target Corporation (Coinbase Tokenized Stock)::TGTC",
+      "currencyId": "Target Corporation (Coinbase Tokenized Stock)::TGTC"
+    },
+    "0xb200000000000000000000c6dbae193c95c4e056": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Plug Power Inc. (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000c6dbae193c95c4e056",
+      "symbol": "PLUGC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180611/thumb/PLUGc-official.png?1796809660",
+      "assetGroup": "Plug Power Inc. (Coinbase Tokenized Stock)::PLUGC",
+      "currencyId": "Plug Power Inc. (Coinbase Tokenized Stock)::PLUGC"
+    },
+    "0xb200000000000000000000bd938fa95e3e20c5a1": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "QuantumScape Corporation (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000bd938fa95e3e20c5a1",
+      "symbol": "QSC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180608/thumb/QSc-official.png?1796809640",
+      "assetGroup": "QuantumScape Corporation (Coinbase Tokenized Stock)::QSC",
+      "currencyId": "QuantumScape Corporation (Coinbase Tokenized Stock)::QSC"
+    },
+    "0xb200000000000000000000b5e07d13b2d68d60dd": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Petco Health and Wellness Company, Inc. (Coinbase Tokenized ",
+      "address": "0xb200000000000000000000b5e07d13b2d68d60dd",
+      "symbol": "WOOFC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180607/thumb/WOOFc-official.png?1796809636",
+      "assetGroup": "Petco Health and Wellness Company, Inc. (Coinbase Tokenized ::WOOFC",
+      "currencyId": "Petco Health and Wellness Company, Inc. (Coinbase Tokenized ::WOOFC"
+    },
+    "0xb200000000000000000000a1d16a625a68f38811": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Compass, Inc. (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000a1d16a625a68f38811",
+      "symbol": "COMPC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180605/thumb/COMPc-official.png?1796809629",
+      "assetGroup": "Compass, Inc. (Coinbase Tokenized Stock)::COMPC",
+      "currencyId": "Compass, Inc. (Coinbase Tokenized Stock)::COMPC"
+    },
+    "0xb200000000000000000000964b7f3f335d7e70b5": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Sarepta Therapeutics, Inc. (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000964b7f3f335d7e70b5",
+      "symbol": "SRPTC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180603/thumb/SRPTc-official.png?1796809619",
+      "assetGroup": "Sarepta Therapeutics, Inc. (Coinbase Tokenized Stock)::SRPTC",
+      "currencyId": "Sarepta Therapeutics, Inc. (Coinbase Tokenized Stock)::SRPTC"
+    },
+    "0xb2000000000000000000008c06c1b3e7590ac982": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Corning Incorporated (Coinbase Tokenized Stock)",
+      "address": "0xb2000000000000000000008c06c1b3e7590ac982",
+      "symbol": "GLWC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180602/thumb/GLWc-official.png?1796809616",
+      "assetGroup": "Corning Incorporated (Coinbase Tokenized Stock)::GLWC",
+      "currencyId": "Corning Incorporated (Coinbase Tokenized Stock)::GLWC"
+    },
+    "0xb200000000000000000000c3de197eac6faa1e64": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Starbucks Corporation (Coinbase Tokenized Stock)",
+      "address": "0xb200000000000000000000c3de197eac6faa1e64",
+      "symbol": "SBUXC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180610/thumb/SBUXc-official.png?1796809648",
+      "assetGroup": "Starbucks Corporation (Coinbase Tokenized Stock)::SBUXC",
+      "currencyId": "Starbucks Corporation (Coinbase Tokenized Stock)::SBUXC"
+    },
+    "0xb0df6379ba1692841965a0745ac1bd3046d79ba3": {
+      "chainId": "8453",
+      "decimals": 18,
+      "name": "ATBASH",
+      "address": "0xb0df6379ba1692841965a0745ac1bd3046d79ba3",
+      "symbol": "ATBASH",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180670/thumb/atbash_token_200x200.png?1797218492",
+      "assetGroup": "ATBASH::ATBASH",
+      "currencyId": "ATBASH::ATBASH"
+    },
+    "0xb200000000000000000000ce4f8fc7ba5ca0359b": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Ford Motor Company",
+      "address": "0xb200000000000000000000ce4f8fc7ba5ca0359b",
+      "symbol": "Fc",
+      "assetGroup": "Ford Motor Company::Fc",
+      "currencyId": "Ford Motor Company::Fc"
+    },
+    "0xb200000000000000000000a8c925f62e6d194715": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Coherent Corp.",
+      "address": "0xb200000000000000000000a8c925f62e6d194715",
+      "symbol": "COHRc",
+      "assetGroup": "Coherent Corp.::COHRc",
+      "currencyId": "Coherent Corp.::COHRc"
+    },
+    "0xb200000000000000000000bf75a42183508f2614": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Cleveland-Cliffs Inc.",
+      "address": "0xb200000000000000000000bf75a42183508f2614",
+      "symbol": "CLFc",
+      "assetGroup": "Cleveland-Cliffs Inc.::CLFc",
+      "currencyId": "Cleveland-Cliffs Inc.::CLFc"
+    },
+    "0xb2000000000000000000009c1a6794874ddab197": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Applied Materials, Inc.",
+      "address": "0xb2000000000000000000009c1a6794874ddab197",
+      "symbol": "AMATc",
+      "assetGroup": "Applied Materials, Inc.::AMATc",
+      "currencyId": "Applied Materials, Inc.::AMATc"
+    },
+    "0xb200000000000000000000ec622942b76a2d3b21": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "ConocoPhillips",
+      "address": "0xb200000000000000000000ec622942b76a2d3b21",
+      "symbol": "COPc",
+      "assetGroup": "ConocoPhillips::COPc",
+      "currencyId": "ConocoPhillips::COPc"
+    },
+    "0xb200000000000000000000da9874b62b55e791b5": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Constellation Energy Corporation",
+      "address": "0xb200000000000000000000da9874b62b55e791b5",
+      "symbol": "CEGc",
+      "assetGroup": "Constellation Energy Corporation::CEGc",
+      "currencyId": "Constellation Energy Corporation::CEGc"
+    },
+    "0xb200000000000000000000fcd9c2a4ee4a2b5481": {
+      "chainId": "8453",
+      "decimals": 8,
+      "name": "Emerson Electric Co.",
+      "address": "0xb200000000000000000000fcd9c2a4ee4a2b5481",
+      "symbol": "EMRc",
+      "assetGroup": "Emerson Electric Co.::EMRc",
+      "currencyId": "Emerson Electric Co.::EMRc"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "8453",

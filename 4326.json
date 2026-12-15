@@ -15,9 +15,9 @@
         "lst": { "type": "staking", "asset": "ETH", "provider": "lido" },
         "risk": { "score": 2, "source": "whitelist" },
         "ccip": {
-          "pool": "0x15c03488b29e27d62baf10e30b0c474bf60e0264",
+          "pool": "0x42fabe30b085cb128c47440b4832ef9e7448df65",
           "poolType": "burnMint",
-          "poolVersion": "1.5.1",
+          "poolVersion": "2.0.0",
           "home": "1",
           "destinations": ["1"]
         },
@@ -42,12 +42,12 @@
     "0xecac9c5f704e954931349da37f60e39f515c11c1": {
       "chainId": "4326",
       "decimals": 8,
-      "name": "Lombard Staked Bitcoin",
+      "name": "Lombard BTC",
       "address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
       "symbol": "LBTC",
       "logoURI": "https://assets.coingecko.com/coins/images/39969/thumb/LBTC_Logo.png?1724959872",
       "assetGroup": "LBTC",
-      "currencyId": "Lombard Staked Bitcoin::LBTC",
+      "currencyId": "Lombard BTC::LBTC",
       "props": {
         "lst": { "type": "staking", "asset": "BTC", "provider": "lombard" },
         "risk": { "score": 2, "source": "issuer_inherit" },
@@ -129,7 +129,11 @@
       "assetGroup": "MegaUSD::USDM",
       "currencyId": "MegaUSD::USDM",
       "props": {
-        "risk": { "score": 2, "category": "STABLECOIN", "source": "whitelist" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "oft": {
           "eid": 30398,
           "routes": [
@@ -194,7 +198,7 @@
               "contract": "0x9151434b16b9763660705744891fa906f660ecc5",
               "kind": "adapter",
               "sharedDecimals": 6,
-              "oapp": "usdt0",
+              "oapp": "tenet",
               "approvalRequired": false,
               "peers": {
                 "1": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
