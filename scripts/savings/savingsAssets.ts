@@ -46,6 +46,11 @@ export const SAVINGS_CURATED: SavingsGroupMap = {
   // vault in margin-fetcher's SAVINGS_REGISTRY — the two lists answer different questions.
   'Spark Savings USDC::SPUSDC': { underlying: 'USDC', base: 'USD' },
   'Spark Savings USDT::SPUSDT': { underlying: 'USDT', base: 'USD' },
+  // X Layer's three vaults, under their own groups (assetGroupUnifier ADDRESS_GROUP_OVERRIDE).
+  // spUSDT's `asset()` there is USD₮0.
+  'X Layer Spark Savings USDC::spUSDC': { underlying: 'USDC', base: 'USD' },
+  'X Layer Spark Savings USDT::spUSDT': { underlying: 'USDT0', base: 'USD' },
+  'X Layer Spark Savings USDG::spUSDG': { underlying: 'USDG', base: 'USD' },
   // --- Frax staked frxUSD ---
   'Staked Frax USD::sfrxUSD': { underlying: 'frxUSD', base: 'USD' },
   // --- OpenEden cUSDO — permissionless 4626 over rebasing USDO (T-bill yieldcoin);

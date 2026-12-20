@@ -845,6 +845,16 @@ export const GROUP_ALIAS: Record<string, string> = {
  * `name::symbol` is the SAME string, so any group-keyed alias would move both.
  */
 export const ADDRESS_GROUP_OVERRIDE: Record<string, string> = {
+  // Spark Vaults V2 on X Layer. Each is its own vault, with its own `vsr` and share price,
+  // and the on-chain names are the ones the other chains' vaults answer too: X Layer spUSDC
+  // would differ from Ethereum's `Spark Savings USDC::SPUSDC` by letter case only, and X
+  // Layer spUSDG would share `Spark Savings USDG::spUSDG` with Robinhood's vault outright.
+  // The chain goes in the group (the Base mixUSDC shape below). margin-fetcher's
+  // `sparkSavings.ts` keys these vaults' rates on the three strings. They are collateral on
+  // Morpho Blue X Layer ($59M of spUSDC + spUSDG markets, 2026-12-18).
+  '196:0xf90e63079d97a0a1f479b2b168457f420caff6ba': 'X Layer Spark Savings USDC::spUSDC',
+  '196:0xc358c90d32375721cb3924320fdc2f8b694347ca': 'X Layer Spark Savings USDT::spUSDT',
+  '196:0x79fa5824c20a769639d5f80a0b16ad29ff226dfc': 'X Layer Spark Savings USDG::spUSDG',
   // Alchemix v3 MYT on Base answers `name() == 'USDC Mix Yield Token'` — byte-identical to
   // Ethereum's mixUSDC — but it is a SEPARATE Morpho Vault V2 with its own strategies and
   // share price (1.00316 vs Ethereum's 1.02406 on 2026-10-19). The other L2 MYTs carry the
