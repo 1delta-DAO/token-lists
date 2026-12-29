@@ -861,6 +861,9 @@ export const ADDRESS_GROUP_OVERRIDE: Record<string, string> = {
   // chain in their own name ("Optimism USDC Mix Yield Token"); Base gets the same shape.
   // margin-fetcher's `alchemixMyt.ts` keys the Base vault's APR on this string.
   '8453:0xb8befe5a6941ca4022a52042075ff269c3c67467': 'Base USDC Mix Yield Token::mixUSDC',
+  // cNGN's live Base contract (docs.cngn.co). On-chain it answers `cNGN::cNGN`; the other chains
+  // carry CoinGecko's name. By address, because the bare ticker is also Mento's.
+  '8453:0x46c85152bfe9f96829aa94755d9f915f9b10ef5f': 'Compliant Naira::CNGN',
   // Arbitrum standard-gateway bridge token of L1 alUSD — see the alUSD note in GROUP_ALIAS.
   '42161:0x95d2c35934f4ea0076e6f5e8d6edd8080666f84e': 'Arbitrum Bridged Alchemix USD::alUSD',
   // Inverse jrDOLA v1 — "superseded v1 addresses (do not use)" per Inverse's jrDOLA docs;

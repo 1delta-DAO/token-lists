@@ -806,7 +806,7 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   // Local-currency desks named by the issuer's own site or terms (read 2026-12-29); every
   // deployment matches the CoinGecko contract record that links to that issuer.
   'Aussie Dollar Token::AUDX': { id: 'audx', name: 'AUDX Token', kind: 'institution' }, // TAU Pty Ltd trading as AUDX Token (audxtoken.com)
-  'Compliant Naira::CNGN': { id: 'wrapped-cbdc', name: 'WrappedCBDC', kind: 'institution' }, // docs.cngn.co; Base 0xc930… is its retired contract (now 0x46c8…). NOT Mento's cNGN
+  'Compliant Naira::CNGN': { id: 'wrapped-cbdc', name: 'WrappedCBDC', kind: 'institution' }, // docs.cngn.co lists the addresses. NOT Mento's cNGN
   'ZARP Stablecoin::ZARP': { id: 'inves-capital', name: 'Inves Capital', kind: 'institution' }, // zarpstablecoin.com/paia-manual: Inves, not ZARP Stablecoin (Pty), issues and redeems
   'ZAR Universal::ZARU': { id: 'blocktower-south-africa', name: 'BlockTower South Africa', kind: 'institution' }, // white paper 3.01; NOT the US BlockTower Capital
   'Rupiah Token::IDRT': { id: 'rupiah-token', name: 'Rupiah Token Indonesia', kind: 'institution' }, // PT Rupiah Token Indonesia (rupiahtoken.com)

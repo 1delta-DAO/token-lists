@@ -69,6 +69,9 @@ export const BLACKLIST_PER_CHAIN = {
   ],
   [Chain.BASE]: [
     '0x80eede496655fb9047dd39d9f418d5483ed600df', // frax usd _ eoa address
+    // cNGN's first Base contract: paused and retired by the issuer. CoinGecko still lists it, so it
+    // would share `Compliant Naira::CNGN` with the live 0x46c8…ef5f (docs.cngn.co, onchain-fetch/coins.json).
+    '0xc930784d6e14e2fc2a1f49be1068dc40f24762d3', // cNGN (retired)
   ],
   [Chain.METIS_ANDROMEDA_MAINNET]: [
     '0x80eede496655fb9047dd39d9f418d5483ed600df', // frax usd _ eoa address
