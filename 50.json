@@ -291,7 +291,11 @@
       "assetGroup": "Fathom Dollar::FXD",
       "currencyId": "Fathom Dollar::FXD",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "fathom", "name": "Fathom", "kind": "protocol" }
       }
@@ -672,7 +676,16 @@
       "symbol": "AUDX",
       "logoURI": "https://assets.coingecko.com/coins/images/71222/thumb/AUDX_Logo.png?1766480331",
       "assetGroup": "Aussie Dollar Token::AUDX",
-      "currencyId": "Aussie Dollar Token::AUDX"
+      "currencyId": "Aussie Dollar Token::AUDX",
+      "props": {
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "AUD" },
+        "issuer": { "id": "audx", "name": "AUDX Token", "kind": "institution" }
+      }
     },
     "0x98d916f5773ac0482b49856f2659d6c32114c4ba": {
       "chainId": "50",

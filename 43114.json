@@ -587,7 +587,7 @@
           "subType": "money-market",
           "issuer": "securitize"
         },
-        "risk": { "score": 4, "source": "default" },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "issuer": {
           "id": "securitize",
           "name": "Securitize",
@@ -5987,39 +5987,6 @@
         "issuer": { "id": "treehouse", "name": "Treehouse", "kind": "protocol" }
       }
     },
-    "0xecac9c5f704e954931349da37f60e39f515c11c1": {
-      "chainId": "43114",
-      "decimals": 8,
-      "name": "Lombard BTC",
-      "address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
-      "symbol": "LBTC",
-      "logoURI": "https://assets.coingecko.com/coins/images/39969/thumb/LBTC_Logo.png?1724959872",
-      "assetGroup": "LBTC",
-      "currencyId": "Lombard BTC::LBTC",
-      "props": {
-        "lst": { "type": "staking", "asset": "BTC", "provider": "lombard" },
-        "risk": { "score": 2, "source": "issuer_inherit" },
-        "ccip": {
-          "pool": "0x07f983ec8b1bde40bc76501f34703758484fcd10",
-          "poolType": "burnMint",
-          "poolVersion": "2.1.0",
-          "home": "1",
-          "destinations": [
-            "1",
-            "56",
-            "143",
-            "146",
-            "988",
-            "4326",
-            "8453",
-            "42793",
-            "80094",
-            "747474"
-          ]
-        },
-        "issuer": { "id": "lombard", "name": "Lombard", "kind": "protocol" }
-      }
-    },
     "0x13af0fe9eb35e91758b467f95cbc78e16fdd8b6b": {
       "chainId": "43114",
       "decimals": 18,
@@ -6233,6 +6200,39 @@
           "home": "1",
           "destinations": ["1"]
         }
+      }
+    },
+    "0xecac9c5f704e954931349da37f60e39f515c11c1": {
+      "chainId": "43114",
+      "decimals": 8,
+      "name": "Lombard BTC",
+      "address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+      "symbol": "LBTC",
+      "logoURI": "https://assets.coingecko.com/coins/images/39969/thumb/LBTC_Logo.png?1724959872",
+      "assetGroup": "LBTC",
+      "currencyId": "Lombard BTC::LBTC",
+      "props": {
+        "risk": { "score": 2, "source": "issuer_inherit" },
+        "ccip": {
+          "pool": "0x07f983ec8b1bde40bc76501f34703758484fcd10",
+          "poolType": "burnMint",
+          "poolVersion": "2.1.0",
+          "home": "1",
+          "destinations": [
+            "1",
+            "56",
+            "143",
+            "146",
+            "988",
+            "4326",
+            "8453",
+            "42793",
+            "80094",
+            "747474"
+          ]
+        },
+        "lst": { "type": "staking", "asset": "BTC", "provider": "lombard" },
+        "issuer": { "id": "lombard", "name": "Lombard", "kind": "protocol" }
       }
     },
     "0xd501281565bf7789224523144fe5d98e8b28f267": {
@@ -11334,7 +11334,11 @@
       "assetGroup": "BiLira::TRYB",
       "currencyId": "BiLira::TRYB",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "TRY" },
         "issuer": { "id": "bilira", "name": "BiLira", "kind": "institution" }
       }
@@ -15532,7 +15536,11 @@
       "assetGroup": "Frontier Stable Token::FRNT",
       "currencyId": "Frontier Stable Token::FRNT",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "ccip": {
           "pool": "0x4a3e3ed52b296988d1e4f1ceec020e0d751c567c",
           "poolType": "burnMint",
@@ -15567,7 +15575,11 @@
               "sharedDecimals": 6,
               "oapp": "schuman",
               "approvalRequired": true,
-              "peers": {}
+              "peers": {
+                "1": "0xde1a8a3f0d2bba8a4d0454c1eb5ace2239b221be",
+                "137": "0xde1a8a3f0d2bba8a4d0454c1eb5ace2239b221be",
+                "solana": "3KNqzWyYtiGPeTC5JrNPNZerZkbuXgfwvQcdbibKsLEz"
+              }
             }
           ]
         },
@@ -15595,7 +15607,7 @@
       "currencyId": "Stable Coin::SBC",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -17245,6 +17257,249 @@
       "assetGroup": "REAL::ASSET",
       "currencyId": "REAL::ASSET"
     },
+    "0x91f9f243bfc5fae734d862531f05fb7f171c17ed": {
+      "chainId": "43114",
+      "decimals": 6,
+      "name": "Sierra Managed DeFi Strategy Vault",
+      "address": "0x91f9f243bfc5fae734d862531f05fb7f171c17ed",
+      "symbol": "xSLP",
+      "assetGroup": "Sierra Managed DeFi Strategy Vault::xSLP",
+      "currencyId": "Sierra Managed DeFi Strategy Vault::xSLP",
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+    },
+    "0xad4388a3499b68f3b3178a527f3c695f393c4dc6": {
+      "chainId": "43114",
+      "decimals": 6,
+      "name": "USDC PayFi Lending Vault",
+      "address": "0xad4388a3499b68f3b3178a527f3c695f393c4dc6",
+      "symbol": "XUPL",
+      "assetGroup": "USDC PayFi Lending Vault::XUPL",
+      "currencyId": "USDC PayFi Lending Vault::XUPL",
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+    },
+    "0x1f04e890063176e7b64be8884fcd26095c4d13fd": {
+      "chainId": "43114",
+      "decimals": 6,
+      "name": "DFIS 90 Day Term Vault",
+      "address": "0x1f04e890063176e7b64be8884fcd26095c4d13fd",
+      "symbol": "XDFIS",
+      "assetGroup": "DFIS 90 Day Term Vault::XDFIS",
+      "currencyId": "DFIS 90 Day Term Vault::XDFIS",
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+    },
+    "0xda962f7a0308e9d4f2f60c5aab94f173c26d1a1d": {
+      "chainId": "43114",
+      "decimals": 6,
+      "name": "Hastra Wrapped YLDS",
+      "address": "0xda962f7a0308e9d4f2f60c5aab94f173c26d1a1d",
+      "symbol": "WYLDS",
+      "logoURI": "https://assets.coingecko.com/coins/images/71001/thumb/wYLDS_Token.png?1765093251",
+      "assetGroup": "Hastra Wrapped YLDS::WYLDS",
+      "currencyId": "Hastra Wrapped YLDS::WYLDS"
+    },
+    "0x19ebb35279a16207ec4ba82799cc64715065f7f6": {
+      "chainId": "43114",
+      "decimals": 6,
+      "name": "Hastra PRIME",
+      "address": "0x19ebb35279a16207ec4ba82799cc64715065f7f6",
+      "symbol": "PRIME",
+      "logoURI": "https://assets.coingecko.com/coins/images/71002/thumb/Frame_427319702.png?1765093510",
+      "assetGroup": "Hastra PRIME::PRIME",
+      "currencyId": "Hastra PRIME::PRIME",
+      "props": {
+        "savings": { "underlying": "wYLDS", "base": "USD" },
+        "issuer": { "id": "hastra", "name": "Hastra", "kind": "protocol" }
+      }
+    },
+    "0xed58fd2cd2c5081c59da3b179512f3b2137c04c6": {
+      "chainId": "43114",
+      "decimals": 6,
+      "name": "Hastra AUTO",
+      "address": "0xed58fd2cd2c5081c59da3b179512f3b2137c04c6",
+      "symbol": "AUTO",
+      "logoURI": "https://assets.coingecko.com/coins/images/102174221/thumb/AUTO_200x200_%281%29.png?1782569824",
+      "assetGroup": "Hastra AUTO::AUTO",
+      "currencyId": "Hastra AUTO::AUTO",
+      "props": {
+        "savings": { "underlying": "wYLDS", "base": "USD" },
+        "issuer": { "id": "hastra", "name": "Hastra", "kind": "protocol" }
+      }
+    },
+    "0xe661366764d23b3dc52385e63c712ba89af5bc10": {
+      "chainId": "43114",
+      "decimals": 6,
+      "name": "Hastra SMB",
+      "address": "0xe661366764d23b3dc52385e63c712ba89af5bc10",
+      "symbol": "SMB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102176678/thumb/smbtoken.png?1788499336",
+      "assetGroup": "Hastra SMB::SMB",
+      "currencyId": "Hastra SMB::SMB",
+      "props": {
+        "savings": { "underlying": "wYLDS", "base": "USD" },
+        "issuer": { "id": "hastra", "name": "Hastra", "kind": "protocol" }
+      }
+    },
+    "0x2e4e93eca2e16e4989b894e188b7f7fc0175703b": {
+      "chainId": "43114",
+      "decimals": 18,
+      "name": "Argentine Peso token",
+      "address": "0x2e4e93eca2e16e4989b894e188b7f7fc0175703b",
+      "symbol": "ARGT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180778/thumb/ARGt_logo_200x200.png?1798028469",
+      "assetGroup": "Argentine Peso token::ARGT",
+      "currencyId": "Argentine Peso token::ARGT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "ARS" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0xc4ed6aba5373d78e160f4df39e011f078be54df8": {
+      "chainId": "43114",
+      "decimals": 18,
+      "name": "Brazilian Real token",
+      "address": "0xc4ed6aba5373d78e160f4df39e011f078be54df8",
+      "symbol": "BRAT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180779/thumb/BRAt_logo_200x200.png?1798028558",
+      "assetGroup": "Brazilian Real token::BRAT",
+      "currencyId": "Brazilian Real token::BRAT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "REAL" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x1edf5e61b6a4fe19fef3a695328f61aaa07728ea": {
+      "chainId": "43114",
+      "decimals": 18,
+      "name": "Twin Finance Bolivian Boliviano",
+      "address": "0x1edf5e61b6a4fe19fef3a695328f61aaa07728ea",
+      "symbol": "BOLT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180813/thumb/BOLt_200x200.png?1798189281",
+      "assetGroup": "Twin Finance Bolivian Boliviano::BOLT",
+      "currencyId": "Twin Finance Bolivian Boliviano::BOLT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "BOB" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0xb96aa6babccd738d6644add4912fe5efbebf5a25": {
+      "chainId": "43114",
+      "decimals": 18,
+      "name": "Twin Finance Chilean Peso",
+      "address": "0xb96aa6babccd738d6644add4912fe5efbebf5a25",
+      "symbol": "CHLT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180814/thumb/CHLt_200x200.png?1798189304",
+      "assetGroup": "Twin Finance Chilean Peso::CHLT",
+      "currencyId": "Twin Finance Chilean Peso::CHLT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "CLP" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x899438713f62b04d6cd8e8709986f7256fb6e3d9": {
+      "chainId": "43114",
+      "decimals": 18,
+      "name": "Twin Finance Mexican Peso",
+      "address": "0x899438713f62b04d6cd8e8709986f7256fb6e3d9",
+      "symbol": "MEXT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180815/thumb/MEXt_200x200.png?1798189326",
+      "assetGroup": "Twin Finance Mexican Peso::MEXT",
+      "currencyId": "Twin Finance Mexican Peso::MEXT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "MXN" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0xa16d5db80a45157e0e451750b81ff0cc0b61d558": {
+      "chainId": "43114",
+      "decimals": 18,
+      "name": "Twin Finance Peruvian Sol",
+      "address": "0xa16d5db80a45157e0e451750b81ff0cc0b61d558",
+      "symbol": "PERT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180816/thumb/PERt_200x200.png?1798189380",
+      "assetGroup": "Twin Finance Peruvian Sol::PERT",
+      "currencyId": "Twin Finance Peruvian Sol::PERT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "PEN" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0xe8dbc4680235ccaeff48e4c0b0eaceebb89e5e17": {
+      "chainId": "43114",
+      "decimals": 18,
+      "name": "Twin Finance Colombian Peso",
+      "address": "0xe8dbc4680235ccaeff48e4c0b0eaceebb89e5e17",
+      "symbol": "COLT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180817/thumb/COLt_200x200.png?1798189430",
+      "assetGroup": "Twin Finance Colombian Peso::COLT",
+      "currencyId": "Twin Finance Colombian Peso::COLT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "COP" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "43114",
       "decimals": 18,
@@ -17258,33 +17513,6 @@
         "isNative": true,
         "wrapped": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7"
       }
-    },
-    "0x91f9f243bfc5fae734d862531f05fb7f171c17ed": {
-      "chainId": "43114",
-      "decimals": 6,
-      "name": "Sierra Managed DeFi Strategy Vault",
-      "address": "0x91f9f243bfc5fae734d862531f05fb7f171c17ed",
-      "symbol": "xSLP",
-      "assetGroup": "Sierra Managed DeFi Strategy Vault::xSLP",
-      "currencyId": "Sierra Managed DeFi Strategy Vault::xSLP"
-    },
-    "0xad4388a3499b68f3b3178a527f3c695f393c4dc6": {
-      "chainId": "43114",
-      "decimals": 6,
-      "name": "USDC PayFi Lending Vault",
-      "address": "0xad4388a3499b68f3b3178a527f3c695f393c4dc6",
-      "symbol": "XUPL",
-      "assetGroup": "USDC PayFi Lending Vault::XUPL",
-      "currencyId": "USDC PayFi Lending Vault::XUPL"
-    },
-    "0x1f04e890063176e7b64be8884fcd26095c4d13fd": {
-      "chainId": "43114",
-      "decimals": 6,
-      "name": "DFIS 90 Day Term Vault",
-      "address": "0x1f04e890063176e7b64be8884fcd26095c4d13fd",
-      "symbol": "XDFIS",
-      "assetGroup": "DFIS 90 Day Term Vault::XDFIS",
-      "currencyId": "DFIS 90 Day Term Vault::XDFIS"
     }
   },
   "mainTokens": [

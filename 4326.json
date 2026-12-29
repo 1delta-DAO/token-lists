@@ -39,28 +39,6 @@
         "issuer": { "id": "kelp", "name": "Kelp", "kind": "protocol" }
       }
     },
-    "0xecac9c5f704e954931349da37f60e39f515c11c1": {
-      "chainId": "4326",
-      "decimals": 8,
-      "name": "Lombard BTC",
-      "address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
-      "symbol": "LBTC",
-      "logoURI": "https://assets.coingecko.com/coins/images/39969/thumb/LBTC_Logo.png?1724959872",
-      "assetGroup": "LBTC",
-      "currencyId": "Lombard BTC::LBTC",
-      "props": {
-        "lst": { "type": "staking", "asset": "BTC", "provider": "lombard" },
-        "risk": { "score": 2, "source": "issuer_inherit" },
-        "ccip": {
-          "pool": "0xabb9629eae3fa0992d98b95217d49f7ddc4c4517",
-          "poolType": "burnMint",
-          "poolVersion": "2.1.0",
-          "home": "1",
-          "destinations": ["1", "56", "146", "8453", "43114", "747474"]
-        },
-        "issuer": { "id": "lombard", "name": "Lombard", "kind": "protocol" }
-      }
-    },
     "0x68fe7f83ba331e32d9fa3def98a5538176635339": {
       "chainId": "4326",
       "decimals": 18,
@@ -85,6 +63,28 @@
         },
         "savings": { "underlying": "avUSD", "base": "USD" },
         "issuer": { "id": "avant", "name": "Avant", "kind": "protocol" }
+      }
+    },
+    "0xecac9c5f704e954931349da37f60e39f515c11c1": {
+      "chainId": "4326",
+      "decimals": 8,
+      "name": "Lombard BTC",
+      "address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+      "symbol": "LBTC",
+      "logoURI": "https://assets.coingecko.com/coins/images/39969/thumb/LBTC_Logo.png?1724959872",
+      "assetGroup": "LBTC",
+      "currencyId": "Lombard BTC::LBTC",
+      "props": {
+        "risk": { "score": 2, "source": "issuer_inherit" },
+        "ccip": {
+          "pool": "0xabb9629eae3fa0992d98b95217d49f7ddc4c4517",
+          "poolType": "burnMint",
+          "poolVersion": "2.1.0",
+          "home": "1",
+          "destinations": ["1", "56", "146", "8453", "43114", "747474"]
+        },
+        "lst": { "type": "staking", "asset": "BTC", "provider": "lombard" },
+        "issuer": { "id": "lombard", "name": "Lombard", "kind": "protocol" }
       }
     },
     "0x4809010926aec940b550d34a46a52739f996d75d": {
@@ -205,7 +205,6 @@
                 "10": "0xf03b4d9ac1d5d1e7c4cef54c2a313b9fe051a0ad",
                 "14": "0x567287d2a9829215a37e3b88843d32f9221e7588",
                 "30": "0x1a594d5d5d1c426281c1064b07f23f57b2716b61",
-                "130": "0xc07be8994d035631c36fb4a89c918cefb2f03ec3",
                 "137": "0x6ba10300f0dc58b7a1e4c0e41f5dabb7d7829e13",
                 "143": "0x9151434b16b9763660705744891fa906f660ecc5",
                 "196": "0x94bcca6bdfd6a61817ab0e960bfede4984505554",

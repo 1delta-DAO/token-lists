@@ -406,6 +406,11 @@
           "ytAddress": "0x306fe41b42e3f2c502bb97103b7acc724a523b58",
           "syAddress": "0x9e9093a12b343c0f4d519ab093bef989b1936f73"
         },
+        "risk": {
+          "score": 2,
+          "category": "PRINCIPAL_TOKEN",
+          "source": "pendle_inherit"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
           { "id": "saturn", "name": "Saturn", "kind": "protocol", "hops": 1 }
@@ -513,6 +518,7 @@
           "issuer": "backed",
           "underlying": "CRCL"
         },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "backed", "name": "Backed", "kind": "institution" }
       }
     },
@@ -570,6 +576,7 @@
           "issuer": "backed",
           "underlying": "SPCX"
         },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "backed", "name": "Backed", "kind": "institution" }
       }
     },
@@ -589,6 +596,7 @@
           "issuer": "backed",
           "underlying": "TSLA"
         },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "backed", "name": "Backed", "kind": "institution" }
       }
     },
@@ -608,6 +616,7 @@
           "issuer": "backed",
           "underlying": "GOOGL"
         },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "backed", "name": "Backed", "kind": "institution" }
       }
     },
@@ -722,6 +731,7 @@
           "issuer": "backed",
           "underlying": "AAPL"
         },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "backed", "name": "Backed", "kind": "institution" }
       }
     },
@@ -14653,6 +14663,7 @@
           "issuer": "backed",
           "underlying": "QQQ"
         },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "backed", "name": "Backed", "kind": "institution" }
       }
     },
@@ -14975,6 +14986,27 @@
         "issuer": { "id": "saturn", "name": "Saturn", "kind": "protocol" }
       }
     },
+    "0xd00c314005678e1610945d3616f623d7e160726c": {
+      "chainId": "196",
+      "decimals": 18,
+      "name": "Re Protocol reUSD",
+      "address": "0xd00c314005678e1610945d3616f623d7e160726c",
+      "symbol": "reUSD",
+      "logoURI": "https://assets.coingecko.com/coins/images/66291/thumb/re_blue.png?1749110516",
+      "assetGroup": "Re Protocol reUSD::REUSD",
+      "currencyId": "Re Protocol reUSD::reUSD",
+      "props": {
+        "ccip": {
+          "pool": "0x64189b9bb623f16df64a73fd4d0cc36e8fc60f80",
+          "poolType": "burnMint",
+          "poolVersion": "2.0.0",
+          "home": "1",
+          "destinations": ["1"]
+        },
+        "stablecoin": { "base": "USD" },
+        "issuer": { "id": "re", "name": "Re", "kind": "protocol" }
+      }
+    },
     "0xd503b0581aa504e75b345bf4cb8c359d8d1a042f": {
       "chainId": "196",
       "decimals": 6,
@@ -15046,6 +15078,7 @@
           "home": "143",
           "destinations": ["1"]
         },
+        "stablecoin": { "base": "USD" },
         "issuer": { "id": "multipli", "name": "Multipli", "kind": "protocol" }
       }
     },
@@ -15594,7 +15627,6 @@
                 "10": "0xf03b4d9ac1d5d1e7c4cef54c2a313b9fe051a0ad",
                 "14": "0x567287d2a9829215a37e3b88843d32f9221e7588",
                 "30": "0x1a594d5d5d1c426281c1064b07f23f57b2716b61",
-                "130": "0xc07be8994d035631c36fb4a89c918cefb2f03ec3",
                 "137": "0x6ba10300f0dc58b7a1e4c0e41f5dabb7d7829e13",
                 "143": "0x9151434b16b9763660705744891fa906f660ecc5",
                 "988": "0xedaba024be4d87974d5ab11c6dd586963cccb027",
@@ -15926,11 +15958,7 @@
             }
           ]
         },
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "river", "name": "River", "kind": "protocol" }
       }
@@ -16061,6 +16089,7 @@
       "assetGroup": "Midas Fasanara Global Open::MGLO",
       "currencyId": "Midas Fasanara Global Open::MGLO",
       "props": {
+        "risk": { "score": 3, "category": "OTHER", "source": "issuer_inherit" },
         "issuer": { "id": "midas", "name": "Midas", "kind": "institution" }
       }
     },
@@ -16072,20 +16101,15 @@
       "symbol": "STRN",
       "logoURI": "https://assets.coingecko.com/coins/images/102180591/thumb/Frame_2147225000.png?1796787091",
       "assetGroup": "Saturn::STRN",
-      "currencyId": "Saturn::STRN"
-    },
-    "0x0000000000000000000000000000000000000000": {
-      "chainId": "196",
-      "decimals": 18,
-      "name": "X Layer Global Utility Token",
-      "address": "0x0000000000000000000000000000000000000000",
-      "symbol": "OKB",
-      "logoURI": "https://raw.githubusercontent.com/1delta-DAO/asset-icons/main/native/okb.webp",
-      "assetGroup": "OKB",
-      "currencyId": "X Layer Global Utility Token::OKB",
+      "currencyId": "Saturn::STRN",
       "props": {
-        "isNative": true,
-        "wrapped": "0xe538905cf8410324e03a5a23c1c177a474d59b2b"
+        "ccip": {
+          "pool": "0x6571244b209fc44dc1bd1094eba31183df6f55b5",
+          "poolType": "burnMint",
+          "poolVersion": "2.0.0",
+          "home": "1",
+          "destinations": ["1", "56", "143"]
+        }
       }
     },
     "0xf90e63079d97a0a1f479b2b168457f420caff6ba": {
@@ -16099,6 +16123,8 @@
       "currencyId": "Spark Savings USDC::spUSDC",
       "props": {
         "savings": { "underlying": "USDC", "base": "USD" },
+        "risk": { "score": 2, "source": "vault_inherit" },
+        "stablecoin": { "base": "USD" },
         "issuer": { "id": "spark", "name": "Spark", "kind": "protocol" }
       }
     },
@@ -16113,6 +16139,8 @@
       "currencyId": "Spark Savings USDT::spUSDT",
       "props": {
         "savings": { "underlying": "USDT0", "base": "USD" },
+        "risk": { "score": 2, "source": "vault_inherit" },
+        "stablecoin": { "base": "USD" },
         "issuer": { "id": "spark", "name": "Spark", "kind": "protocol" }
       }
     },
@@ -16126,6 +16154,7 @@
       "currencyId": "Spark Savings USDG::spUSDG",
       "props": {
         "savings": { "underlying": "USDG", "base": "USD" },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "spark", "name": "Spark", "kind": "protocol" }
       }
     },
@@ -16141,6 +16170,40 @@
       "props": {
         "savings": { "underlying": "USDai", "base": "USD" },
         "issuer": { "id": "usdai", "name": "USDai", "kind": "protocol" }
+      }
+    },
+    "0xaa88273b0bf2aefa6d93cde00296556ef5ff0888": {
+      "chainId": "196",
+      "decimals": 18,
+      "name": "GenLayer",
+      "address": "0xaa88273b0bf2aefa6d93cde00296556ef5ff0888",
+      "symbol": "GEN",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175632/large/photo_2026-11-20_11-59-18.jpg?1795764937",
+      "assetGroup": "GenLayer::GEN",
+      "currencyId": "GenLayer::GEN"
+    },
+    "0x088ab68216af3ba159c25254133c992810641e52": {
+      "chainId": "196",
+      "decimals": 8,
+      "name": "BTCvp",
+      "address": "0x088ab68216af3ba159c25254133c992810641e52",
+      "symbol": "BTCVP",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180445/thumb/BTCvp-logo.png?1795677833",
+      "assetGroup": "BTCvp::BTCVP",
+      "currencyId": "BTCvp::BTCVP"
+    },
+    "0x0000000000000000000000000000000000000000": {
+      "chainId": "196",
+      "decimals": 18,
+      "name": "X Layer Global Utility Token",
+      "address": "0x0000000000000000000000000000000000000000",
+      "symbol": "OKB",
+      "logoURI": "https://raw.githubusercontent.com/1delta-DAO/asset-icons/main/native/okb.webp",
+      "assetGroup": "OKB",
+      "currencyId": "X Layer Global Utility Token::OKB",
+      "props": {
+        "isNative": true,
+        "wrapped": "0xe538905cf8410324e03a5a23c1c177a474d59b2b"
       }
     }
   },

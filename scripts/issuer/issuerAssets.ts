@@ -803,6 +803,33 @@ export const ISSUER_CURATED: IssuerGroupMap = {
   'Universal USD::USDU': { id: 'universal-digital', name: 'Universal Digital', kind: 'institution' }, // feed 410
   'USDKG::USDKG': { id: 'virtual-asset-issuer', name: 'Virtual Asset Issuer (Kyrgyz MoF)', kind: 'institution' }, // feed 409; issuer OJSC Virtual Asset Issuer
   'uaht.io::UAHT': { id: 'uaht', name: 'UAHT', kind: 'institution' }, // feed 131
+  // Local-currency desks named by the issuer's own site or terms (read 2026-12-29); every
+  // deployment matches the CoinGecko contract record that links to that issuer.
+  'Aussie Dollar Token::AUDX': { id: 'audx', name: 'AUDX Token', kind: 'institution' }, // TAU Pty Ltd trading as AUDX Token (audxtoken.com)
+  'Compliant Naira::CNGN': { id: 'wrapped-cbdc', name: 'WrappedCBDC', kind: 'institution' }, // docs.cngn.co; Base 0xc930… is its retired contract (now 0x46c8…). NOT Mento's cNGN
+  'ZARP Stablecoin::ZARP': { id: 'inves-capital', name: 'Inves Capital', kind: 'institution' }, // zarpstablecoin.com/paia-manual: Inves, not ZARP Stablecoin (Pty), issues and redeems
+  'ZAR Universal::ZARU': { id: 'blocktower-south-africa', name: 'BlockTower South Africa', kind: 'institution' }, // white paper 3.01; NOT the US BlockTower Capital
+  'Rupiah Token::IDRT': { id: 'rupiah-token', name: 'Rupiah Token Indonesia', kind: 'institution' }, // PT Rupiah Token Indonesia (rupiahtoken.com)
+  'Blox MYRC::MYRC': { id: 'blox', name: 'Blox', kind: 'institution' }, // blox.my/myrc lists the addresses
+  'Crown BRLV::BRLV': { id: 'crown', name: 'Crown', kind: 'institution' }, // docs.crown-brlv.com/whitepaper lists both addresses
+  'Anchorpoint HKD At Par::HKDAP': { id: 'anchorpoint', name: 'Anchorpoint', kind: 'institution' }, // HKMA licence FRS01; address on anchorpoint.hk/FAQs
+  'Solomon USDv::USDv::solana': { id: 'solomon', name: 'Solomon', kind: 'protocol' }, // Solomon Labs (solomonlabs.org)
+  // Twin Finance S.A.S. (Uruguay) issues all seven (twin.finance/stablecoins). Polygon keeps the
+  // on-chain `…t` casing, hence the twins.
+  'Argentine Peso token::ARGT': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Argentine Peso token::ARGt': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Brazilian Real token::BRAT': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Brazilian Real token::BRAt': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Bolivian Boliviano::BOLT': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Bolivian Boliviano::BOLt': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Chilean Peso::CHLT': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Chilean Peso::CHLt': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Colombian Peso::COLT': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Colombian Peso::COLt': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Mexican Peso::MEXT': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Mexican Peso::MEXt': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Peruvian Sol::PERT': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
+  'Twin Finance Peruvian Sol::PERt': { id: 'twin-finance', name: 'Twin Finance', kind: 'institution' },
   'DigitalDollar::DUSD': { id: 'fluid-ch', name: 'Fluid (fluid.ch)', kind: 'institution' }, // feed 70 — NOT Instadapp's Fluid
   'FinChain Dollar::FUSD': { id: 'finchain', name: 'FinChain', kind: 'institution' }, // feed 390; Fosun Wealth's FinChain
   'YLDS::YLDS': { id: 'figure', name: 'Figure', kind: 'institution' }, // feed 272 "issued by Figure Certificate Company"

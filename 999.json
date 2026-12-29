@@ -19670,7 +19670,6 @@
                 "10": "0xf03b4d9ac1d5d1e7c4cef54c2a313b9fe051a0ad",
                 "14": "0x567287d2a9829215a37e3b88843d32f9221e7588",
                 "30": "0x1a594d5d5d1c426281c1064b07f23f57b2716b61",
-                "130": "0xc07be8994d035631c36fb4a89c918cefb2f03ec3",
                 "137": "0x6ba10300f0dc58b7a1e4c0e41f5dabb7d7829e13",
                 "143": "0x9151434b16b9763660705744891fa906f660ecc5",
                 "196": "0x94bcca6bdfd6a61817ab0e960bfede4984505554",
@@ -20443,7 +20442,7 @@
       "logoURI": "https://raw.githubusercontent.com/balancer/tokenlists/main/src/assets/images/tokens/0x0571362ba5ea9784a97605f57483f865a37dbeaa.png",
       "assetGroup": "Gauntlet uETH Vault::gtuETH",
       "currencyId": "Gauntlet uETH Vault::gtuETH",
-      "props": { "risk": { "score": 4, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
     },
     "0x0fe958d31c0aa613a0b08901fb26a7761c5b14f4": {
       "chainId": "999",
@@ -20464,7 +20463,7 @@
       "logoURI": "https://raw.githubusercontent.com/balancer/tokenlists/main/src/assets/images/tokens/0x2900abd73631b2f60747e687095537b673c06a76.png",
       "assetGroup": "Felix HYPE::feHYPE",
       "currencyId": "Felix HYPE::feHYPE",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x34b2b0de7d288e79bbcfcee6c2a222dae25ff88d": {
       "chainId": "999",
@@ -20502,7 +20501,7 @@
       "logoURI": "https://raw.githubusercontent.com/balancer/tokenlists/main/src/assets/images/tokens/0x53a333e51e96fe288bc9add7cdc4b1ead2cd2ffa.png",
       "assetGroup": "Gauntlet USDT0 Vault::gtUSDT0",
       "currencyId": "Gauntlet USDT0 Vault::gtUSDT0",
-      "props": { "risk": { "score": 1, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x599d155d5c97335c026f9ff7d8ef26753a609272": {
       "chainId": "999",
@@ -23983,7 +23982,16 @@
       "symbol": "AUDX",
       "logoURI": "https://assets.coingecko.com/coins/images/71222/thumb/AUDX_Logo.png?1766480331",
       "assetGroup": "Aussie Dollar Token::AUDX",
-      "currencyId": "Aussie Dollar Token::AUDX"
+      "currencyId": "Aussie Dollar Token::AUDX",
+      "props": {
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "AUD" },
+        "issuer": { "id": "audx", "name": "AUDX Token", "kind": "institution" }
+      }
     },
     "0x067b0c72aa4c6bd3bfefff443c536dcd6a25a9c8": {
       "chainId": "999",
@@ -24884,6 +24892,44 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102180373/thumb/EQANT.png?1795263244",
       "assetGroup": "Anthropic (EQX Tokenized Stock)::EQANT",
       "currencyId": "Anthropic (EQX Tokenized Stock)::EQANT"
+    },
+    "0x7d73496d792fa2c8144788e88217fa4e9a7e18ea": {
+      "chainId": "999",
+      "decimals": 18,
+      "name": "Canton",
+      "address": "0x7d73496d792fa2c8144788e88217fa4e9a7e18ea",
+      "symbol": "CC",
+      "logoURI": "https://assets.coingecko.com/coins/images/70468/thumb/Canton-Ticker_%281%29.png?1762826299",
+      "assetGroup": "Canton::CC",
+      "currencyId": "Canton::CC",
+      "props": {
+        "oft": {
+          "eid": 30367,
+          "routes": [
+            {
+              "contract": "0x15ef73ddd62dc6a82c5f556af441911725a5bfb0",
+              "kind": "adapter",
+              "sharedDecimals": 6,
+              "oapp": "Canton Coin OApp",
+              "approvalRequired": false,
+              "peers": {
+                "56": "0x15ef73ddd62dc6a82c5f556af441911725a5bfb0",
+                "solana": "8HJxcRre8PuwCfrcBwzLeah73PPBRFnntJ2TQsUBXxrY"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "0x5bbf7f38d743def47ce113b82103c5783c4a6141": {
+      "chainId": "999",
+      "decimals": 18,
+      "name": "DIAM",
+      "address": "0x5bbf7f38d743def47ce113b82103c5783c4a6141",
+      "symbol": "DIAM",
+      "logoURI": "https://assets.coingecko.com/coins/images/54369/thumb/diam.jpg?1739416154",
+      "assetGroup": "DIAM::DIAM",
+      "currencyId": "DIAM::DIAM"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "999",

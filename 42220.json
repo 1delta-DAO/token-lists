@@ -185,6 +185,17 @@
           "eid": 30125,
           "routes": [
             {
+              "contract": "0x811ed79db9d34e83bdb73df6c3e07961cfb0d5c0",
+              "kind": "adapter",
+              "sharedDecimals": 6,
+              "oapp": "tenet",
+              "approvalRequired": true,
+              "peers": {
+                "1": "0x811ed79db9d34e83bdb73df6c3e07961cfb0d5c0",
+                "42161": "0x238a52455a1ef6c987cac94b28b4081afe50ba06"
+              }
+            },
+            {
               "contract": "0xf10e161027410128e63e75d0200fb6d34b2db243",
               "kind": "adapter",
               "sharedDecimals": 6,
@@ -387,7 +398,7 @@
       "assetGroup": "CEUR",
       "currencyId": "Celo Euro::CEUR",
       "props": {
-        "risk": { "score": 2, "category": "STABLECOIN", "source": "stablecoin" }
+        "risk": { "score": 3, "category": "STABLECOIN", "source": "stablecoin" }
       }
     },
     "0x00be915b9dcf56a3cbe739d9b9c202ca692409ec": {
@@ -1247,7 +1258,9 @@
       "logoURI": "https://storage.googleapis.com/zapper-fi-assets/tokens/celo/0xccf663b1ff11028f0b19058d0f7b674004a40746.png",
       "assetGroup": "Celo British Pound::cGBP",
       "currencyId": "Celo British Pound::cGBP",
-      "props": { "risk": { "score": 4, "source": "default" } }
+      "props": {
+        "risk": { "score": 2, "category": "STABLECOIN", "source": "stablecoin" }
+      }
     },
     "0x4c35853a3b4e647fd266f4de678dcc8fec410bf6": {
       "chainId": "42220",
@@ -1657,7 +1670,20 @@
       "symbol": "CNGN",
       "logoURI": "https://assets.coingecko.com/coins/images/69200/thumb/cNGN_Logo_Icon_Purple.png?1757836603",
       "assetGroup": "Compliant Naira::CNGN",
-      "currencyId": "Compliant Naira::CNGN"
+      "currencyId": "Compliant Naira::CNGN",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "NGN" },
+        "issuer": {
+          "id": "wrapped-cbdc",
+          "name": "WrappedCBDC",
+          "kind": "institution"
+        }
+      }
     },
     "0xd7493e84a060292cdca6b67619402f7702336bf4": {
       "chainId": "42220",

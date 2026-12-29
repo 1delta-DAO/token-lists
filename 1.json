@@ -292,6 +292,11 @@
           "ptAddress": "0xc7907455f4504e36e810d004477dcf5ae842c5d5",
           "ytAddress": "0x4376c33fcb44298400e4d13775c992086f838ce3"
         },
+        "risk": {
+          "score": 4,
+          "category": "STABLECOIN",
+          "source": "pendle_inherit"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
           {
@@ -2832,9 +2837,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
@@ -7676,9 +7681,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
@@ -8580,6 +8585,30 @@
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
+    "0x3153298139745e8effbb7e431cf39d9b5d7ebf20": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "YT sAID (AID) Ethereum",
+      "address": "0x3153298139745e8effbb7e431cf39d9b5d7ebf20",
+      "symbol": "YT-sAID-8JUL2027",
+      "logoURI": "https://storage.googleapis.com/prod-pendle-bucket-a/images/uploads/840c1542-5246-4522-a869-ef2e04b35607.svg",
+      "assetGroup": "YT sAID (AID) Ethereum::YT-sAID-8JUL2027",
+      "currencyId": "YT sAID (AID) Ethereum::YT-sAID-8JUL2027",
+      "props": {
+        "pendle": {
+          "tokenType": "YT",
+          "marketAddress": "0x56613f1e0ab228e864da15ed0013b797fef36db9",
+          "expiry": 1815004800,
+          "underlyingAsset": "0xb3b3c527ba57cd61648e2ec2f5e006a0b390a9f8",
+          "ptAddress": "0xb3438776859ec42f77c325a832b1a8b5b760414c",
+          "syAddress": "0x39fb0bb5d696ec6da2d827649cf3a3f00299d2dd"
+        },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "gaib", "name": "GAIB", "kind": "protocol", "hops": 1 }
+        ]
+      }
+    },
     "0x317ff2dea0e76461fa56eae1c9eaee081ea39b4a": {
       "chainId": "1",
       "decimals": 8,
@@ -9025,9 +9054,9 @@
           "expired": true
         },
         "risk": {
-          "score": 3,
+          "score": 4,
           "category": "PRINCIPAL_TOKEN",
-          "source": "pendle_inherit"
+          "source": "default"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -9225,9 +9254,9 @@
           "expired": true
         },
         "risk": {
-          "score": 3,
+          "score": 4,
           "category": "PRINCIPAL_TOKEN",
-          "source": "pendle_inherit"
+          "source": "default"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -11237,7 +11266,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xf689555121e529ff0463e191f9bd9d1e496164a7",
           "ytAddress": "0xc7aa07578e1f7b3e2c567f8fece72ee1fd218437",
-          "syAddress": "0x77d2bc95ab51b75960ec3a01e112460ea7bafb20"
+          "syAddress": "0x77d2bc95ab51b75960ec3a01e112460ea7bafb20",
+          "expired": true
         },
         "risk": {
           "score": 5,
@@ -11561,7 +11591,16 @@
           "ptAddress": "0xc7907455f4504e36e810d004477dcf5ae842c5d5",
           "syAddress": "0x0251f856ce1b6dfffd2bf2aa857d1abc0da492d7"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "forest-road",
+            "name": "Forest Road",
+            "kind": "protocol",
+            "hops": 1
+          }
+        ]
       }
     },
     "0x43a437cf73187303ec024b61ddf98d27448b9722": {
@@ -12022,7 +12061,7 @@
           "ptAddress": "0xfae86383d512722a50192d9e6b414dc3f067519c",
           "ytAddress": "0x30a199e71f1b9b546e9fac63ab2512c05e661161"
         },
-        "risk": { "score": 4, "source": "default" },
+        "risk": { "score": 2, "source": "pendle_inherit" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
           { "id": "midas", "name": "Midas", "kind": "institution", "hops": 1 }
@@ -13763,7 +13802,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xd2af830e8cbdfed6cc11bab697bb25496ed6fa62",
           "ptAddress": "0xeccde3a92f8ad4884a2613d9ef1556103c26728f",
-          "syAddress": "0xe22deabf5b174437092ae9ac79761b03ef178ca8"
+          "syAddress": "0xe22deabf5b174437092ae9ac79761b03ef178ca8",
+          "expired": true
         },
         "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
@@ -15243,7 +15283,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xc8cf6d7991f15525488b2a83df53468d682ba4b0",
           "ytAddress": "0xd94d3b841ea48a0e0b3cfc75296686d19af3cf8a",
-          "syAddress": "0xa780d7f775b4eff6846a8c28981f086bc6a7d637"
+          "syAddress": "0xa780d7f775b4eff6846a8c28981f086bc6a7d637",
+          "expired": true
         },
         "risk": {
           "score": 2,
@@ -15369,7 +15410,7 @@
           "ptAddress": "0x6e96041a7f6a3a974a90016f277fb7457a64ef9b",
           "ytAddress": "0x31a7308a2308cc2bca8e1e701c53a8d8d0b55254"
         },
-        "risk": { "score": 2, "source": "pendle_inherit" },
+        "risk": { "score": 3, "source": "pendle_inherit" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -15696,7 +15737,7 @@
           "expired": true
         },
         "risk": {
-          "score": 3,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
           "source": "pendle_inherit"
         },
@@ -16064,7 +16105,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0x056b269eb1f75477a8666ae8c7fe01b64dd55ecc",
           "ptAddress": "0x7f47c3e6b2c00fc4eb4d5ae50d0ab0ab6888eb4d",
-          "syAddress": "0xea3bc608f32847b97965c5e1648bdfcd4c2c40d0"
+          "syAddress": "0xea3bc608f32847b97965c5e1648bdfcd4c2c40d0",
+          "expired": true
         },
         "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
@@ -17046,9 +17088,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
@@ -18028,7 +18070,16 @@
           "ptAddress": "0x70acacd1f1ff668489eefa750af78cae475ae308",
           "syAddress": "0xf4889a3c86133bc3e009175db411ae6ed756bdeb"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "forest-road",
+            "name": "Forest Road",
+            "kind": "protocol",
+            "hops": 1
+          }
+        ]
       }
     },
     "0x6a0efc272e8dd4fc5affea17376dcf107cbcbc0f": {
@@ -18157,9 +18208,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 5,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -18406,7 +18457,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xf689555121e529ff0463e191f9bd9d1e496164a7",
           "ptAddress": "0xae684a4817fcace6df8611d6abcdd5341095c712",
-          "syAddress": "0xe78392ecb40939c1c29d9d47429913dd88b5daed"
+          "syAddress": "0xe78392ecb40939c1c29d9d47429913dd88b5daed",
+          "expired": true
         },
         "risk": {
           "score": 5,
@@ -18761,7 +18813,7 @@
           "expired": true
         },
         "risk": {
-          "score": 2,
+          "score": 3,
           "category": "PRINCIPAL_TOKEN",
           "source": "pendle_inherit"
         },
@@ -19082,7 +19134,20 @@
           "ytAddress": "0x69cce6778902803950d206c8c8e47d0676c8cd83",
           "syAddress": "0xf4889a3c86133bc3e009175db411ae6ed756bdeb"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "risk": {
+          "score": 4,
+          "category": "PRINCIPAL_TOKEN",
+          "source": "pendle_inherit"
+        },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "forest-road",
+            "name": "Forest Road",
+            "kind": "protocol",
+            "hops": 1
+          }
+        ]
       }
     },
     "0x70af3e726836ca37093912dcd421b09f113f7332": {
@@ -19362,9 +19427,9 @@
           "expired": true
         },
         "risk": {
-          "score": 3,
+          "score": 4,
           "category": "PRINCIPAL_TOKEN",
-          "source": "pendle_inherit"
+          "source": "default"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
@@ -20234,7 +20299,7 @@
           "ptAddress": "0x2c543181871718c05bb191b8ce8f2a6538d72762",
           "ytAddress": "0xd5e057c3dfeaeab75bb48781c302cdd0934e0052"
         },
-        "risk": { "score": 4, "source": "default" },
+        "risk": { "score": 2, "source": "pendle_inherit" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -21168,7 +21233,8 @@
           "expiry": 1798070400,
           "underlyingAsset": "0x8be3460a480c80728a8c4d7a5d5303c85ba7b3b9",
           "ptAddress": "0xea1f4119e39f28e21948152439634805a6431f88",
-          "syAddress": "0xa36ecca8b7624d224f01cd6649c8afad3da12c3d"
+          "syAddress": "0xa36ecca8b7624d224f01cd6649c8afad3da12c3d",
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -21216,7 +21282,11 @@
           "ptAddress": "0x6b44fc15953fb65be99b1d32e25cfaa9362c8173",
           "ytAddress": "0x82cc3da7d315c47557147f44984c3e805c34789c"
         },
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "pendle_inherit"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
           { "id": "lybra", "name": "Lybra", "kind": "protocol", "hops": 1 }
@@ -21397,7 +21467,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0x056b269eb1f75477a8666ae8c7fe01b64dd55ecc",
           "ytAddress": "0x5cffcc9ddef0fdcf395e2ea24ca5ed5a12032706",
-          "syAddress": "0xea3bc608f32847b97965c5e1648bdfcd4c2c40d0"
+          "syAddress": "0xea3bc608f32847b97965c5e1648bdfcd4c2c40d0",
+          "expired": true
         },
         "risk": {
           "score": 3,
@@ -21739,7 +21810,11 @@
           "syAddress": "0x7e16e4253ce4a1c96422a9567b23b4b5ebc207f1",
           "expired": true
         },
-        "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "YIELD_TOKEN",
+          "source": "pendle_inherit"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
           { "id": "lybra", "name": "Lybra", "kind": "protocol", "hops": 1 }
@@ -23662,9 +23737,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -25477,9 +25552,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
@@ -27078,9 +27153,9 @@
           "expired": true
         },
         "risk": {
-          "score": 3,
+          "score": 4,
           "category": "PRINCIPAL_TOKEN",
-          "source": "pendle_inherit"
+          "source": "default"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
@@ -27645,28 +27720,13 @@
       "assetGroup": "sBOLD Ethereum::SY-sBOLD",
       "currencyId": "sBOLD Ethereum::SY-sBOLD",
       "props": {
-        "pendle": {
-          "tokenType": "SY",
-          "marketAddress": "0x926fac5b12544c2e7bfa8ce3dd83a4c8ed988da8",
-          "expiry": 1782345600,
-          "underlyingAsset": "0x50bd66d59911f5e086ec87ae43c811e0d059dd11",
-          "ptAddress": "0xd7baa983d2a44409b4b8f23fc1152368bc5f10ad",
-          "ytAddress": "0xdb36f6a79e74777726e244f433ed53cb7d4da2f3"
-        },
+        "pendle": { "tokenType": "SY" },
         "risk": {
           "score": 3,
           "category": "YIELD_STABLE",
           "source": "pendle_inherit"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
-        "issuerExposures": [
-          {
-            "id": "k3-capital",
-            "name": "K3 Capital",
-            "kind": "protocol",
-            "hops": 1
-          }
-        ]
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
     "0xa7606952845269dc7377cba3c7c7bda133dd97f7": {
@@ -29013,7 +29073,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xf689555121e529ff0463e191f9bd9d1e496164a7",
           "ytAddress": "0x6cc155877ed0245606b4869a02a461317beef15c",
-          "syAddress": "0xe78392ecb40939c1c29d9d47429913dd88b5daed"
+          "syAddress": "0xe78392ecb40939c1c29d9d47429913dd88b5daed",
+          "expired": true
         },
         "risk": {
           "score": 5,
@@ -29758,6 +29819,30 @@
         ]
       }
     },
+    "0xb3438776859ec42f77c325a832b1a8b5b760414c": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "PT sAID (AID) Ethereum",
+      "address": "0xb3438776859ec42f77c325a832b1a8b5b760414c",
+      "symbol": "PT-sAID-8JUL2027",
+      "logoURI": "https://storage.googleapis.com/prod-pendle-bucket-a/images/uploads/906fb801-896e-46ab-873e-8f6ad27b67d1.svg",
+      "assetGroup": "PT sAID (AID) Ethereum::PT-sAID-8JUL2027",
+      "currencyId": "PT sAID (AID) Ethereum::PT-sAID-8JUL2027",
+      "props": {
+        "pendle": {
+          "tokenType": "PT",
+          "marketAddress": "0x56613f1e0ab228e864da15ed0013b797fef36db9",
+          "expiry": 1815004800,
+          "underlyingAsset": "0xb3b3c527ba57cd61648e2ec2f5e006a0b390a9f8",
+          "ytAddress": "0x3153298139745e8effbb7e431cf39d9b5d7ebf20",
+          "syAddress": "0x39fb0bb5d696ec6da2d827649cf3a3f00299d2dd"
+        },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          { "id": "gaib", "name": "GAIB", "kind": "protocol", "hops": 1 }
+        ]
+      }
+    },
     "0xb34c5b00c62dc45bfc63d640bf4e80fcf2ececeb": {
       "chainId": "1",
       "decimals": 6,
@@ -30124,9 +30209,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
@@ -30504,7 +30589,7 @@
           "ptAddress": "0xa3ca92a69c6809607837bc3bd6b13e4c1e1e8ae9",
           "ytAddress": "0x4e99312e0beba4d73d8e8e9368fd24f4670624d9"
         },
-        "risk": { "score": 3, "source": "pendle_inherit" },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
@@ -33033,7 +33118,20 @@
           "ytAddress": "0x4376c33fcb44298400e4d13775c992086f838ce3",
           "syAddress": "0x0251f856ce1b6dfffd2bf2aa857d1abc0da492d7"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
+        "risk": {
+          "score": 4,
+          "category": "PRINCIPAL_TOKEN",
+          "source": "pendle_inherit"
+        },
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
+        "issuerExposures": [
+          {
+            "id": "forest-road",
+            "name": "Forest Road",
+            "kind": "protocol",
+            "hops": 1
+          }
+        ]
       }
     },
     "0xc7aa07578e1f7b3e2c567f8fece72ee1fd218437": {
@@ -33052,7 +33150,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xf689555121e529ff0463e191f9bd9d1e496164a7",
           "ptAddress": "0x41f45d21502bde8211e94d94ef2eeebcfc48a6ac",
-          "syAddress": "0x77d2bc95ab51b75960ec3a01e112460ea7bafb20"
+          "syAddress": "0x77d2bc95ab51b75960ec3a01e112460ea7bafb20",
+          "expired": true
         },
         "risk": {
           "score": 5,
@@ -33271,7 +33370,7 @@
           "ptAddress": "0x33e9a43b411000dd49c5ba66463f7dffaefa3fa6",
           "ytAddress": "0xa815a7cfa337d81e5d86286df9431488ec230abf"
         },
-        "risk": { "score": 3, "source": "pendle_inherit" },
+        "risk": { "score": 4, "source": "default" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
           { "id": "yearn", "name": "Yearn", "kind": "protocol", "hops": 1 }
@@ -34135,15 +34234,7 @@
           "category": "YIELD_STABLE",
           "source": "pendle_inherit"
         },
-        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
-        "issuerExposures": [
-          {
-            "id": "k3-capital",
-            "name": "K3 Capital",
-            "kind": "protocol",
-            "hops": 1
-          }
-        ]
+        "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" }
       }
     },
     "0xce2308d36c59c5c18f161e65cbee716da619af32": {
@@ -35854,9 +35945,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -35927,7 +36018,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xc8cf6d7991f15525488b2a83df53468d682ba4b0",
           "ptAddress": "0x5987440ec8fa7f8976fe5d324e052a3140c9f333",
-          "syAddress": "0xa780d7f775b4eff6846a8c28981f086bc6a7d637"
+          "syAddress": "0xa780d7f775b4eff6846a8c28981f086bc6a7d637",
+          "expired": true
         },
         "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
@@ -37952,9 +38044,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -38685,7 +38777,8 @@
           "expiry": 1798070400,
           "underlyingAsset": "0x8be3460a480c80728a8c4d7a5d5303c85ba7b3b9",
           "ytAddress": "0x7d07f197bf20ede1fdf397772d7549761711efa5",
-          "syAddress": "0xa36ecca8b7624d224f01cd6649c8afad3da12c3d"
+          "syAddress": "0xa36ecca8b7624d224f01cd6649c8afad3da12c3d",
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -39251,7 +39344,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xd2af830e8cbdfed6cc11bab697bb25496ed6fa62",
           "ytAddress": "0x4f93641804ddd289ce8917533169a767ce17cd9a",
-          "syAddress": "0xe22deabf5b174437092ae9ac79761b03ef178ca8"
+          "syAddress": "0xe22deabf5b174437092ae9ac79761b03ef178ca8",
+          "expired": true
         },
         "risk": {
           "score": 2,
@@ -40721,6 +40815,11 @@
           "ptAddress": "0x70acacd1f1ff668489eefa750af78cae475ae308",
           "ytAddress": "0x69cce6778902803950d206c8c8e47d0676c8cd83"
         },
+        "risk": {
+          "score": 4,
+          "category": "YIELD_STABLE",
+          "source": "pendle_inherit"
+        },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
           {
@@ -41785,9 +41884,9 @@
           "expired": true
         },
         "risk": {
-          "score": 4,
+          "score": 2,
           "category": "PRINCIPAL_TOKEN",
-          "source": "default"
+          "source": "pendle_inherit"
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -42839,6 +42938,71 @@
         ]
       }
     },
+    "0x5a265405e91bc505768778d66642b9b0e6c4dbd8": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Yield Token: sw-sEARN(EARN) 2027/03/18 Ethereum",
+      "address": "0x5a265405e91bc505768778d66642b9b0e6c4dbd8",
+      "symbol": "YT-sw-sEARN(EARN)-2027/03/18",
+      "logoURI": "https://tokens.spectra.finance/images/tokens/1/0x106e54f413180953c5d251bcc3d82122b9c63daf.svg",
+      "assetGroup": "Yield Token: sw-sEARN(EARN) 2027/03/18 Ethereum::YT-sw-sEARN(EARN)-2027/03/18",
+      "currencyId": "Yield Token: sw-sEARN(EARN) 2027/03/18 Ethereum::YT-sw-sEARN(EARN)-2027/03/18",
+      "props": {
+        "spectra": {
+          "tokenType": "YT",
+          "poolAddress": "0xa5d9713c892b387da7f0931ee6f3cb45018274e8",
+          "ptAddress": "0xacbf22e7a7672abbdae56dd3fc767646b28e1457",
+          "ytAddress": "0x5a265405e91bc505768778d66642b9b0e6c4dbd8",
+          "ibtAddress": "0xd0489586ea1f07767664e100f207e95ab9c8afa8",
+          "baseIbtAddress": "0x106e54f413180953c5d251bcc3d82122b9c63daf",
+          "underlyingAsset": "0x106e54f413180953c5d251bcc3d82122b9c63daf",
+          "maturity": 1805328012
+        },
+        "issuer": { "id": "spectra", "name": "Spectra", "kind": "protocol" }
+      }
+    },
+    "0xacbf22e7a7672abbdae56dd3fc767646b28e1457": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Principal Token: sw-sEARN(EARN) 2027/03/18 Ethereum",
+      "address": "0xacbf22e7a7672abbdae56dd3fc767646b28e1457",
+      "symbol": "PT-sw-sEARN(EARN)-2027/03/18",
+      "logoURI": "https://tokens.spectra.finance/images/tokens/1/0x106e54f413180953c5d251bcc3d82122b9c63daf.svg",
+      "assetGroup": "Principal Token: sw-sEARN(EARN) 2027/03/18 Ethereum::PT-sw-sEARN(EARN)-2027/03/18",
+      "currencyId": "Principal Token: sw-sEARN(EARN) 2027/03/18 Ethereum::PT-sw-sEARN(EARN)-2027/03/18",
+      "props": {
+        "spectra": {
+          "tokenType": "PT",
+          "poolAddress": "0xa5d9713c892b387da7f0931ee6f3cb45018274e8",
+          "ptAddress": "0xacbf22e7a7672abbdae56dd3fc767646b28e1457",
+          "ytAddress": "0x5a265405e91bc505768778d66642b9b0e6c4dbd8",
+          "ibtAddress": "0xd0489586ea1f07767664e100f207e95ab9c8afa8",
+          "baseIbtAddress": "0x106e54f413180953c5d251bcc3d82122b9c63daf",
+          "underlyingAsset": "0x106e54f413180953c5d251bcc3d82122b9c63daf",
+          "maturity": 1805328012
+        },
+        "issuer": { "id": "spectra", "name": "Spectra", "kind": "protocol" }
+      }
+    },
+    "0xd0489586ea1f07767664e100f207e95ab9c8afa8": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Spectra ERC4626 Wrapper: ETH Strategy Staked EARN Ethereum",
+      "address": "0xd0489586ea1f07767664e100f207e95ab9c8afa8",
+      "symbol": "sw-sEARN",
+      "logoURI": "https://tokens.spectra.finance/images/tokens/1/0x106e54f413180953c5d251bcc3d82122b9c63daf.svg",
+      "assetGroup": "Spectra ERC4626 Wrapper: ETH Strategy Staked EARN Ethereum::sw-sEARN",
+      "currencyId": "Spectra ERC4626 Wrapper: ETH Strategy Staked EARN Ethereum::sw-sEARN",
+      "props": {
+        "spectra": {
+          "tokenType": "IBT",
+          "ibtAddress": "0xd0489586ea1f07767664e100f207e95ab9c8afa8",
+          "baseIbtAddress": "0x106e54f413180953c5d251bcc3d82122b9c63daf",
+          "underlyingAsset": "0x106e54f413180953c5d251bcc3d82122b9c63daf"
+        },
+        "issuer": { "id": "spectra", "name": "Spectra", "kind": "protocol" }
+      }
+    },
     "0x45804880de22913dafe09f4980848ece6ecbaf78": {
       "chainId": "1",
       "decimals": 18,
@@ -42980,6 +43144,7 @@
           "subType": "money-market",
           "issuer": "securitize"
         },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "issuer": {
           "id": "securitize",
           "name": "Securitize",
@@ -43147,7 +43312,7 @@
       "currencyId": "Ondo U.S. Dollar Yield::USDY",
       "props": {
         "rwa": { "type": "fund", "subType": "treasury", "issuer": "ondo" },
-        "risk": { "score": 4, "source": "default" },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "oft": {
           "eid": 30101,
           "routes": [
@@ -43460,6 +43625,7 @@
           "subType": "money-market",
           "issuer": "securitize"
         },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "issuer": {
           "id": "securitize",
           "name": "Securitize",
@@ -73994,7 +74160,7 @@
       "currencyId": "Midas Hyperithm::mHYPER",
       "props": {
         "rwa": { "type": "fund", "issuer": "midas", "denomination": "USD" },
-        "risk": { "score": 4, "source": "default" },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "oft": {
           "eid": 30101,
           "routes": [
@@ -75020,10 +75186,7 @@
               "sharedDecimals": 6,
               "oapp": "frax-finance",
               "approvalRequired": true,
-              "peers": {
-                "8453": "0xf010a7c8877043681d59ad125ebf575633505942",
-                "solana": "AzaSy9yr44e4bnWNdrNkxmye1kEYmbbgGfY8a3ZqzuMf"
-              }
+              "peers": { "8453": "0xf010a7c8877043681d59ad125ebf575633505942" }
             }
           ]
         },
@@ -78920,7 +79083,7 @@
       "currencyId": "Binance USD::BUSD",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -81381,10 +81544,7 @@
               "sharedDecimals": 6,
               "oapp": "frax-finance",
               "approvalRequired": true,
-              "peers": {
-                "8453": "0x909dbde1ebe906af95660033e478d59efe831fed",
-                "solana": "7pw5h3gc4LQCGPdq9qsqCdBDt6vtyk5CWjL9spsjp7Sa"
-              }
+              "peers": { "8453": "0x909dbde1ebe906af95660033e478d59efe831fed" }
             },
             {
               "contract": "0xe41228a455700caf09e551805a8ab37caa39d08c",
@@ -81576,10 +81736,7 @@
               "sharedDecimals": 6,
               "oapp": "frax-finance",
               "approvalRequired": true,
-              "peers": {
-                "8453": "0x23432452b720c80553458496d4d9d7c5003280d0",
-                "solana": "5KYEyuA1cAdnZFj4i6zUjTEre4s7snacyXbkTmNqLjJs"
-              }
+              "peers": { "8453": "0x23432452b720c80553458496d4d9d7c5003280d0" }
             }
           ]
         },
@@ -88545,7 +88702,7 @@
           "poolType": "lockRelease",
           "poolVersion": "2.0.0",
           "home": "1",
-          "destinations": ["10", "146", "8453", "60808", "200901"]
+          "destinations": ["10", "146", "1672", "8453", "60808", "200901"]
         },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "tether", "name": "Tether", "kind": "institution" }
@@ -90960,6 +91117,14 @@
               "peers": { "80094": "0x0b835f07a2a54c0e80c1f585e5b6dd732816da3f" }
             },
             {
+              "contract": "0x6f855c82b38b2b79f8c69708fde6dfaf9e363281",
+              "kind": "adapter",
+              "sharedDecimals": 8,
+              "oapp": "function",
+              "approvalRequired": true,
+              "peers": {}
+            },
+            {
               "contract": "0xf6a4c0cfd578ca944bc030b9c9645674df6da406",
               "kind": "adapter",
               "sharedDecimals": 8,
@@ -91157,6 +91322,7 @@
                 "4326": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
                 "4663": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
                 "5000": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+                "5042": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
                 "8453": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
                 "9745": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
                 "42161": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
@@ -92672,7 +92838,11 @@
       "assetGroup": "BiLira::TRYB",
       "currencyId": "BiLira::TRYB",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "TRY" },
         "issuer": { "id": "bilira", "name": "BiLira", "kind": "institution" }
       }
@@ -97888,7 +98058,16 @@
       "symbol": "IDRT",
       "logoURI": "https://assets.coingecko.com/coins/images/9441/thumb/57421944_1371636006308255_3647136573922738176_n.jpg?1696509533",
       "assetGroup": "Rupiah Token::IDRT",
-      "currencyId": "Rupiah Token::IDRT"
+      "currencyId": "Rupiah Token::IDRT",
+      "props": {
+        "risk": { "score": 4, "source": "default" },
+        "stablecoin": { "base": "IDR" },
+        "issuer": {
+          "id": "rupiah-token",
+          "name": "Rupiah Token Indonesia",
+          "kind": "institution"
+        }
+      }
     },
     "0x8238884ec9668ef77b90c6dff4d1a9f4f4823bfe": {
       "chainId": "1",
@@ -104063,7 +104242,11 @@
       "assetGroup": "Iron Bank EUR::IBEUR",
       "currencyId": "Iron Bank EUR::IBEUR",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "EUR" },
         "issuer": { "id": "iron-bank", "name": "Iron Bank", "kind": "protocol" }
       }
@@ -104958,7 +105141,20 @@
       "symbol": "ZARP",
       "logoURI": "https://assets.coingecko.com/coins/images/27333/thumb/zarp_coin.png?1696526381",
       "assetGroup": "ZARP Stablecoin::ZARP",
-      "currencyId": "ZARP Stablecoin::ZARP"
+      "currencyId": "ZARP Stablecoin::ZARP",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "ZAR" },
+        "issuer": {
+          "id": "inves-capital",
+          "name": "Inves Capital",
+          "kind": "institution"
+        }
+      }
     },
     "0xed1167b6dc64e8a366db86f2e952a482d0981ebd": {
       "chainId": "1",
@@ -106089,7 +106285,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/52413/thumb/coinshift-usdl-vault.png?1734356399",
       "assetGroup": "Coinshift USDL Morpho Vault::CSUSDL",
       "currencyId": "Coinshift USDL Morpho Vault::CSUSDL",
-      "props": { "risk": { "score": 1, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0xe2cfbbedbce1bd59b1b799c44282e6396d692b84": {
       "chainId": "1",
@@ -109412,7 +109608,7 @@
       "currencyId": "BOB Token::BOB",
       "props": {
         "risk": {
-          "score": 3,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -110937,7 +111133,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/51473/thumb/steakUSDC.png?1731396462",
       "assetGroup": "Steakhouse USDC Morpho Vault::STEAKUSDC",
       "currencyId": "Steakhouse USDC Morpho Vault::STEAKUSDC",
-      "props": { "risk": { "score": 1, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x32b86b99441480a7e5bd3a26c124ec2373e3f015": {
       "chainId": "1",
@@ -112390,7 +112586,11 @@
       "assetGroup": "eUSD (OLD)::EUSD",
       "currencyId": "eUSD (OLD)::EUSD",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "lybra", "name": "Lybra", "kind": "protocol" }
       }
@@ -112405,7 +112605,11 @@
       "assetGroup": "eUSD::EUSD",
       "currencyId": "eUSD::EUSD",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "lybra", "name": "Lybra", "kind": "protocol" }
       }
@@ -127176,7 +127380,7 @@
       "currencyId": "MEV Capital Pendle WBTC::PWBTC",
       "props": {
         "permit": { "type": 1, "version": "1" },
-        "risk": { "score": 2, "source": "vault_inherit" }
+        "risk": { "score": 3, "source": "vault_inherit" }
       }
     },
     "0x3391bc034f2935ef0e1e41619445f998b2680d35": {
@@ -130305,6 +130509,8 @@
               "oapp": "schuman",
               "approvalRequired": true,
               "peers": {
+                "137": "0xde1a8a3f0d2bba8a4d0454c1eb5ace2239b221be",
+                "43114": "0x35239f1469244558a1aa303ca49d4fb48d4c5d3b",
                 "solana": "3KNqzWyYtiGPeTC5JrNPNZerZkbuXgfwvQcdbibKsLEz"
               }
             }
@@ -133859,7 +134065,7 @@
       "props": {
         "permit": { "type": 1, "version": "1" },
         "risk": {
-          "score": 4,
+          "score": 5,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -136033,7 +136239,7 @@
           "poolType": "lockRelease",
           "poolVersion": "2.0.0",
           "home": "1",
-          "destinations": ["137", "8453", "42161", "43114"]
+          "destinations": ["137", "42161", "43114"]
         }
       }
     },
@@ -138639,10 +138845,7 @@
               "sharedDecimals": 6,
               "oapp": "frax-finance",
               "approvalRequired": true,
-              "peers": {
-                "8453": "0xe4796ccb6bb5de2290c417ac337f2b66ca2e770e",
-                "solana": "3BcysJF4fQx86fVTDTBGNpZyRpeMyTF8XsuvPHJQuP3V"
-              }
+              "peers": { "8453": "0xe4796ccb6bb5de2290c417ac337f2b66ca2e770e" }
             }
           ]
         },
@@ -140965,7 +141168,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/54592/thumb/mmev_logo.png?1740565795",
       "assetGroup": "Midas mMEV::MMEV",
       "currencyId": "Midas mMEV::MMEV",
-      "props": { "risk": { "score": 4, "source": "default" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x81db1949d0e888557bc632f7c0f6698b1f8c9106": {
       "chainId": "1",
@@ -143140,7 +143343,7 @@
       "currencyId": "Coinshift USDL Morpho Vault::csUSDL",
       "props": {
         "permit": { "type": 1, "version": "1" },
-        "risk": { "score": 1, "source": "vault_inherit" }
+        "risk": { "score": 2, "source": "vault_inherit" }
       }
     },
     "0x679badc551626e01b23ceecefbc9b877ea18fc46": {
@@ -144054,7 +144257,7 @@
       "props": {
         "permit": { "type": 1, "version": "1" },
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -144382,7 +144585,7 @@
       "logoURI": "https://assets.coingecko.com/coins/images/55163/thumb/csUSDC-badge.png?1744287231",
       "assetGroup": "Coinshift USDC::CSUSDC",
       "currencyId": "Coinshift USDC::CSUSDC",
-      "props": { "risk": { "score": 1, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x9ac9468e7e3e1d194080827226b45d0b892c77fd": {
       "chainId": "1",
@@ -145246,7 +145449,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/bbqwsteth.svg",
       "assetGroup": "Smokehouse WSTETH::bbqWSTETH",
       "currencyId": "Smokehouse WSTETH::bbqWSTETH",
-      "props": { "risk": { "score": 1, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0xb0f05e4de970a1aaf77f8c2f823953a367504ba9": {
       "chainId": "1",
@@ -145257,7 +145460,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/fusdc.svg",
       "assetGroup": "Falcon USDC Core::fUSDC",
       "currencyId": "Falcon USDC Core::fUSDC",
-      "props": { "risk": { "score": 4, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x9c4ab3c926ad52e1281f6e8783cb4fe4512c5e3f": {
       "chainId": "1",
@@ -145416,9 +145619,9 @@
       "props": {
         "savings": { "underlying": "USDz", "base": "USD" },
         "risk": {
-          "score": 4,
+          "score": 5,
           "category": "STABLECOIN",
-          "source": "savings_inherit"
+          "source": "stablecoin"
         },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "anzen", "name": "Anzen", "kind": "protocol" }
@@ -168949,7 +169152,7 @@
       "currencyId": "Smokehouse USDC::bbqUSDC",
       "props": {
         "permit": { "type": 1, "version": "1" },
-        "risk": { "score": 1, "source": "vault_inherit" }
+        "risk": { "score": 2, "source": "vault_inherit" }
       }
     },
     "0x73e65dbd630f90604062f6e02fab9138e713edd9": {
@@ -169152,6 +169355,7 @@
           "destinations": [
             "56",
             "143",
+            "196",
             "1329",
             "4217",
             "8453",
@@ -174973,7 +175177,7 @@
       "assetGroup": "Staked yBOLD::ysyBOLD",
       "currencyId": "Staked yBOLD::ysyBOLD",
       "props": {
-        "risk": { "score": 3, "source": "vault_inherit" },
+        "risk": { "score": 4, "source": "default" },
         "savings": { "underlying": "BOLD", "base": "USD" },
         "issuer": { "id": "yearn", "name": "Yearn", "kind": "protocol" },
         "issuerExposures": [
@@ -176131,7 +176335,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/yvusdc-1.svg",
       "assetGroup": "USDC-1 yVault::yvUSDC-1",
       "currencyId": "USDC-1 yVault::yvUSDC-1",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "default" } }
     },
     "0x310b7ea7475a0b449cfd73be81522f1b88efafaa": {
       "chainId": "1",
@@ -176141,7 +176345,7 @@
       "symbol": "yvUSDT-1",
       "assetGroup": "USDT-1 yVault::yvUSDT-1",
       "currencyId": "USDT-1 yVault::yvUSDT-1",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "default" } }
     },
     "0x182863131f9a4630ff9e27830d945b1413e347e8": {
       "chainId": "1",
@@ -176152,7 +176356,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/yvusds-1.svg",
       "assetGroup": "USDS-1 yVault::yvUSDS-1",
       "currencyId": "USDS-1 yVault::yvUSDS-1",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "default" } }
     },
     "0xc56413869c6cdf96496f2b1ef801fedbdfa7ddb0": {
       "chainId": "1",
@@ -176163,7 +176367,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/yvweth-1.svg",
       "assetGroup": "WETH-1 yVault::yvWETH-1",
       "currencyId": "WETH-1 yVault::yvWETH-1",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "default" } }
     },
     "0x69000195d5e3201cf73c9ae4a1559244df38d47c": {
       "chainId": "1",
@@ -178273,7 +178477,11 @@
       "assetGroup": "Frontier Stable Token::FRNT",
       "currencyId": "Frontier Stable Token::FRNT",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "ccip": {
           "pool": "0xf077771c2a09ab77678e3945b07db8586d205340",
           "poolType": "burnMint",
@@ -178545,7 +178753,7 @@
       "currencyId": "Stable Coin::SBC",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -179199,6 +179407,7 @@
       "name": "Stable Staked Flying Tulip USD",
       "address": "0x232128844e5af56fd4b3f8bf97e08ab477282ab5",
       "symbol": "ssftUSD",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180726/thumb/ssftusd-200.png?1797691842",
       "assetGroup": "Stable Staked Flying Tulip USD::ssftUSD",
       "currencyId": "Stable Staked Flying Tulip USD::ssftUSD",
       "props": {
@@ -179895,11 +180104,7 @@
       "currencyId": "Satoshi Stablecoin::SATUSD",
       "props": {
         "permit": { "type": 1, "version": "1" },
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "oft": {
           "eid": 30101,
           "routes": [
@@ -180743,7 +180948,20 @@
       "symbol": "CNGN",
       "logoURI": "https://assets.coingecko.com/coins/images/69200/thumb/cNGN_Logo_Icon_Purple.png?1757836603",
       "assetGroup": "Compliant Naira::CNGN",
-      "currencyId": "Compliant Naira::CNGN"
+      "currencyId": "Compliant Naira::CNGN",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "NGN" },
+        "issuer": {
+          "id": "wrapped-cbdc",
+          "name": "WrappedCBDC",
+          "kind": "institution"
+        }
+      }
     },
     "0xa67ff247d595301cbd04fcf06a497a12cfc3b263": {
       "chainId": "1",
@@ -180834,7 +181052,10 @@
       "logoURI": "https://raw.githubusercontent.com/balancer/tokenlists/main/src/assets/images/tokens/0x8399c8fc273bd165c346af74a02e65f10e4fd78f.png",
       "assetGroup": "Varlamore USDC Growth::vgUSDC",
       "currencyId": "Varlamore USDC Growth::vgUSDC",
-      "props": { "permit": { "type": 1, "version": "1" } }
+      "props": {
+        "permit": { "type": 1, "version": "1" },
+        "risk": { "score": 7, "category": "COMPROMISED", "source": "whitelist" }
+      }
     },
     "0x1f54638b7737193ffd86c19ec51907a7c41755d8": {
       "chainId": "1",
@@ -181691,7 +181912,7 @@
       "logoURI": "https://raw.githubusercontent.com/cowprotocol/token-lists/main/src/public/images/1/0x89e93172aef8261db8437b90c3dcb61545a05317/logo.png",
       "assetGroup": "Savings USDaf::sUSDaf",
       "currencyId": "Savings USDaf::sUSDaf",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "default" } }
     },
     "0x972966bcc17f7d818de4f27dc146ef539c231bdf": {
       "chainId": "1",
@@ -185012,7 +185233,16 @@
       "symbol": "AUDX",
       "logoURI": "https://assets.coingecko.com/coins/images/71222/thumb/AUDX_Logo.png?1766480331",
       "assetGroup": "Aussie Dollar Token::AUDX",
-      "currencyId": "Aussie Dollar Token::AUDX"
+      "currencyId": "Aussie Dollar Token::AUDX",
+      "props": {
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "AUD" },
+        "issuer": { "id": "audx", "name": "AUDX Token", "kind": "institution" }
+      }
     },
     "0x3d7d6fdf07ee548b939a80edbc9b2256d0cdc003": {
       "chainId": "1",
@@ -185317,7 +185547,7 @@
       "currencyId": "eUSD::EUSD",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -186214,7 +186444,16 @@
       "symbol": "BRLV",
       "logoURI": "https://assets.coingecko.com/coins/images/102172108/thumb/crown_200x200.png?1771624670",
       "assetGroup": "Crown BRLV::BRLV",
-      "currencyId": "Crown BRLV::BRLV"
+      "currencyId": "Crown BRLV::BRLV",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "REAL" },
+        "issuer": { "id": "crown", "name": "Crown", "kind": "institution" }
+      }
     },
     "0x3b855aa8cc56a3cbd5dbb5456f5a13ce86aa0fe8": {
       "chainId": "1",
@@ -187634,7 +187873,7 @@
       "symbol": "ysUSDS",
       "assetGroup": "Sky Rewards USDS Compounder::ysUSDS",
       "currencyId": "Sky Rewards USDS Compounder::ysUSDS",
-      "props": { "risk": { "score": 3, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "default" } }
     },
     "0x4f7310e8bda646a7da4b8f1bbe83073380c5dc53": {
       "chainId": "1",
@@ -188455,7 +188694,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/sbmorphousdc.svg",
       "assetGroup": "SwissBorg USDC::sbMorphoUSDC",
       "currencyId": "SwissBorg USDC::sbMorphoUSDC",
-      "props": { "risk": { "score": 1, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
     },
     "0x3e417231aa72f57512cdb446b15d9682c12ba3ec": {
       "chainId": "1",
@@ -190104,6 +190343,7 @@
       "assetGroup": "sGho::sGho",
       "currencyId": "sGho::sGho",
       "props": {
+        "risk": { "score": 2, "source": "vault_inherit" },
         "issuer": { "id": "aave", "name": "Aave", "kind": "protocol" }
       }
     },
@@ -190414,7 +190654,11 @@
       "assetGroup": "Tangent USD::USG",
       "currencyId": "Tangent USD::USG",
       "props": {
-        "risk": { "score": 3, "category": "STABLECOIN", "source": "whitelist" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "tangent", "name": "Tangent", "kind": "protocol" }
       }
@@ -190521,7 +190765,7 @@
       "currencyId": "Universal USD::USDU",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -194156,7 +194400,20 @@
       "symbol": "ZARU",
       "logoURI": "https://assets.coingecko.com/coins/images/102176926/thumb/ZARU_Symbol_Primary.png?1789035266",
       "assetGroup": "ZAR Universal::ZARU",
-      "currencyId": "ZAR Universal::ZARU"
+      "currencyId": "ZAR Universal::ZARU",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "ZAR" },
+        "issuer": {
+          "id": "blocktower-south-africa",
+          "name": "BlockTower South Africa",
+          "kind": "institution"
+        }
+      }
     },
     "0xa6707a8a00e94d1834ccda2856c9cf948941078d": {
       "chainId": "1",
@@ -195808,7 +196065,7 @@
       "assetGroup": "USD yVault::yvUSD",
       "currencyId": "USD yVault::yvUSD",
       "props": {
-        "risk": { "score": 3, "source": "vault_inherit" },
+        "risk": { "score": 4, "source": "default" },
         "savings": { "underlying": "USDC", "base": "USD" }
       }
     },
@@ -195822,7 +196079,7 @@
       "assetGroup": "crvUSD-2 yVault::yvcrvUSD-2",
       "currencyId": "crvUSD-2 yVault::yvcrvUSD-2",
       "props": {
-        "risk": { "score": 3, "source": "vault_inherit" },
+        "risk": { "score": 4, "source": "default" },
         "savings": { "underlying": "crvUSD", "base": "USD" },
         "issuer": { "id": "curve", "name": "Curve", "kind": "protocol" }
       }
@@ -195837,7 +196094,7 @@
       "assetGroup": "WETH-2 yVault::yvWETH-2",
       "currencyId": "WETH-2 yVault::yvWETH-2",
       "props": {
-        "risk": { "score": 3, "source": "vault_inherit" },
+        "risk": { "score": 4, "source": "default" },
         "savings": { "underlying": "WETH", "base": "ETH" }
       }
     },
@@ -196227,7 +196484,7 @@
       "assetGroup": "Flowdesk Confidential High Yield USDT::FCUSDT",
       "currencyId": "Flowdesk Confidential High Yield USDT::FCUSDT",
       "props": {
-        "risk": { "score": 4, "source": "vault_inherit" },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "stablecoin": { "base": "USD" }
       }
     },
@@ -196241,7 +196498,7 @@
       "assetGroup": "RockawayX Confidential RWA USDC::ROXCUSDC",
       "currencyId": "RockawayX Confidential RWA USDC::ROXCUSDC",
       "props": {
-        "risk": { "score": 2, "source": "vault_inherit" },
+        "risk": { "score": 3, "source": "vault_inherit" },
         "stablecoin": { "base": "USD" }
       }
     },
@@ -197554,6 +197811,11 @@
       "currencyId": "OnRe Tokenized Reinsurance::ONYC",
       "props": {
         "savings": { "underlying": "USDC", "base": "USD" },
+        "risk": {
+          "score": 3,
+          "category": "YIELD_STABLE",
+          "source": "whitelist"
+        },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "onre", "name": "OnRe", "kind": "institution" }
       }
@@ -197684,7 +197946,16 @@
       "symbol": "STRN",
       "logoURI": "https://assets.coingecko.com/coins/images/102180591/thumb/Frame_2147225000.png?1796787091",
       "assetGroup": "Saturn::STRN",
-      "currencyId": "Saturn::STRN"
+      "currencyId": "Saturn::STRN",
+      "props": {
+        "ccip": {
+          "pool": "0xe7713679326c8a4693490b71b8ae382cb1428798",
+          "poolType": "lockRelease",
+          "poolVersion": "2.0.0",
+          "home": "1",
+          "destinations": ["56", "143", "196"]
+        }
+      }
     },
     "0x69d85fead9e5ec97d392fa44d9400849bd68d666": {
       "chainId": "1",
@@ -197795,7 +198066,16 @@
       "symbol": "HKDAP",
       "logoURI": "https://assets.coingecko.com/coins/images/102175531/thumb/Anchorpoint_Token_HK_FA_RGB.png?1790136821",
       "assetGroup": "Anchorpoint HKD At Par::HKDAP",
-      "currencyId": "Anchorpoint HKD At Par::HKDAP"
+      "currencyId": "Anchorpoint HKD At Par::HKDAP",
+      "props": {
+        "risk": { "score": 4, "source": "default" },
+        "stablecoin": { "base": "HKD" },
+        "issuer": {
+          "id": "anchorpoint",
+          "name": "Anchorpoint",
+          "kind": "institution"
+        }
+      }
     },
     "0xc06c83a835247b18ef8fda4c7d1a101ea72048c1": {
       "chainId": "1",
@@ -197806,6 +198086,267 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102174810/thumb/AUXR_logo_200_current.png?1785001381",
       "assetGroup": "Auxite Reserve::AUXR",
       "currencyId": "Auxite Reserve::AUXR"
+    },
+    "0xfec2adfa296fe189f53089fd5ccd8c28dd559cf2": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "mStable Pendled sUSDe",
+      "address": "0xfec2adfa296fe189f53089fd5ccd8c28dd559cf2",
+      "symbol": "mPT-sUSDe",
+      "assetGroup": "mStable Pendled sUSDe::mPT-sUSDe",
+      "currencyId": "mStable Pendled sUSDe::mPT-sUSDe",
+      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+    },
+    "0x7dc7aa238e7c7dbb160f5665e33c909accca1b0d": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Clink",
+      "address": "0x7dc7aa238e7c7dbb160f5665e33c909accca1b0d",
+      "symbol": "CLINK",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180828/thumb/x-avatar_5x.png?1798443711",
+      "assetGroup": "Clink::CLINK",
+      "currencyId": "Clink::CLINK"
+    },
+    "0xfb89b1d4d1fc22b9796654053aa33be01fcb5434": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "OWN",
+      "address": "0xfb89b1d4d1fc22b9796654053aa33be01fcb5434",
+      "symbol": "OWN",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180743/thumb/own_logo.jpg?1797838641",
+      "assetGroup": "OWN::OWN",
+      "currencyId": "OWN::OWN"
+    },
+    "0x709ab533d18e652ecd56423d71c0241a0ee56a3b": {
+      "chainId": "1",
+      "decimals": 6,
+      "name": "Energy Substantiation WTI Crude Oil",
+      "address": "0x709ab533d18e652ecd56423d71c0241a0ee56a3b",
+      "symbol": "WTIC",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180720/thumb/token-logo-200.png?1797578233",
+      "assetGroup": "Energy Substantiation WTI Crude Oil::WTIC",
+      "currencyId": "Energy Substantiation WTI Crude Oil::WTIC"
+    },
+    "0xefdf8c073dbe1905942cab36ccbff285f4f14769": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "ZeroFi",
+      "address": "0xefdf8c073dbe1905942cab36ccbff285f4f14769",
+      "symbol": "ZFI",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180789/thumb/zfi-logo-200.png?1798066689",
+      "assetGroup": "ZeroFi::ZFI",
+      "currencyId": "ZeroFi::ZFI"
+    },
+    "0x4f3004160e6e21239f3e356e817eb215e3366795": {
+      "chainId": "1",
+      "decimals": 12,
+      "name": "ZeroFi Bridged XMR",
+      "address": "0x4f3004160e6e21239f3e356e817eb215e3366795",
+      "symbol": "ZXMR",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180807/thumb/zxmr-logo-200.png?1798169131",
+      "assetGroup": "ZeroFi Bridged XMR::ZXMR",
+      "currencyId": "ZeroFi Bridged XMR::ZXMR"
+    },
+    "0x11c1b94294a7967092f747434dee4876eca5fd53": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "kharYsma Coins",
+      "address": "0x11c1b94294a7967092f747434dee4876eca5fd53",
+      "symbol": "KHACN",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180791/thumb/KHACN_LOGO_200PXLS.png?1798098556",
+      "assetGroup": "kharYsma Coins::KHACN",
+      "currencyId": "kharYsma Coins::KHACN"
+    },
+    "0x0d9e0916ea60d5439f1535bea4cb83b25780eb36": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "DAC",
+      "address": "0x0d9e0916ea60d5439f1535bea4cb83b25780eb36",
+      "symbol": "DACT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180808/thumb/N3hMCsla.jpg?1798187169",
+      "assetGroup": "DAC::DACT",
+      "currencyId": "DAC::DACT"
+    },
+    "0x8dbb837418719a478674c3398d6716971b604dd5": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "CTC",
+      "address": "0x8dbb837418719a478674c3398d6716971b604dd5",
+      "symbol": "CTC",
+      "logoURI": "https://assets.coingecko.com/coins/images/10569/thumb/CTC.png?1798002739",
+      "assetGroup": "CTC::CTC",
+      "currencyId": "CTC::CTC"
+    },
+    "0x25bac88afe5572f5a7f1670c22fd404ba47a30ad": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Midas Hyperithm Alpha",
+      "address": "0x25bac88afe5572f5a7f1670c22fd404ba47a30ad",
+      "symbol": "MALPHA",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180792/thumb/malpha-Cpv9Q1jR.png?1798099141",
+      "assetGroup": "Midas Hyperithm Alpha::MALPHA",
+      "currencyId": "Midas Hyperithm Alpha::MALPHA"
+    },
+    "0x59863989d080b22476db95656d0c3cc18be92214": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Argentine Peso token",
+      "address": "0x59863989d080b22476db95656d0c3cc18be92214",
+      "symbol": "ARGT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180778/thumb/ARGt_logo_200x200.png?1798028469",
+      "assetGroup": "Argentine Peso token::ARGT",
+      "currencyId": "Argentine Peso token::ARGT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "ARS" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0xfee29845569570f8e0119291dff77b7b93283aab": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Brazilian Real token",
+      "address": "0xfee29845569570f8e0119291dff77b7b93283aab",
+      "symbol": "BRAT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180779/thumb/BRAt_logo_200x200.png?1798028558",
+      "assetGroup": "Brazilian Real token::BRAT",
+      "currencyId": "Brazilian Real token::BRAT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "REAL" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x619fb742cb2b77361793daaebac8017642178a56": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Twin Finance Bolivian Boliviano",
+      "address": "0x619fb742cb2b77361793daaebac8017642178a56",
+      "symbol": "BOLT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180813/thumb/BOLt_200x200.png?1798189281",
+      "assetGroup": "Twin Finance Bolivian Boliviano::BOLT",
+      "currencyId": "Twin Finance Bolivian Boliviano::BOLT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "BOB" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x350fc4f9aa8fd42db5e8a7242e80beaed76db7bb": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Twin Finance Chilean Peso",
+      "address": "0x350fc4f9aa8fd42db5e8a7242e80beaed76db7bb",
+      "symbol": "CHLT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180814/thumb/CHLt_200x200.png?1798189304",
+      "assetGroup": "Twin Finance Chilean Peso::CHLT",
+      "currencyId": "Twin Finance Chilean Peso::CHLT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "CLP" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x25df36d0ec7d26ec791316167a5e949e65c9f8e5": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Twin Finance Mexican Peso",
+      "address": "0x25df36d0ec7d26ec791316167a5e949e65c9f8e5",
+      "symbol": "MEXT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180815/thumb/MEXt_200x200.png?1798189326",
+      "assetGroup": "Twin Finance Mexican Peso::MEXT",
+      "currencyId": "Twin Finance Mexican Peso::MEXT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "MXN" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x6d937ff125caeb81b33ee166be50f482d61e1466": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Twin Finance Peruvian Sol",
+      "address": "0x6d937ff125caeb81b33ee166be50f482d61e1466",
+      "symbol": "PERT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180816/thumb/PERt_200x200.png?1798189380",
+      "assetGroup": "Twin Finance Peruvian Sol::PERT",
+      "currencyId": "Twin Finance Peruvian Sol::PERT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "PEN" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0xf016413834e6d1a14f3d628b11d6ef725a6bdbdd": {
+      "chainId": "1",
+      "decimals": 18,
+      "name": "Twin Finance Colombian Peso",
+      "address": "0xf016413834e6d1a14f3d628b11d6ef725a6bdbdd",
+      "symbol": "COLT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180817/thumb/COLt_200x200.png?1798189430",
+      "assetGroup": "Twin Finance Colombian Peso::COLT",
+      "currencyId": "Twin Finance Colombian Peso::COLT",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "COP" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "1",
@@ -197820,15 +198361,6 @@
         "isNative": true,
         "wrapped": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
       }
-    },
-    "0xfec2adfa296fe189f53089fd5ccd8c28dd559cf2": {
-      "chainId": "1",
-      "decimals": 18,
-      "name": "mStable Pendled sUSDe",
-      "address": "0xfec2adfa296fe189f53089fd5ccd8c28dd559cf2",
-      "symbol": "mPT-sUSDe",
-      "assetGroup": "mStable Pendled sUSDe::mPT-sUSDe",
-      "currencyId": "mStable Pendled sUSDe::mPT-sUSDe"
     }
   },
   "mainTokens": [

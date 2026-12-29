@@ -96,6 +96,7 @@
           "subType": "money-market",
           "issuer": "securitize"
         },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "issuer": {
           "id": "securitize",
           "name": "Securitize",
@@ -9183,7 +9184,16 @@
       "symbol": "IDRT",
       "logoURI": "https://tokens.debridge.finance/Logo/137/0x554cd6bdd03214b10aafa3e0d4d42de0c5d2937b/small/token-logo.png",
       "assetGroup": "Rupiah Token::IDRT",
-      "currencyId": "Rupiah Token::IDRT"
+      "currencyId": "Rupiah Token::IDRT",
+      "props": {
+        "risk": { "score": 4, "source": "default" },
+        "stablecoin": { "base": "IDR" },
+        "issuer": {
+          "id": "rupiah-token",
+          "name": "Rupiah Token Indonesia",
+          "kind": "institution"
+        }
+      }
     },
     "0xe9bc9ad74cca887aff32ba09a121b1256fc9f052": {
       "chainId": "137",
@@ -12301,7 +12311,11 @@
       "assetGroup": "BiLira::TRYB",
       "currencyId": "BiLira::TRYB",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "TRY" },
         "issuer": { "id": "bilira", "name": "BiLira", "kind": "institution" }
       }
@@ -12721,7 +12735,20 @@
       "symbol": "ZARP",
       "logoURI": "https://tokens.debridge.finance/Logo/137/0xb755506531786c8ac63b756bab1ac387bacb0c04/small/token-logo.png",
       "assetGroup": "ZARP Stablecoin::ZARP",
-      "currencyId": "ZARP Stablecoin::ZARP"
+      "currencyId": "ZARP Stablecoin::ZARP",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "ZAR" },
+        "issuer": {
+          "id": "inves-capital",
+          "name": "Inves Capital",
+          "kind": "institution"
+        }
+      }
     },
     "0xb9df5fda1c435cd4017a1f1f9111996520b64439": {
       "chainId": "137",
@@ -12743,11 +12770,7 @@
       "assetGroup": "Neutrino Index Token::USDN",
       "currencyId": "Neutrino Index Token::USDN",
       "props": {
-        "risk": {
-          "score": 5,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "stablecoin": { "base": "USD" }
       }
     },
@@ -15345,7 +15368,11 @@
       "assetGroup": "Stabl.fi CASH::CASH",
       "currencyId": "Stabl.fi CASH::CASH",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 4,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "USD" },
         "issuer": { "id": "stabl", "name": "Stabl.fi", "kind": "protocol" }
       }
@@ -17397,7 +17424,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/weth.svg",
       "assetGroup": "Compound WETH::compWETH",
       "currencyId": "Compound WETH::compWETH",
-      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "vault_inherit" } }
     },
     "0x28acf29b65604bd0f80e776256e5f5af39fc2031": {
       "chainId": "137",
@@ -18978,7 +19005,7 @@
       "currencyId": "Stable Coin::SBC",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -19675,7 +19702,7 @@
       "logoURI": "https://cdn.morpho.org/assets/logos/eth.svg",
       "assetGroup": "Compound WETH::compWETH::137::0",
       "currencyId": "Compound WETH::compWETH",
-      "props": { "risk": { "score": 2, "source": "vault_inherit" } }
+      "props": { "risk": { "score": 4, "source": "vault_inherit" } }
     },
     "0x5617604ba0a30e0ff1d2163ab94e50d8b6d0b0df": {
       "chainId": "137",
@@ -23438,7 +23465,11 @@
               "sharedDecimals": 6,
               "oapp": "schuman",
               "approvalRequired": true,
-              "peers": {}
+              "peers": {
+                "1": "0xde1a8a3f0d2bba8a4d0454c1eb5ace2239b221be",
+                "43114": "0x35239f1469244558a1aa303ca49d4fb48d4c5d3b",
+                "solana": "3KNqzWyYtiGPeTC5JrNPNZerZkbuXgfwvQcdbibKsLEz"
+              }
             }
           ]
         },
@@ -27237,7 +27268,11 @@
       "assetGroup": "Frontier Stable Token::FRNT",
       "currencyId": "Frontier Stable Token::FRNT",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "ccip": {
           "pool": "0x0e861b4e950783b15168c6689eb1051242de876e",
           "poolType": "burnMint",
@@ -27356,7 +27391,20 @@
       "symbol": "CNGN",
       "logoURI": "https://assets.coingecko.com/coins/images/69200/thumb/cNGN_Logo_Icon_Purple.png?1757836603",
       "assetGroup": "Compliant Naira::CNGN",
-      "currencyId": "Compliant Naira::CNGN"
+      "currencyId": "Compliant Naira::CNGN",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "NGN" },
+        "issuer": {
+          "id": "wrapped-cbdc",
+          "name": "WrappedCBDC",
+          "kind": "institution"
+        }
+      }
     },
     "0x9e7e2c71463e4ba32f79826d7edf6393dca28915": {
       "chainId": "137",
@@ -28116,7 +28164,16 @@
       "symbol": "AUDX",
       "logoURI": "https://assets.coingecko.com/coins/images/71222/thumb/AUDX_Logo.png?1766480331",
       "assetGroup": "Aussie Dollar Token::AUDX",
-      "currencyId": "Aussie Dollar Token::AUDX"
+      "currencyId": "Aussie Dollar Token::AUDX",
+      "props": {
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "AUD" },
+        "issuer": { "id": "audx", "name": "AUDX Token", "kind": "institution" }
+      }
     },
     "0x79103b27fc21c81f7c6cb5caff78901b45a972d5": {
       "chainId": "137",
@@ -28139,7 +28196,7 @@
       "currencyId": "eUSD::eUSD",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 1,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -29304,6 +29361,7 @@
       "name": "Telcoin",
       "address": "0x7e13b43065380acdec1c2d138c579cbbbafa0731",
       "symbol": "TEL",
+      "logoURI": "https://tokens.debridge.finance/Logo/137/0x7e13b43065380acdec1c2d138c579cbbbafa0731/small/token-logo.png",
       "assetGroup": "Telcoin::TEL",
       "currencyId": "Telcoin::TEL"
     },
@@ -29367,6 +29425,7 @@
       "name": "RWAT",
       "address": "0x0a55e7248b8e590b1c89d442d27bb30743f83b37",
       "symbol": "RWAT",
+      "logoURI": "https://tokens.debridge.finance/Logo/137/0x0a55e7248b8e590b1c89d442d27bb30743f83b37/small/token-logo.png",
       "assetGroup": "RWAT::RWAT",
       "currencyId": "RWAT::RWAT"
     },
@@ -29407,6 +29466,175 @@
       "symbol": "EPOL",
       "assetGroup": "EDIENPOL::EPOL",
       "currencyId": "EDIENPOL::EPOL"
+    },
+    "0x50464be58912745447e24eb3bbdedcee10d3e056": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "Argentine Peso token",
+      "address": "0x50464be58912745447e24eb3bbdedcee10d3e056",
+      "symbol": "ARGt",
+      "logoURI": "https://tokens.debridge.finance/Logo/137/0x50464be58912745447e24eb3bbdedcee10d3e056/small/token-logo.png",
+      "assetGroup": "Argentine Peso token::ARGt",
+      "currencyId": "Argentine Peso token::ARGt",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "ARS" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0xb9a848a8e1aff1a16a27f1ad3b66d873d5c38d62": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "Twin Finance Mexican Peso",
+      "address": "0xb9a848a8e1aff1a16a27f1ad3b66d873d5c38d62",
+      "symbol": "MEXt",
+      "logoURI": "https://tokens.debridge.finance/Logo/137/0xb9a848a8e1aff1a16a27f1ad3b66d873d5c38d62/small/token-logo.png",
+      "assetGroup": "Twin Finance Mexican Peso::MEXt",
+      "currencyId": "Twin Finance Mexican Peso::MEXt",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "MXN" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x1ea02ba45fc146f534b371c49fbb2a4c86dce93d": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "Twin Finance Colombian Peso",
+      "address": "0x1ea02ba45fc146f534b371c49fbb2a4c86dce93d",
+      "symbol": "COLt",
+      "assetGroup": "Twin Finance Colombian Peso::COLt",
+      "currencyId": "Twin Finance Colombian Peso::COLt",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "COP" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0xa5a7b3933b89d386f1cc2efb9c932cc1dd08ed45": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "KRW1",
+      "address": "0xa5a7b3933b89d386f1cc2efb9c932cc1dd08ed45",
+      "symbol": "KRW1",
+      "assetGroup": "KRW1::KRW1",
+      "currencyId": "KRW1::KRW1",
+      "props": {
+        "stablecoin": { "base": "KRW" },
+        "issuer": { "id": "bdacs", "name": "BDACS", "kind": "institution" }
+      }
+    },
+    "0xfa658f62ca6cacaa769035adbcbed9bf75f9f72d": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "Twin Finance Chilean Peso",
+      "address": "0xfa658f62ca6cacaa769035adbcbed9bf75f9f72d",
+      "symbol": "CHLt",
+      "assetGroup": "Twin Finance Chilean Peso::CHLt",
+      "currencyId": "Twin Finance Chilean Peso::CHLt",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "CLP" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x59863989d080b22476db95656d0c3cc18be92214": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "Brazilian Real token",
+      "address": "0x59863989d080b22476db95656d0c3cc18be92214",
+      "symbol": "BRAt",
+      "assetGroup": "Brazilian Real token::BRAt",
+      "currencyId": "Brazilian Real token::BRAt",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "REAL" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x53bd6e8af3da05781afc98729378424f66c9da52": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "Twin Finance Peruvian Sol",
+      "address": "0x53bd6e8af3da05781afc98729378424f66c9da52",
+      "symbol": "PERt",
+      "assetGroup": "Twin Finance Peruvian Sol::PERt",
+      "currencyId": "Twin Finance Peruvian Sol::PERt",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "PEN" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
+    },
+    "0x20eca820d3cd00ed9c9f2861cdf6429bacd8ed55": {
+      "chainId": "137",
+      "decimals": 18,
+      "name": "Twin Finance Bolivian Boliviano",
+      "address": "0x20eca820d3cd00ed9c9f2861cdf6429bacd8ed55",
+      "symbol": "BOLt",
+      "assetGroup": "Twin Finance Bolivian Boliviano::BOLt",
+      "currencyId": "Twin Finance Bolivian Boliviano::BOLt",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "BOB" },
+        "issuer": {
+          "id": "twin-finance",
+          "name": "Twin Finance",
+          "kind": "institution"
+        }
+      }
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "137",

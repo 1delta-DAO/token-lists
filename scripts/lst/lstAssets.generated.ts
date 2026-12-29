@@ -269,7 +269,6 @@ export const LST_GENERATED: LstRegistry = {
   '4326': {
     '0x4fc44be15e9b6e30c1e774e2c87a21d3e8b5403f': { type: 'restaking', asset: 'ETH', provider: 'kelp' },
     '0x601ac63637933d88285a025c685ac4e9a92a98da': { type: 'staking', asset: 'ETH', provider: 'lido' },
-    '0xecac9c5f704e954931349da37f60e39f515c11c1': { type: 'staking', asset: 'BTC', provider: 'lombard' },
   },
   '4663': { '0x2dc99af320bc317c567f24ee95811dcbd5983dfd': { type: 'staking', asset: 'ETH', provider: 'lido' } },
   '5000': {
@@ -395,7 +394,6 @@ export const LST_GENERATED: LstRegistry = {
     '0xc430c78da6e4af49bd115f0329d154bb135f1363': { type: 'restaking', asset: 'ETH', provider: 'kelp' },
     '0xcc0966d8418d412c599a6421b760a847eb169a8c': { type: 'staking', asset: 'BTC', provider: 'solv' },
     '0xd09acb80c1e8f2291862c4978a008791c9167003': { type: 'restaking', asset: 'ETH', provider: 'treehouse' },
-    '0xecac9c5f704e954931349da37f60e39f515c11c1': { type: 'staking', asset: 'BTC', provider: 'lombard' },
   },
   '48900': {
     '0x2416092f143378750bb29b79ed961ab195cceea5': { type: 'restaking', asset: 'ETH', provider: 'renzo' },

@@ -200,7 +200,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
           "ptAddress": "0x8b562578b2f9aa8c14ccda3c5d6cbcead3b06a57",
-          "syAddress": "0xe99f124109752f8e62b4fd5c7e3c01c1bbf58b24"
+          "syAddress": "0xe99f124109752f8e62b4fd5c7e3c01c1bbf58b24",
+          "expired": true
         },
         "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
@@ -463,7 +464,8 @@
           "expiry": 1798070400,
           "underlyingAsset": "0xfd957d7e27d239da5455b82303b2f618f73a9c49",
           "ptAddress": "0xd828d6738e2455c0f1744f4aab1d681b8a18929e",
-          "syAddress": "0x00bdd5d56353174f7831d721599107d0f2577bb9"
+          "syAddress": "0x00bdd5d56353174f7831d721599107d0f2577bb9",
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -602,7 +604,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
           "ytAddress": "0x211edf350b927c6eae808a63d5f6318bac5a7e5e",
-          "syAddress": "0xe99f124109752f8e62b4fd5c7e3c01c1bbf58b24"
+          "syAddress": "0xe99f124109752f8e62b4fd5c7e3c01c1bbf58b24",
+          "expired": true
         },
         "risk": {
           "score": 2,
@@ -1065,7 +1068,8 @@
           "expiry": 1798070400,
           "underlyingAsset": "0xfd957d7e27d239da5455b82303b2f618f73a9c49",
           "ytAddress": "0x515006ec8f83ae9262ddf0eccb1128415a0bb3cb",
-          "syAddress": "0x00bdd5d56353174f7831d721599107d0f2577bb9"
+          "syAddress": "0x00bdd5d56353174f7831d721599107d0f2577bb9",
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -2355,7 +2359,6 @@
                 "10": "0xf03b4d9ac1d5d1e7c4cef54c2a313b9fe051a0ad",
                 "14": "0x567287d2a9829215a37e3b88843d32f9221e7588",
                 "30": "0x1a594d5d5d1c426281c1064b07f23f57b2716b61",
-                "130": "0xc07be8994d035631c36fb4a89c918cefb2f03ec3",
                 "137": "0x6ba10300f0dc58b7a1e4c0e41f5dabb7d7829e13",
                 "196": "0x94bcca6bdfd6a61817ab0e960bfede4984505554",
                 "988": "0xedaba024be4d87974d5ab11c6dd586963cccb027",
@@ -3500,7 +3503,11 @@
       "assetGroup": "Mento British Pound::GBPm",
       "currencyId": "Mento British Pound::GBPm",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "GBP" },
         "issuer": { "id": "mento", "name": "Mento", "kind": "protocol" }
       }
@@ -4268,7 +4275,7 @@
       "currencyId": "Mento Euro::EURm",
       "props": {
         "risk": {
-          "score": 2,
+          "score": 3,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -5593,6 +5600,7 @@
           "home": "143",
           "destinations": ["1"]
         },
+        "stablecoin": { "base": "USD" },
         "issuer": { "id": "multipli", "name": "Multipli", "kind": "protocol" }
       }
     },
@@ -6222,7 +6230,16 @@
       "symbol": "STRN",
       "logoURI": "https://assets.coingecko.com/coins/images/102180591/thumb/Frame_2147225000.png?1796787091",
       "assetGroup": "Saturn::STRN",
-      "currencyId": "Saturn::STRN"
+      "currencyId": "Saturn::STRN",
+      "props": {
+        "ccip": {
+          "pool": "0xa86c661b9df634efabba14d01dc383ccccd7cd29",
+          "poolType": "burnMint",
+          "poolVersion": "2.0.0",
+          "home": "1",
+          "destinations": ["1", "56", "196"]
+        }
+      }
     },
     "0xf0303a66b7e6bdacaa973887f32e34ef8683a6fd": {
       "chainId": "143",

@@ -65,7 +65,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xe60106a5cab7e7c64830919d36ab20caaf50ac91",
           "ptAddress": "0x0bf23478f8b310be6cdd54003952639c898d8f08",
-          "syAddress": "0x55cb9535aa1ee7c98916b044af5679eb5ea1c171"
+          "syAddress": "0x55cb9535aa1ee7c98916b044af5679eb5ea1c171",
+          "expired": true
         },
         "risk": { "score": 4, "category": "YIELD_TOKEN", "source": "default" },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
@@ -166,7 +167,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xe60106a5cab7e7c64830919d36ab20caaf50ac91",
           "ytAddress": "0x0378e928ec73134d4cefa95d56070e4056ae51de",
-          "syAddress": "0x55cb9535aa1ee7c98916b044af5679eb5ea1c171"
+          "syAddress": "0x55cb9535aa1ee7c98916b044af5679eb5ea1c171",
+          "expired": true
         },
         "risk": {
           "score": 3,
@@ -308,7 +310,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xba46fc84409589f369c107e869c06809df3d9727",
           "ptAddress": "0xb9e99f830f1ac2a128c58692e89100c3470aae13",
-          "syAddress": "0x3ccafc449bb902d5aed7edabeafa452aedacd1ed"
+          "syAddress": "0x3ccafc449bb902d5aed7edabeafa452aedacd1ed",
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -3038,7 +3041,8 @@
           "expiry": 1797465600,
           "underlyingAsset": "0xba46fc84409589f369c107e869c06809df3d9727",
           "ytAddress": "0x11b15dc07d57dd5ea51e38542a7b3ff0bd04d2ec",
-          "syAddress": "0x3ccafc449bb902d5aed7edabeafa452aedacd1ed"
+          "syAddress": "0x3ccafc449bb902d5aed7edabeafa452aedacd1ed",
+          "expired": true
         },
         "issuer": { "id": "pendle", "name": "Pendle", "kind": "protocol" },
         "issuerExposures": [
@@ -8649,6 +8653,7 @@
           "subType": "money-market",
           "issuer": "securitize"
         },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "issuer": {
           "id": "securitize",
           "name": "Securitize",
@@ -32459,6 +32464,177 @@
         "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
       }
     },
+    "0xe2fdc3f6b690490f98165c55d3c7d824d0e1be86": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Zhongji Innolight (bStocks Tokenized Stock)",
+      "address": "0xe2fdc3f6b690490f98165c55d3c7d824d0e1be86",
+      "symbol": "ZHONGJIB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180646/thumb/zhongjib.png?1796968485",
+      "assetGroup": "Zhongji Innolight (bStocks Tokenized Stock)::ZHONGJIB",
+      "currencyId": "Zhongji Innolight (bStocks Tokenized Stock)::ZHONGJIB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "ZHONGJI"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0xecda8e2d26bc0d47504ae5a822f0484f7f11e859": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Costco (bStocks Tokenized Stock)",
+      "address": "0xecda8e2d26bc0d47504ae5a822f0484f7f11e859",
+      "symbol": "COSTB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180648/thumb/costco.png?1796969317",
+      "assetGroup": "Costco (bStocks Tokenized Stock)::COSTB",
+      "currencyId": "Costco (bStocks Tokenized Stock)::COSTB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "COST"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0x448bcf082e7eb83465947e292aaa572bb7f01985": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Xiaomi (bStocks Tokenized Stock)",
+      "address": "0x448bcf082e7eb83465947e292aaa572bb7f01985",
+      "symbol": "XIAOMIB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180647/thumb/xiaomi.png?1796968979",
+      "assetGroup": "Xiaomi (bStocks Tokenized Stock)::XIAOMIB",
+      "currencyId": "Xiaomi (bStocks Tokenized Stock)::XIAOMIB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "XIAOMI"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0xed207f059a40c220db06bce64f8a6f2bd288d28f": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "BYD Company (bStocks Tokenized Stock)",
+      "address": "0xed207f059a40c220db06bce64f8a6f2bd288d28f",
+      "symbol": "BYDB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180721/thumb/byd.png?1797578900",
+      "assetGroup": "BYD Company (bStocks Tokenized Stock)::BYDB",
+      "currencyId": "BYD Company (bStocks Tokenized Stock)::BYDB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "BYD"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0xcf79221b50fe0d319811eadb8e4987a3223e5cfe": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "GigaDevice Semiconductor (bStocks Tokenized Stock)",
+      "address": "0xcf79221b50fe0d319811eadb8e4987a3223e5cfe",
+      "symbol": "GIGADEVB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180722/thumb/gigadev.png?1797579106",
+      "assetGroup": "GigaDevice Semiconductor (bStocks Tokenized Stock)::GIGADEVB",
+      "currencyId": "GigaDevice Semiconductor (bStocks Tokenized Stock)::GIGADEVB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "GIGADEV"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0x8a01da0a917d6478fe45779d31f512f304e38129": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Pop Mart International Group (bStocks Tokenized Stock)",
+      "address": "0x8a01da0a917d6478fe45779d31f512f304e38129",
+      "symbol": "POPMARTB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180723/thumb/popmart.png?1797579313",
+      "assetGroup": "Pop Mart International Group (bStocks Tokenized Stock)::POPMARTB",
+      "currencyId": "Pop Mart International Group (bStocks Tokenized Stock)::POPMARTB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "POPMART"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0x7b0db77de2be91c91c7ee7622ffcd2b6e9bf57b1": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "GraniteShares 2x Long NVDA ETF (bStocks Tokenized Stock)",
+      "address": "0x7b0db77de2be91c91c7ee7622ffcd2b6e9bf57b1",
+      "symbol": "NVDLB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180786/thumb/nvdlb-bstocks.png?1798049142",
+      "assetGroup": "GraniteShares 2x Long NVDA ETF (bStocks Tokenized Stock)::NVDLB",
+      "currencyId": "GraniteShares 2x Long NVDA ETF (bStocks Tokenized Stock)::NVDLB",
+      "props": {
+        "rwa": {
+          "type": "fund",
+          "subType": "etf",
+          "issuer": "bstocks",
+          "underlying": "NVDL"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0xd6ffd7a4b38abfbdfbadbdaadd1f8737df65a574": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Meituan (bStocks Tokenized Stock)",
+      "address": "0xd6ffd7a4b38abfbdfbadbdaadd1f8737df65a574",
+      "symbol": "MEITUANB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180787/thumb/meituan-bstocks.png?1798049445",
+      "assetGroup": "Meituan (bStocks Tokenized Stock)::MEITUANB",
+      "currencyId": "Meituan (bStocks Tokenized Stock)::MEITUANB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "MEITUAN"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
+    "0xe15ceacbd804f2e556761f8da71f7ce082b65bb6": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Kuaishou Technology (bStocks Tokenized Stock)",
+      "address": "0xe15ceacbd804f2e556761f8da71f7ce082b65bb6",
+      "symbol": "KUAISHOUB",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180788/thumb/kuaishoub-bstocks.png?1798049719",
+      "assetGroup": "Kuaishou Technology (bStocks Tokenized Stock)::KUAISHOUB",
+      "currencyId": "Kuaishou Technology (bStocks Tokenized Stock)::KUAISHOUB",
+      "props": {
+        "rwa": {
+          "type": "equity",
+          "subType": "stock",
+          "issuer": "bstocks",
+          "underlying": "KUAISHOU"
+        },
+        "issuer": { "id": "bstocks", "name": "bStocks", "kind": "institution" }
+      }
+    },
     "0x52f24a5e03aee338da5fd9df68d2b6fae1178827": {
       "chainId": "56",
       "decimals": 18,
@@ -41932,7 +42108,16 @@
       "symbol": "IDRT",
       "logoURI": "https://tokens.debridge.finance/Logo/56/0x66207e39bb77e6b99aab56795c7c340c08520d83/small/token-logo.png",
       "assetGroup": "Rupiah Token::IDRT",
-      "currencyId": "Rupiah Token::IDRT"
+      "currencyId": "Rupiah Token::IDRT",
+      "props": {
+        "risk": { "score": 4, "source": "default" },
+        "stablecoin": { "base": "IDR" },
+        "issuer": {
+          "id": "rupiah-token",
+          "name": "Rupiah Token Indonesia",
+          "kind": "institution"
+        }
+      }
     },
     "0x12b4356c65340fb02cdff01293f95febb1512f3b": {
       "chainId": "56",
@@ -50660,7 +50845,11 @@
       "assetGroup": "BiLira::TRYB",
       "currencyId": "BiLira::TRYB",
       "props": {
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "stablecoin": { "base": "TRY" },
         "issuer": { "id": "bilira", "name": "BiLira", "kind": "institution" }
       }
@@ -71333,7 +71522,7 @@
       "currencyId": "Aegis YUSD::YUSD",
       "props": {
         "risk": {
-          "score": 1,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -73161,11 +73350,7 @@
       "assetGroup": "Satoshi Stablecoin::SATUSD",
       "currencyId": "Satoshi Stablecoin::SATUSD",
       "props": {
-        "risk": {
-          "score": 2,
-          "category": "STABLECOIN",
-          "source": "stablecoin"
-        },
+        "risk": { "score": 4, "source": "default" },
         "oft": {
           "eid": 30102,
           "routes": [
@@ -83276,7 +83461,20 @@
       "symbol": "CNGN",
       "logoURI": "https://assets.coingecko.com/coins/images/69200/thumb/cNGN_Logo_Icon_Purple.png?1757836603",
       "assetGroup": "Compliant Naira::CNGN",
-      "currencyId": "Compliant Naira::CNGN"
+      "currencyId": "Compliant Naira::CNGN",
+      "props": {
+        "risk": {
+          "score": 5,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "NGN" },
+        "issuer": {
+          "id": "wrapped-cbdc",
+          "name": "WrappedCBDC",
+          "kind": "institution"
+        }
+      }
     },
     "0xd23a186a78c0b3b805505e5f8ea4083295ef9f3a": {
       "chainId": "56",
@@ -92044,7 +92242,16 @@
       "symbol": "AUDX",
       "logoURI": "https://assets.coingecko.com/coins/images/71222/thumb/AUDX_Logo.png?1766480331",
       "assetGroup": "Aussie Dollar Token::AUDX",
-      "currencyId": "Aussie Dollar Token::AUDX"
+      "currencyId": "Aussie Dollar Token::AUDX",
+      "props": {
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
+        "stablecoin": { "base": "AUD" },
+        "issuer": { "id": "audx", "name": "AUDX Token", "kind": "institution" }
+      }
     },
     "0x6b3788fd6604bbf03c5378d24e57bb334baad4af": {
       "chainId": "56",
@@ -97868,16 +98075,6 @@
       "assetGroup": "Advanced Micro Devices (Stove Tokenized Stock)::AMDS",
       "currencyId": "Advanced Micro Devices (Stove Tokenized Stock)::AMDS"
     },
-    "0xe2fdc3f6b690490f98165c55d3c7d824d0e1be86": {
-      "chainId": "56",
-      "decimals": 18,
-      "name": "Zhongji Innolight (bStocks Tokenized Stock)",
-      "address": "0xe2fdc3f6b690490f98165c55d3c7d824d0e1be86",
-      "symbol": "ZHONGJIB",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180646/thumb/zhongjib.png?1796968485",
-      "assetGroup": "Zhongji Innolight (bStocks Tokenized Stock)::ZHONGJIB",
-      "currencyId": "Zhongji Innolight (bStocks Tokenized Stock)::ZHONGJIB"
-    },
     "0x9e2a6bc92da5a3b073c753c31a18e4fbac09a471": {
       "chainId": "56",
       "decimals": 18,
@@ -97887,16 +98084,6 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102180380/thumb/stampy-logo-256x256.png?1795265370",
       "assetGroup": "STAMPY::STAMPY",
       "currencyId": "STAMPY::STAMPY"
-    },
-    "0xecda8e2d26bc0d47504ae5a822f0484f7f11e859": {
-      "chainId": "56",
-      "decimals": 18,
-      "name": "Costco (bStocks Tokenized Stock)",
-      "address": "0xecda8e2d26bc0d47504ae5a822f0484f7f11e859",
-      "symbol": "COSTB",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180648/thumb/costco.png?1796969317",
-      "assetGroup": "Costco (bStocks Tokenized Stock)::COSTB",
-      "currencyId": "Costco (bStocks Tokenized Stock)::COSTB"
     },
     "0x67b8cadff32994ab5cc22b884a32bec874357777": {
       "chainId": "56",
@@ -97917,16 +98104,6 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102180581/thumb/ALM.png?1796779357",
       "assetGroup": "Asian Lives Matter::ALM",
       "currencyId": "Asian Lives Matter::ALM"
-    },
-    "0x448bcf082e7eb83465947e292aaa572bb7f01985": {
-      "chainId": "56",
-      "decimals": 18,
-      "name": "Xiaomi (bStocks Tokenized Stock)",
-      "address": "0x448bcf082e7eb83465947e292aaa572bb7f01985",
-      "symbol": "XIAOMIB",
-      "logoURI": "https://assets.coingecko.com/coins/images/102180647/thumb/xiaomi.png?1796968979",
-      "assetGroup": "Xiaomi (bStocks Tokenized Stock)::XIAOMIB",
-      "currencyId": "Xiaomi (bStocks Tokenized Stock)::XIAOMIB"
     },
     "0x7e405b677b4b383766fde148529414ccf5e96f0f": {
       "chainId": "56",
@@ -98026,7 +98203,25 @@
       "symbol": "CC",
       "logoURI": "https://assets.coingecko.com/coins/images/70468/thumb/Canton-Ticker_%281%29.png?1762826299",
       "assetGroup": "Canton::CC",
-      "currencyId": "Canton::CC"
+      "currencyId": "Canton::CC",
+      "props": {
+        "oft": {
+          "eid": 30102,
+          "routes": [
+            {
+              "contract": "0x15ef73ddd62dc6a82c5f556af441911725a5bfb0",
+              "kind": "adapter",
+              "sharedDecimals": 6,
+              "oapp": "Canton Coin OApp",
+              "approvalRequired": false,
+              "peers": {
+                "999": "0x15ef73ddd62dc6a82c5f556af441911725a5bfb0",
+                "solana": "8HJxcRre8PuwCfrcBwzLeah73PPBRFnntJ2TQsUBXxrY"
+              }
+            }
+          ]
+        }
+      }
     },
     "0x00000000eb7080cd447674962292248f3b6663b6": {
       "chainId": "56",
@@ -98106,7 +98301,16 @@
       "symbol": "STRN",
       "logoURI": "https://assets.coingecko.com/coins/images/102180591/thumb/Frame_2147225000.png?1796787091",
       "assetGroup": "Saturn::STRN",
-      "currencyId": "Saturn::STRN"
+      "currencyId": "Saturn::STRN",
+      "props": {
+        "ccip": {
+          "pool": "0x5fec0b0c086d532a6a2f863b05e040b9b6a8d2b5",
+          "poolType": "burnMint",
+          "poolVersion": "2.0.0",
+          "home": "1",
+          "destinations": ["1", "143", "196"]
+        }
+      }
     },
     "0x36c51c465f5f8f25dc201f0152357cca394d2510": {
       "chainId": "56",
@@ -98217,6 +98421,636 @@
       "logoURI": "https://assets.coingecko.com/coins/images/102180680/thumb/GMEDs.png?1797337537",
       "assetGroup": "Globus Medical (Stove Tokenized Stock)::GMEDS",
       "currencyId": "Globus Medical (Stove Tokenized Stock)::GMEDS"
+    },
+    "0x4968bc2ff0332215cc7e476547226891ea9fa7b3": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "GenLayer",
+      "address": "0x4968bc2ff0332215cc7e476547226891ea9fa7b3",
+      "symbol": "GEN",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175632/large/photo_2026-11-20_11-59-18.jpg?1795764937",
+      "assetGroup": "GenLayer::GEN",
+      "currencyId": "GenLayer::GEN"
+    },
+    "0xbcff5af58099311135f183f1230f5f16bfacf464": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Siren Coin",
+      "address": "0xbcff5af58099311135f183f1230f5f16bfacf464",
+      "symbol": "SIREN",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180691/thumb/IMG_8124.jpeg?1797424211",
+      "assetGroup": "Siren Coin::SIREN",
+      "currencyId": "Siren Coin::SIREN"
+    },
+    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "PQAGENTS",
+      "address": "0x0dc7c94a5e0d912613682c10bb7183aecb137777",
+      "symbol": "PQA",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180856/thumb/IMG_4332.jpeg?1798541248",
+      "assetGroup": "PQAGENTS::PQA",
+      "currencyId": "PQAGENTS::PQA"
+    },
+    "0x3d3394c1014acd92db37ef4508787e3d2a6d03f3": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Degree Liquidity Provider",
+      "address": "0x3d3394c1014acd92db37ef4508787e3d2a6d03f3",
+      "symbol": "DLP",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180728/thumb/logo-dlp-coingecko-official-200.png?1797832848",
+      "assetGroup": "Degree Liquidity Provider::DLP",
+      "currencyId": "Degree Liquidity Provider::DLP"
+    },
+    "0x9597cbd05f0c3a15d322f66b7d036d561e5dd76d": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Jupiter Meta Data Token",
+      "address": "0x9597cbd05f0c3a15d322f66b7d036d561e5dd76d",
+      "symbol": "JMDT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102174044/thumb/logo_200x200.png?1782048732",
+      "assetGroup": "Jupiter Meta Data Token::JMDT",
+      "currencyId": "Jupiter Meta Data Token::JMDT"
+    },
+    "0x69c98386f337109d5e3afc734a8c07c4251f6666": {
+      "chainId": "56",
+      "decimals": 9,
+      "name": "RATS",
+      "address": "0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "symbol": "RATS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180717/thumb/logo_200.png?1797570879",
+      "assetGroup": "RATS::RATS",
+      "currencyId": "RATS::RATS"
+    },
+    "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "The Yellow Goat",
+      "address": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
+      "symbol": "GOAT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180764/thumb/H0XP9gHm_%281%29.png?1797941375",
+      "assetGroup": "The Yellow Goat::GOAT",
+      "currencyId": "The Yellow Goat::GOAT"
+    },
+    "0x12c45413746fd1c294b6ab0a6a30852801b3546d": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Wrapped CMX-R",
+      "address": "0x12c45413746fd1c294b6ab0a6a30852801b3546d",
+      "symbol": "WCMXR",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180777/thumb/wcmxr-coingecko-200.png?1798028077",
+      "assetGroup": "Wrapped CMX-R::WCMXR",
+      "currencyId": "Wrapped CMX-R::WCMXR"
+    },
+    "0x5549ed1e008fed5d7f242c60b524509e74dda5ec": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "SwiftCash",
+      "address": "0x5549ed1e008fed5d7f242c60b524509e74dda5ec",
+      "symbol": "SWIFT",
+      "logoURI": "https://assets.coingecko.com/coins/images/7030/thumb/200x200.png?1798001818",
+      "assetGroup": "SwiftCash::SWIFT",
+      "currencyId": "SwiftCash::SWIFT"
+    },
+    "0xb9bd66fe03b5e3514ab5574be23e103f3b550396": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Carrier Global (Stove Tokenized Stock)",
+      "address": "0xb9bd66fe03b5e3514ab5574be23e103f3b550396",
+      "symbol": "CARRS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180844/thumb/CARRs.png?1798538131",
+      "assetGroup": "Carrier Global (Stove Tokenized Stock)::CARRS",
+      "currencyId": "Carrier Global (Stove Tokenized Stock)::CARRS"
+    },
+    "0x882d2e4c2e7fd86f23805b32e48dff6f490333db": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Samsara (Stove Tokenized Stock)",
+      "address": "0x882d2e4c2e7fd86f23805b32e48dff6f490333db",
+      "symbol": "IOTS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180845/thumb/IOTs.png?1798538140",
+      "assetGroup": "Samsara (Stove Tokenized Stock)::IOTS",
+      "currencyId": "Samsara (Stove Tokenized Stock)::IOTS"
+    },
+    "0xf4dcefb1d23c25d5a210d564dedf0e8f0f2c56fb": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Skyworks Solutions (Stove Tokenized Stock)",
+      "address": "0xf4dcefb1d23c25d5a210d564dedf0e8f0f2c56fb",
+      "symbol": "SWKSS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180846/thumb/SWKSs.png?1798538145",
+      "assetGroup": "Skyworks Solutions (Stove Tokenized Stock)::SWKSS",
+      "currencyId": "Skyworks Solutions (Stove Tokenized Stock)::SWKSS"
+    },
+    "0xe60cebbac312af82015416dcc8bafe6f0b4866a0": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "News Corp-A (Stove Tokenized Stock)",
+      "address": "0xe60cebbac312af82015416dcc8bafe6f0b4866a0",
+      "symbol": "NWSAS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180847/thumb/NWSAs.png?1798538152",
+      "assetGroup": "News Corp-A (Stove Tokenized Stock)::NWSAS",
+      "currencyId": "News Corp-A (Stove Tokenized Stock)::NWSAS"
+    },
+    "0x94165e8790897555e8c133dbc9480ddb78afd678": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Williams (Stove Tokenized Stock)",
+      "address": "0x94165e8790897555e8c133dbc9480ddb78afd678",
+      "symbol": "WMBS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180852/thumb/WMBs.png?1798538190",
+      "assetGroup": "Williams (Stove Tokenized Stock)::WMBS",
+      "currencyId": "Williams (Stove Tokenized Stock)::WMBS"
+    },
+    "0x6c9e86aea891c7526cc08988b64a251ad9441b6f": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Viatris (Stove Tokenized Stock)",
+      "address": "0x6c9e86aea891c7526cc08988b64a251ad9441b6f",
+      "symbol": "VTRSS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180853/thumb/VTRSs.png?1798538194",
+      "assetGroup": "Viatris (Stove Tokenized Stock)::VTRSS",
+      "currencyId": "Viatris (Stove Tokenized Stock)::VTRSS"
+    },
+    "0x853124e28d5d1166a86d71f86ff13f0657fb7124": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Cenovus Energy (Stove Tokenized Stock)",
+      "address": "0x853124e28d5d1166a86d71f86ff13f0657fb7124",
+      "symbol": "CVES",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180848/thumb/CVEs.png?1798538159",
+      "assetGroup": "Cenovus Energy (Stove Tokenized Stock)::CVES",
+      "currencyId": "Cenovus Energy (Stove Tokenized Stock)::CVES"
+    },
+    "0xa05a41e3cfdd7a4785fe7e0a79d4f0918b321dff": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Permian Resources (Stove Tokenized Stock)",
+      "address": "0xa05a41e3cfdd7a4785fe7e0a79d4f0918b321dff",
+      "symbol": "PRS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180849/thumb/PRs.png?1798538167",
+      "assetGroup": "Permian Resources (Stove Tokenized Stock)::PRS",
+      "currencyId": "Permian Resources (Stove Tokenized Stock)::PRS"
+    },
+    "0x8fa6ea623b01e82da3e527a3f423fb210175326c": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Baxter International Inc (Stove Tokenized Stock)",
+      "address": "0x8fa6ea623b01e82da3e527a3f423fb210175326c",
+      "symbol": "BAXS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180851/thumb/BAXs.png?1798538178",
+      "assetGroup": "Baxter International Inc (Stove Tokenized Stock)::BAXS",
+      "currencyId": "Baxter International Inc (Stove Tokenized Stock)::BAXS"
+    },
+    "0xff39070b072bebb57f000db0c95eb2cf61c967c8": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Aflac Inc (Stove Tokenized Stock)",
+      "address": "0xff39070b072bebb57f000db0c95eb2cf61c967c8",
+      "symbol": "AFLS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180692/thumb/AFLs.png?1797425139",
+      "assetGroup": "Aflac Inc (Stove Tokenized Stock)::AFLS",
+      "currencyId": "Aflac Inc (Stove Tokenized Stock)::AFLS"
+    },
+    "0x59f12ec500e79c3d01dddd76a8d15a8b6dd7cbf7": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Clorox (Stove Tokenized Stock)",
+      "address": "0x59f12ec500e79c3d01dddd76a8d15a8b6dd7cbf7",
+      "symbol": "CLXS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180699/thumb/CLXs.png?1797425160",
+      "assetGroup": "Clorox (Stove Tokenized Stock)::CLXS",
+      "currencyId": "Clorox (Stove Tokenized Stock)::CLXS"
+    },
+    "0xaeec879dccf27eb1ad6c88f6d7e3308193d8c6d0": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Sunbelt Rentals Holdings (Stove Tokenized Stock)",
+      "address": "0xaeec879dccf27eb1ad6c88f6d7e3308193d8c6d0",
+      "symbol": "SUNBS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180698/thumb/SUNBs.png?1797425158",
+      "assetGroup": "Sunbelt Rentals Holdings (Stove Tokenized Stock)::SUNBS",
+      "currencyId": "Sunbelt Rentals Holdings (Stove Tokenized Stock)::SUNBS"
+    },
+    "0x223cce6d6a13351769fbe2252d9106e05b69d7fb": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Warner Music (Stove Tokenized Stock)",
+      "address": "0x223cce6d6a13351769fbe2252d9106e05b69d7fb",
+      "symbol": "WMGS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180694/thumb/WMGs.png?1797425145",
+      "assetGroup": "Warner Music (Stove Tokenized Stock)::WMGS",
+      "currencyId": "Warner Music (Stove Tokenized Stock)::WMGS"
+    },
+    "0x914820abf3c0cb755fd4d5a296d00a67839ad964": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Targa Resources (Stove Tokenized Stock)",
+      "address": "0x914820abf3c0cb755fd4d5a296d00a67839ad964",
+      "symbol": "TRGPS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180700/thumb/TRGPs.png?1797425163",
+      "assetGroup": "Targa Resources (Stove Tokenized Stock)::TRGPS",
+      "currencyId": "Targa Resources (Stove Tokenized Stock)::TRGPS"
+    },
+    "0x666dbf7c64fce53a70889ce8b5e25adde40c1a47": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Somnigroup International (Stove Tokenized Stock)",
+      "address": "0x666dbf7c64fce53a70889ce8b5e25adde40c1a47",
+      "symbol": "SGIS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180695/thumb/SGIs.png?1797425148",
+      "assetGroup": "Somnigroup International (Stove Tokenized Stock)::SGIS",
+      "currencyId": "Somnigroup International (Stove Tokenized Stock)::SGIS"
+    },
+    "0x35c171e959db14553d54c3832c2dd590ec9a8cba": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Modine Manufacturing (Stove Tokenized Stock)",
+      "address": "0x35c171e959db14553d54c3832c2dd590ec9a8cba",
+      "symbol": "MODS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180697/thumb/MODs.png?1797425154",
+      "assetGroup": "Modine Manufacturing (Stove Tokenized Stock)::MODS",
+      "currencyId": "Modine Manufacturing (Stove Tokenized Stock)::MODS"
+    },
+    "0x05dd3911a5b02aee3ad02eb986a366b31ede4b9f": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Hartford Insurance (Stove Tokenized Stock)",
+      "address": "0x05dd3911a5b02aee3ad02eb986a366b31ede4b9f",
+      "symbol": "HIGS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180696/thumb/HIGs.png?1797425151",
+      "assetGroup": "Hartford Insurance (Stove Tokenized Stock)::HIGS",
+      "currencyId": "Hartford Insurance (Stove Tokenized Stock)::HIGS"
+    },
+    "0x185e8dd5d3aa9158069c2700671744ec5810625d": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "General Motors (Stove Tokenized Stock)",
+      "address": "0x185e8dd5d3aa9158069c2700671744ec5810625d",
+      "symbol": "GMS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180839/thumb/GMs.png?1798538116",
+      "assetGroup": "General Motors (Stove Tokenized Stock)::GMS",
+      "currencyId": "General Motors (Stove Tokenized Stock)::GMS"
+    },
+    "0x1bb12152919753d0be97b7631e3ac0c0c4948a67": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "U.S. Bancorp (Stove Tokenized Stock)",
+      "address": "0x1bb12152919753d0be97b7631e3ac0c0c4948a67",
+      "symbol": "USBS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180842/thumb/USBs.png?1798538126",
+      "assetGroup": "U.S. Bancorp (Stove Tokenized Stock)::USBS",
+      "currencyId": "U.S. Bancorp (Stove Tokenized Stock)::USBS"
+    },
+    "0x8979588b2953f604d6b1bae1b04838765d34f4ad": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Analog Devices (Stove Tokenized Stock)",
+      "address": "0x8979588b2953f604d6b1bae1b04838765d34f4ad",
+      "symbol": "ADIS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180843/thumb/ADIs.png?1798538128",
+      "assetGroup": "Analog Devices (Stove Tokenized Stock)::ADIS",
+      "currencyId": "Analog Devices (Stove Tokenized Stock)::ADIS"
+    },
+    "0x37d9c8c5190d904c53cb89e41a9101fe2960e77f": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Valley National Bancorp (Stove Tokenized Stock)",
+      "address": "0x37d9c8c5190d904c53cb89e41a9101fe2960e77f",
+      "symbol": "VLYS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180850/thumb/VLYs.png?1798538172",
+      "assetGroup": "Valley National Bancorp (Stove Tokenized Stock)::VLYS",
+      "currencyId": "Valley National Bancorp (Stove Tokenized Stock)::VLYS"
+    },
+    "0x0a8b5f571f7f02b715133e1622e1b76a538c7ddb": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Fox Corp-A (Stove Tokenized Stock)",
+      "address": "0x0a8b5f571f7f02b715133e1622e1b76a538c7ddb",
+      "symbol": "FOXAS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180854/thumb/FOXAs.png?1798538197",
+      "assetGroup": "Fox Corp-A (Stove Tokenized Stock)::FOXAS",
+      "currencyId": "Fox Corp-A (Stove Tokenized Stock)::FOXAS"
+    },
+    "0x746bd9269dd013d81614948c5bfa8ea9c74aa5db": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Teradyne (Stove Tokenized Stock)",
+      "address": "0x746bd9269dd013d81614948c5bfa8ea9c74aa5db",
+      "symbol": "TERS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180835/thumb/TERs.png?1798538107",
+      "assetGroup": "Teradyne (Stove Tokenized Stock)::TERS",
+      "currencyId": "Teradyne (Stove Tokenized Stock)::TERS"
+    },
+    "0x05bc7d9e5e70a9ef37c63de326648bd378e3b5ef": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Tempus AI (Stove Tokenized Stock)",
+      "address": "0x05bc7d9e5e70a9ef37c63de326648bd378e3b5ef",
+      "symbol": "TEMS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180836/thumb/TEMs.png?1798538109",
+      "assetGroup": "Tempus AI (Stove Tokenized Stock)::TEMS",
+      "currencyId": "Tempus AI (Stove Tokenized Stock)::TEMS"
+    },
+    "0x0f6fc2d4b5530a2ef7707e2067930fe08fd95674": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Johnson Controls (Stove Tokenized Stock)",
+      "address": "0x0f6fc2d4b5530a2ef7707e2067930fe08fd95674",
+      "symbol": "JCIS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180837/thumb/JCIs.png?1798538111",
+      "assetGroup": "Johnson Controls (Stove Tokenized Stock)::JCIS",
+      "currencyId": "Johnson Controls (Stove Tokenized Stock)::JCIS"
+    },
+    "0x483de08f0c83f480fea2e2f032d65a850934b35e": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "The Kroger Co. (Stove Tokenized Stock)",
+      "address": "0x483de08f0c83f480fea2e2f032d65a850934b35e",
+      "symbol": "KRS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180838/thumb/KRs.png?1798538115",
+      "assetGroup": "The Kroger Co. (Stove Tokenized Stock)::KRS",
+      "currencyId": "The Kroger Co. (Stove Tokenized Stock)::KRS"
+    },
+    "0x379f055c363f66431afc64cbdf862145b0931196": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Boeing (Stove Tokenized Stock)",
+      "address": "0x379f055c363f66431afc64cbdf862145b0931196",
+      "symbol": "BAS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180840/thumb/BAs.png?1798538121",
+      "assetGroup": "Boeing (Stove Tokenized Stock)::BAS",
+      "currencyId": "Boeing (Stove Tokenized Stock)::BAS"
+    },
+    "0x894ba3df41a4d6fc01989e300549de48c1f664e2": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Delta Air Lines (Stove Tokenized Stock)",
+      "address": "0x894ba3df41a4d6fc01989e300549de48c1f664e2",
+      "symbol": "DALS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180841/thumb/DALs.png?1798538123",
+      "assetGroup": "Delta Air Lines (Stove Tokenized Stock)::DALS",
+      "currencyId": "Delta Air Lines (Stove Tokenized Stock)::DALS"
+    },
+    "0x28f4907f8661bd7f92260f5df20118443c2a0da2": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "GoDaddy (Stove Tokenized Stock)",
+      "address": "0x28f4907f8661bd7f92260f5df20118443c2a0da2",
+      "symbol": "GDDYS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180799/thumb/GDDYs.png?1798101838",
+      "assetGroup": "GoDaddy (Stove Tokenized Stock)::GDDYS",
+      "currencyId": "GoDaddy (Stove Tokenized Stock)::GDDYS"
+    },
+    "0x63a7b960a9fdc7927eba6d2ca8575d73ed0c96c2": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "CubeSmart (Stove Tokenized Stock)",
+      "address": "0x63a7b960a9fdc7927eba6d2ca8575d73ed0c96c2",
+      "symbol": "CUBES",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180800/thumb/CUBEs.png?1798102175",
+      "assetGroup": "CubeSmart (Stove Tokenized Stock)::CUBES",
+      "currencyId": "CubeSmart (Stove Tokenized Stock)::CUBES"
+    },
+    "0x1f9a08a78c04e051f898c16af47ec78e7abd5561": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Solstice Advanced Materials (Stove Tokenized Stock)",
+      "address": "0x1f9a08a78c04e051f898c16af47ec78e7abd5561",
+      "symbol": "SOLSS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180801/thumb/SOLSs.png?1798102255",
+      "assetGroup": "Solstice Advanced Materials (Stove Tokenized Stock)::SOLSS",
+      "currencyId": "Solstice Advanced Materials (Stove Tokenized Stock)::SOLSS"
+    },
+    "0x80fc844390cb61f231dfba2f19bd170e92e3bfdc": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Costco (Stove Tokenized Stock)",
+      "address": "0x80fc844390cb61f231dfba2f19bd170e92e3bfdc",
+      "symbol": "COSTS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179540/thumb/COSTs.png?1792054338",
+      "assetGroup": "Costco (Stove Tokenized Stock)::COSTS",
+      "currencyId": "Costco (Stove Tokenized Stock)::COSTS"
+    },
+    "0xdd6611fe7b75fdb59d83d35dd8ccfe30ab9d6b68": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Lumentum (Stove Tokenized Stock)",
+      "address": "0xdd6611fe7b75fdb59d83d35dd8ccfe30ab9d6b68",
+      "symbol": "LITES",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179542/thumb/LITEs.png?1792054589",
+      "assetGroup": "Lumentum (Stove Tokenized Stock)::LITES",
+      "currencyId": "Lumentum (Stove Tokenized Stock)::LITES"
+    },
+    "0x37c363c1fb19443713973af085a4c174fa01f2f9": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Cerebras Systems (Stove Tokenized Stock)",
+      "address": "0x37c363c1fb19443713973af085a4c174fa01f2f9",
+      "symbol": "CBRSS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179543/thumb/CBRSs.png?1792054674",
+      "assetGroup": "Cerebras Systems (Stove Tokenized Stock)::CBRSS",
+      "currencyId": "Cerebras Systems (Stove Tokenized Stock)::CBRSS"
+    },
+    "0x3ba15c7b7ad7617f977e5a6e6c5723d3d6b28b6a": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Seagate Technology (Stove Tokenized Stock)",
+      "address": "0x3ba15c7b7ad7617f977e5a6e6c5723d3d6b28b6a",
+      "symbol": "STXS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102179544/thumb/STXs.png?1792054870",
+      "assetGroup": "Seagate Technology (Stove Tokenized Stock)::STXS",
+      "currencyId": "Seagate Technology (Stove Tokenized Stock)::STXS"
+    },
+    "0xadc1a08039804c72a75378f3641a109b9c0779f3": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Phillips 66 (Stove Tokenized Stock)",
+      "address": "0xadc1a08039804c72a75378f3641a109b9c0779f3",
+      "symbol": "PSXS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180802/thumb/PSXs.png?1798102349",
+      "assetGroup": "Phillips 66 (Stove Tokenized Stock)::PSXS",
+      "currencyId": "Phillips 66 (Stove Tokenized Stock)::PSXS"
+    },
+    "0x71a6437500d2d6f258cac2c8cfce1f835f3f512f": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Gildan Activewear (Stove Tokenized Stock)",
+      "address": "0x71a6437500d2d6f258cac2c8cfce1f835f3f512f",
+      "symbol": "GILS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180693/thumb/GILs.png?1797425142",
+      "assetGroup": "Gildan Activewear (Stove Tokenized Stock)::GILS",
+      "currencyId": "Gildan Activewear (Stove Tokenized Stock)::GILS"
+    },
+    "0x23b70dbd88bae34843541a7648dde2df81dbef58": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "3M (Stove Tokenized Stock)",
+      "address": "0x23b70dbd88bae34843541a7648dde2df81dbef58",
+      "symbol": "MMMS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180750/thumb/MMMs.png?1797939744",
+      "assetGroup": "3M (Stove Tokenized Stock)::MMMS",
+      "currencyId": "3M (Stove Tokenized Stock)::MMMS"
+    },
+    "0x8bc431b15601d21366065a5d8bfbba722f20649e": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "CMS Energy (Stove Tokenized Stock)",
+      "address": "0x8bc431b15601d21366065a5d8bfbba722f20649e",
+      "symbol": "CMSS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180758/thumb/CMSs.png?1797939765",
+      "assetGroup": "CMS Energy (Stove Tokenized Stock)::CMSS",
+      "currencyId": "CMS Energy (Stove Tokenized Stock)::CMSS"
+    },
+    "0x3acc1c03a278e56546c586f2f423bc199a7d4ff1": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "NetApp (Stove Tokenized Stock)",
+      "address": "0x3acc1c03a278e56546c586f2f423bc199a7d4ff1",
+      "symbol": "NTAPS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180795/thumb/NTAPs.png?1798100122",
+      "assetGroup": "NetApp (Stove Tokenized Stock)::NTAPS",
+      "currencyId": "NetApp (Stove Tokenized Stock)::NTAPS"
+    },
+    "0xcc8c5bf82ea22d7ce03a75d747090e8d3d028bc1": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "CF Industries Holdings (Stove Tokenized Stock)",
+      "address": "0xcc8c5bf82ea22d7ce03a75d747090e8d3d028bc1",
+      "symbol": "CFS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180796/thumb/CFs.png?1798101580",
+      "assetGroup": "CF Industries Holdings (Stove Tokenized Stock)::CFS",
+      "currencyId": "CF Industries Holdings (Stove Tokenized Stock)::CFS"
+    },
+    "0x1325829e5dd1e432b26ee2335c6b1dfeecdbab65": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "The Carlyle Group (Stove Tokenized Stock)",
+      "address": "0x1325829e5dd1e432b26ee2335c6b1dfeecdbab65",
+      "symbol": "CGS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180798/thumb/CGs.png?1798101725",
+      "assetGroup": "The Carlyle Group (Stove Tokenized Stock)::CGS",
+      "currencyId": "The Carlyle Group (Stove Tokenized Stock)::CGS"
+    },
+    "0x94bf195f51729f342edb5ae2ada6bf580547c0fe": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "WR Berkley (Stove Tokenized Stock)",
+      "address": "0x94bf195f51729f342edb5ae2ada6bf580547c0fe",
+      "symbol": "WRBS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180797/thumb/WRBs.png?1798101651",
+      "assetGroup": "WR Berkley (Stove Tokenized Stock)::WRBS",
+      "currencyId": "WR Berkley (Stove Tokenized Stock)::WRBS"
+    },
+    "0x66996a33b3c2b7d7c02685f51a1294e2da4a2e89": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Vertex Pharmaceuticals (Stove Tokenized Stock)",
+      "address": "0x66996a33b3c2b7d7c02685f51a1294e2da4a2e89",
+      "symbol": "VRTXS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180752/thumb/VRTXs.png?1797939749",
+      "assetGroup": "Vertex Pharmaceuticals (Stove Tokenized Stock)::VRTXS",
+      "currencyId": "Vertex Pharmaceuticals (Stove Tokenized Stock)::VRTXS"
+    },
+    "0x9141104b3f4d13954f410612565f9f7e1073544d": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Yum China (Stove Tokenized Stock)",
+      "address": "0x9141104b3f4d13954f410612565f9f7e1073544d",
+      "symbol": "YUMCS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180753/thumb/YUMCs.png?1797939752",
+      "assetGroup": "Yum China (Stove Tokenized Stock)::YUMCS",
+      "currencyId": "Yum China (Stove Tokenized Stock)::YUMCS"
+    },
+    "0x582a1759a6e370ac262c5406c09e93f9d3435ed5": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Ball Corp (Stove Tokenized Stock)",
+      "address": "0x582a1759a6e370ac262c5406c09e93f9d3435ed5",
+      "symbol": "BALLS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180756/thumb/BALLs.png?1797939760",
+      "assetGroup": "Ball Corp (Stove Tokenized Stock)::BALLS",
+      "currencyId": "Ball Corp (Stove Tokenized Stock)::BALLS"
+    },
+    "0x4fb95cbdf241576331d522a4467fb12f9a37cbe5": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Wynn Resorts (Stove Tokenized Stock)",
+      "address": "0x4fb95cbdf241576331d522a4467fb12f9a37cbe5",
+      "symbol": "WYNNS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180757/thumb/WYNNs.png?1797939762",
+      "assetGroup": "Wynn Resorts (Stove Tokenized Stock)::WYNNS",
+      "currencyId": "Wynn Resorts (Stove Tokenized Stock)::WYNNS"
+    },
+    "0x805a5ba8e754e261536d357fad5a41316538b964": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Rogers Communications (Stove Tokenized Stock)",
+      "address": "0x805a5ba8e754e261536d357fad5a41316538b964",
+      "symbol": "RCIS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180749/thumb/RCIs.png?1797939742",
+      "assetGroup": "Rogers Communications (Stove Tokenized Stock)::RCIS",
+      "currencyId": "Rogers Communications (Stove Tokenized Stock)::RCIS"
+    },
+    "0x82ac1360493e734cad26bfecddcfce89e6b00c27": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Brookfield Asset Management (Stove Tokenized Stock)",
+      "address": "0x82ac1360493e734cad26bfecddcfce89e6b00c27",
+      "symbol": "BAMS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180754/thumb/BAMs.png?1797939754",
+      "assetGroup": "Brookfield Asset Management (Stove Tokenized Stock)::BAMS",
+      "currencyId": "Brookfield Asset Management (Stove Tokenized Stock)::BAMS"
+    },
+    "0x3765119a5c0c2a39258390771026d8dcdf28aa9b": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "W.P. Carey Inc (Stove Tokenized Stock)",
+      "address": "0x3765119a5c0c2a39258390771026d8dcdf28aa9b",
+      "symbol": "WPCS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180755/thumb/WPCs.png?1797939757",
+      "assetGroup": "W.P. Carey Inc (Stove Tokenized Stock)::WPCS",
+      "currencyId": "W.P. Carey Inc (Stove Tokenized Stock)::WPCS"
+    },
+    "0xcb8f9929b1560e4ceea83ac9a6f6fe36022dbef0": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Air Products & Chemicals (Stove Tokenized Stock)",
+      "address": "0xcb8f9929b1560e4ceea83ac9a6f6fe36022dbef0",
+      "symbol": "APDS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180751/thumb/APDs.png?1797939747",
+      "assetGroup": "Air Products & Chemicals (Stove Tokenized Stock)::APDS",
+      "currencyId": "Air Products & Chemicals (Stove Tokenized Stock)::APDS"
+    },
+    "0x9d1c28cc64409e15d7c0b80de4d0a7692095ad2a": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "DAC",
+      "address": "0x9d1c28cc64409e15d7c0b80de4d0a7692095ad2a",
+      "symbol": "DACT",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180808/thumb/N3hMCsla.jpg?1798187169",
+      "assetGroup": "DAC::DACT",
+      "currencyId": "DAC::DACT"
+    },
+    "0x0e040fa48299b5c028d635dca4bf9d7f7f517541": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "Thomson Reuters (Stove Tokenized Stock)",
+      "address": "0x0e040fa48299b5c028d635dca4bf9d7f7f517541",
+      "symbol": "TRIS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180793/thumb/TRIs.png?1798099268",
+      "assetGroup": "Thomson Reuters (Stove Tokenized Stock)::TRIS",
+      "currencyId": "Thomson Reuters (Stove Tokenized Stock)::TRIS"
+    },
+    "0xe9e53baa5c8a31ef7e425603a70aaa67cdd4a242": {
+      "chainId": "56",
+      "decimals": 18,
+      "name": "BJ's Wholesale Club Holdings (Stove Tokenized Stock)",
+      "address": "0xe9e53baa5c8a31ef7e425603a70aaa67cdd4a242",
+      "symbol": "BJS",
+      "logoURI": "https://assets.coingecko.com/coins/images/102180794/thumb/BJs.png?1798099372",
+      "assetGroup": "BJ's Wholesale Club Holdings (Stove Tokenized Stock)::BJS",
+      "currencyId": "BJ's Wholesale Club Holdings (Stove Tokenized Stock)::BJS"
     },
     "0x0000000000000000000000000000000000000000": {
       "chainId": "56",

@@ -194,6 +194,7 @@
           "subType": "money-market",
           "issuer": "securitize"
         },
+        "risk": { "score": 2, "source": "vault_inherit" },
         "issuer": {
           "id": "securitize",
           "name": "Securitize",
@@ -16505,7 +16506,7 @@
       "props": {
         "permit": { "type": 1, "version": "1" },
         "risk": {
-          "score": 3,
+          "score": 2,
           "category": "STABLECOIN",
           "source": "stablecoin"
         },
@@ -20312,7 +20313,6 @@
                 "1": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
                 "14": "0x567287d2a9829215a37e3b88843d32f9221e7588",
                 "30": "0x1a594d5d5d1c426281c1064b07f23f57b2716b61",
-                "130": "0xc07be8994d035631c36fb4a89c918cefb2f03ec3",
                 "137": "0x6ba10300f0dc58b7a1e4c0e41f5dabb7d7829e13",
                 "143": "0x9151434b16b9763660705744891fa906f660ecc5",
                 "196": "0x94bcca6bdfd6a61817ab0e960bfede4984505554",
@@ -21001,7 +21001,11 @@
       "currencyId": "Frontier Stable Token::FRNT",
       "props": {
         "permit": { "type": 1, "version": "1" },
-        "risk": { "score": 4, "source": "default" },
+        "risk": {
+          "score": 2,
+          "category": "STABLECOIN",
+          "source": "stablecoin"
+        },
         "ccip": {
           "pool": "0xeaa7e1f805747ae29d5618b568d1b044a8b37a01",
           "poolType": "burnMint",
